@@ -1,0 +1,1962 @@
+[
+  {
+    "day": 31,
+    "phase": 2,
+    "week": 5,
+    "type": "daily",
+    "title": "Mở đầu & kết thúc email/tin nhắn chuyên nghiệp",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d31_v1",
+        "word": "reach out",
+        "ipa": "/riːtʃ aʊt/",
+        "pos": "phr v",
+        "meaning": "chủ động liên hệ (qua email, tin nhắn)",
+        "collocation": "reach out to a client",
+        "example": "I'm reaching out to confirm our meeting time for tomorrow.",
+        "exampleVi": "Tôi liên hệ để xác nhận giờ họp ngày mai của chúng ta.",
+        "audioWord": "audio/d31_v1_w.mp3",
+        "audioExample": "audio/d31_v1_e.mp3"
+      },
+      {
+        "id": "d31_v2",
+        "word": "regarding",
+        "ipa": "/rɪˈɡɑːrdɪŋ/",
+        "pos": "prep",
+        "meaning": "về vấn đề, liên quan đến",
+        "collocation": "regarding your request",
+        "example": "I am writing regarding the updated invoice for May.",
+        "exampleVi": "Tôi viết email này liên quan đến hóa đơn cập nhật của tháng Năm.",
+        "audioWord": "audio/d31_v2_w.mp3",
+        "audioExample": "audio/d31_v2_e.mp3"
+      },
+      {
+        "id": "d31_v3",
+        "word": "subject line",
+        "ipa": "/ˈsʌbdʒekt laɪn/",
+        "pos": "n",
+        "meaning": "dòng tiêu đề email",
+        "collocation": "write a clear subject line",
+        "example": "Always include the project name in the subject line.",
+        "exampleVi": "Hãy luôn đưa tên dự án vào dòng tiêu đề email.",
+        "audioWord": "audio/d31_v3_w.mp3",
+        "audioExample": "audio/d31_v3_e.mp3"
+      },
+      {
+        "id": "d31_v4",
+        "word": "get back to",
+        "ipa": "/ɡet bæk tuː/",
+        "pos": "phr v",
+        "meaning": "phản hồi lại cho ai đó",
+        "collocation": "get back to you soon",
+        "example": "I'll check with my manager and get back to you by noon.",
+        "exampleVi": "Tôi sẽ kiểm tra với quản lý và phản hồi lại cho bạn trước buổi trưa.",
+        "audioWord": "audio/d31_v4_w.mp3",
+        "audioExample": "audio/d31_v4_e.mp3"
+      },
+      {
+        "id": "d31_v5",
+        "word": "best regards",
+        "ipa": "/best rɪˈɡɑːrdz/",
+        "pos": "phr",
+        "meaning": "trân trọng (lời chào kết email chuẩn mực)",
+        "collocation": "close with best regards",
+        "example": "Thank you for your time. Best regards, Minh Nguyen.",
+        "exampleVi": "Cảm ơn bạn đã dành thời gian. Trân trọng, Minh Nguyễn.",
+        "audioWord": "audio/d31_v5_w.mp3",
+        "audioExample": "audio/d31_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I am writing to [động từ nguyên mẫu] regarding [chủ đề/dự án].",
+      "usage": "Mở đầu email công việc lịch sự và đi thẳng vào mục đích để người nhận nắm ngay lý do bạn gửi thư.",
+      "examples": [
+        {
+          "en": "I am writing to share a quick update regarding the Q3 budget.",
+          "vi": "Tôi viết email này để chia sẻ một cập nhật nhanh về ngân sách quý 3.",
+          "audio": "audio/d31_p1.mp3"
+        },
+        {
+          "en": "I am writing to ask a few questions regarding the new onboarding process.",
+          "vi": "Tôi viết email này để hỏi vài câu liên quan đến quy trình hội nhập nhân sự mới.",
+          "audio": "audio/d31_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d31_q1",
+        "kind": "fill",
+        "prompt": "I'm ___ to check whether you received our proposal.",
+        "options": [
+          "getting back",
+          "reaching out",
+          "looking after",
+          "turning up"
+        ],
+        "answer": 1,
+        "explain": "'reach out' nghĩa là chủ động liên hệ qua email hoặc tin nhắn."
+      },
+      {
+        "id": "d31_q2",
+        "kind": "fill",
+        "prompt": "A concise ___ helps busy colleagues open your email faster.",
+        "options": [
+          "best regards",
+          "deadline",
+          "subject line",
+          "signature"
+        ],
+        "answer": 2,
+        "explain": "'subject line' là dòng tiêu đề email."
+      },
+      {
+        "id": "d31_q3",
+        "kind": "listen",
+        "audioText": "Thanks for your email regarding the contract. I'll get back to you this afternoon.",
+        "audio": "audio/d31_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói sẽ phản hồi về hợp đồng vào chiều nay.",
+          "Người nói đã ký xong hợp đồng từ tuần trước.",
+          "Người nói không nhận được email về hợp đồng.",
+          "Người nói muốn hủy cuộc họp vào chiều nay."
+        ],
+        "answer": 0,
+        "explain": "'regarding the contract' (về hợp đồng) và 'get back to you this afternoon' (phản hồi lại cho bạn chiều nay)."
+      },
+      {
+        "id": "d31_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi viết email để xác nhận lịch trình liên quan đến sự kiện.'",
+        "words": [
+          "I",
+          "am",
+          "writing",
+          "to",
+          "confirm",
+          "the",
+          "schedule",
+          "regarding",
+          "the",
+          "event."
+        ],
+        "answerText": "I am writing to confirm the schedule regarding the event.",
+        "explain": "Mẫu câu chuẩn: I am writing to + V nguyên mẫu + regarding + chủ đề."
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "phase": 2,
+    "week": 5,
+    "type": "daily",
+    "title": "Gửi tài liệu, đính kèm & tóm tắt ý chính",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d32_v1",
+        "word": "attachment",
+        "ipa": "/əˈtætʃmənt/",
+        "pos": "n",
+        "meaning": "tệp đính kèm trong email/tin nhắn",
+        "collocation": "check the email attachment",
+        "example": "Please let me know if you cannot open the attachment.",
+        "exampleVi": "Vui lòng báo cho tôi biết nếu bạn không mở được tệp đính kèm.",
+        "audioWord": "audio/d32_v1_w.mp3",
+        "audioExample": "audio/d32_v1_e.mp3"
+      },
+      {
+        "id": "d32_v2",
+        "word": "find attached",
+        "ipa": "/faɪnd əˈtætʃt/",
+        "pos": "phr",
+        "meaning": "vui lòng xem tệp đính kèm",
+        "collocation": "please find attached the report",
+        "example": "Please find attached the final slides for Monday's pitch.",
+        "exampleVi": "Vui lòng xem tệp đính kèm là bộ slide bản cuối cho buổi thuyết trình thứ Hai.",
+        "audioWord": "audio/d32_v2_w.mp3",
+        "audioExample": "audio/d32_v2_e.mp3"
+      },
+      {
+        "id": "d32_v3",
+        "word": "key takeaway",
+        "ipa": "/kiː ˈteɪkəweɪ/",
+        "pos": "n",
+        "meaning": "điểm cốt lõi, ý chính cần rút ra",
+        "collocation": "highlight the key takeaways",
+        "example": "Here are three key takeaways from our customer survey.",
+        "exampleVi": "Dưới đây là ba điểm cốt lõi từ khảo sát khách hàng của chúng ta.",
+        "audioWord": "audio/d32_v3_w.mp3",
+        "audioExample": "audio/d32_v3_e.mp3"
+      },
+      {
+        "id": "d32_v4",
+        "word": "brief overview",
+        "ipa": "/briːf ˈoʊvərvjuː/",
+        "pos": "n",
+        "meaning": "tóm tắt ngắn gọn, cái nhìn tổng quan",
+        "collocation": "provide a brief overview",
+        "example": "Below is a brief overview of this month's sales performance.",
+        "exampleVi": "Dưới đây là tóm tắt ngắn gọn về kết quả doanh số tháng này.",
+        "audioWord": "audio/d32_v4_w.mp3",
+        "audioExample": "audio/d32_v4_e.mp3"
+      },
+      {
+        "id": "d32_v5",
+        "word": "for your reference",
+        "ipa": "/fɔːr jʊr ˈrefrəns/",
+        "pos": "phr",
+        "meaning": "để bạn tham khảo",
+        "collocation": "share a file for your reference",
+        "example": "I've included last year's numbers for your reference.",
+        "exampleVi": "Tôi đã đưa số liệu năm ngoái vào để bạn tham khảo.",
+        "audioWord": "audio/d32_v5_w.mp3",
+        "audioExample": "audio/d32_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Please find attached [tên tài liệu] for your [review/reference].",
+      "usage": "Cụm câu trang trọng, gọn gàng khi gửi kèm báo cáo, bảng giá hoặc hợp đồng qua email công việc.",
+      "examples": [
+        {
+          "en": "Please find attached the monthly expense sheet for your review.",
+          "vi": "Vui lòng xem tệp đính kèm là bảng chi phí tháng để anh/chị duyệt giúp.",
+          "audio": "audio/d32_p1.mp3"
+        },
+        {
+          "en": "Please find attached the product brochure for your reference.",
+          "vi": "Vui lòng xem tệp đính kèm là tài liệu giới thiệu sản phẩm để bạn tham khảo.",
+          "audio": "audio/d32_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d32_q1",
+        "kind": "fill",
+        "prompt": "I shared the meeting notes ___ so you can catch up easily.",
+        "options": [
+          "for your reference",
+          "for your subject",
+          "at your capacity",
+          "on your plate"
+        ],
+        "answer": 0,
+        "explain": "'for your reference' nghĩa là để bạn tham khảo."
+      },
+      {
+        "id": "d32_q2",
+        "kind": "fill",
+        "prompt": "Could you summarize the ___ before sending the long report?",
+        "options": [
+          "attachments",
+          "key takeaways",
+          "subject lines",
+          "regards"
+        ],
+        "answer": 1,
+        "explain": "'key takeaways' là các ý chính, điểm cốt lõi cần nắm."
+      },
+      {
+        "id": "d32_q3",
+        "kind": "listen",
+        "audioText": "Please find attached the updated timeline. I also added a brief overview in the email body.",
+        "audio": "audio/d32_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người gửi quên đính kèm tệp tiến độ.",
+          "Người gửi đính kèm lịch trình mới và viết tóm tắt ngắn trong nội dung email.",
+          "Người gửi yêu cầu người nhận tự lập lịch trình mới.",
+          "Người gửi hủy kế hoạch ban đầu vì thiếu dữ liệu."
+        ],
+        "answer": 1,
+        "explain": "'find attached the updated timeline' (đính kèm tiến độ cập nhật) và 'brief overview' (tóm tắt ngắn gọn)."
+      },
+      {
+        "id": "d32_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Vui lòng xem bản báo cáo quý đính kèm để bạn duyệt.'",
+        "words": [
+          "Please",
+          "find",
+          "attached",
+          "the",
+          "quarterly",
+          "report",
+          "for",
+          "your",
+          "review."
+        ],
+        "answerText": "Please find attached the quarterly report for your review.",
+        "explain": "Cấu trúc chuẩn: Please find attached + tài liệu + for your review."
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "phase": 2,
+    "week": 5,
+    "type": "daily",
+    "title": "Nhờ vả khéo léo & đề nghị hỗ trợ",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d33_v1",
+        "word": "do a favor",
+        "ipa": "/duː ə ˈfeɪvər/",
+        "pos": "phr",
+        "meaning": "giúp một việc (nhờ vả lịch sự)",
+        "collocation": "do me a quick favor",
+        "example": "Could you do me a quick favor and forward that link?",
+        "exampleVi": "Bạn có thể giúp tôi một việc nhỏ là chuyển tiếp đường link đó được không?",
+        "audioWord": "audio/d33_v1_w.mp3",
+        "audioExample": "audio/d33_v1_e.mp3"
+      },
+      {
+        "id": "d33_v2",
+        "word": "spare a minute",
+        "ipa": "/sper ə ˈmɪnɪt/",
+        "pos": "phr",
+        "meaning": "dành ra một chút thời gian",
+        "collocation": "spare a minute to chat",
+        "example": "Can you spare a minute to check this formula with me?",
+        "exampleVi": "Bạn có thể dành một phút xem công thức này cùng tôi được không?",
+        "audioWord": "audio/d33_v2_w.mp3",
+        "audioExample": "audio/d33_v2_e.mp3"
+      },
+      {
+        "id": "d33_v3",
+        "word": "take a quick look",
+        "ipa": "/teɪk ə kwɪk lʊk/",
+        "pos": "phr",
+        "meaning": "xem qua nhanh giúp",
+        "collocation": "take a quick look at the draft",
+        "example": "Could you take a quick look at my email before I send it?",
+        "exampleVi": "Bạn xem qua nhanh email này giúp tôi trước khi tôi gửi được không?",
+        "audioWord": "audio/d33_v3_w.mp3",
+        "audioExample": "audio/d33_v3_e.mp3"
+      },
+      {
+        "id": "d33_v4",
+        "word": "would you mind",
+        "ipa": "/wʊd juː maɪnd/",
+        "pos": "phr",
+        "meaning": "bạn có phiền không (nhờ vả rất lịch sự)",
+        "collocation": "would you mind sharing the file",
+        "example": "Would you mind updating the chart by 4 PM?",
+        "exampleVi": "Bạn có phiền cập nhật biểu đồ trước 4 giờ chiều không?",
+        "audioWord": "audio/d33_v4_w.mp3",
+        "audioExample": "audio/d33_v4_e.mp3"
+      },
+      {
+        "id": "d33_v5",
+        "word": "give a hand",
+        "ipa": "/ɡɪv ə hænd/",
+        "pos": "phr",
+        "meaning": "phụ giúp, hỗ trợ một tay",
+        "collocation": "give you a hand with this",
+        "example": "Let me know if you need me to give you a hand with the slides.",
+        "exampleVi": "Cứ báo tôi nếu bạn cần tôi phụ một tay làm phần slide nhé.",
+        "audioWord": "audio/d33_v5_w.mp3",
+        "audioExample": "audio/d33_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Would you mind [V-ing] when you have a moment?",
+      "usage": "Nhờ đồng nghiệp làm việc gì đó thật mềm mỏng và tôn trọng lịch trình của họ. Luôn dùng động từ thêm -ing sau 'Would you mind'.",
+      "examples": [
+        {
+          "en": "Would you mind reviewing the client brief when you have a moment?",
+          "vi": "Khi nào rảnh một chút, bạn có phiền xem giúp bản tóm tắt yêu cầu khách hàng không?",
+          "audio": "audio/d33_p1.mp3"
+        },
+        {
+          "en": "Would you mind adding Nam to the Slack channel when you have a moment?",
+          "vi": "Khi nào tiện, bạn có phiền thêm Nam vào kênh Slack không?",
+          "audio": "audio/d33_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d33_q1",
+        "kind": "fill",
+        "prompt": "Would you mind ___ me the link to the shared folder?",
+        "options": [
+          "send",
+          "to send",
+          "sending",
+          "sent"
+        ],
+        "answer": 2,
+        "explain": "Sau 'Would you mind' luôn dùng động từ ở dạng V-ing ('sending')."
+      },
+      {
+        "id": "d33_q2",
+        "kind": "fill",
+        "prompt": "I finished my tasks early, so I can ___ with the data entry.",
+        "options": [
+          "do a favor",
+          "give you a hand",
+          "spare a minute",
+          "find attached"
+        ],
+        "answer": 1,
+        "explain": "'give someone a hand with...' nghĩa là chủ động đề nghị phụ giúp một tay."
+      },
+      {
+        "id": "d33_q3",
+        "kind": "listen",
+        "audioText": "Hi Linh, can you spare a minute to take a quick look at these numbers?",
+        "audio": "audio/d33_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói nhờ Linh dành chút thời gian xem qua nhanh các con số.",
+          "Người nói báo Linh rằng các con số đã bị sai hoàn toàn.",
+          "Người nói xin lỗi vì đến trễ một phút.",
+          "Người nói gửi Linh mật khẩu tài khoản."
+        ],
+        "answer": 0,
+        "explain": "'spare a minute' (dành một phút) + 'take a quick look at these numbers' (xem qua nhanh các con số này)."
+      },
+      {
+        "id": "d33_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Khi nào tiện, bạn có phiền kiểm tra hóa đơn không?'",
+        "words": [
+          "Would",
+          "you",
+          "mind",
+          "checking",
+          "the",
+          "invoice",
+          "when",
+          "you",
+          "have",
+          "a",
+          "moment?"
+        ],
+        "answerText": "Would you mind checking the invoice when you have a moment?",
+        "explain": "Cấu trúc chuẩn: Would you mind + V-ing + when you have a moment?"
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "phase": 2,
+    "week": 5,
+    "type": "daily",
+    "title": "Từ chối lịch sự & đưa phương án thay thế",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d34_v1",
+        "word": "at capacity",
+        "ipa": "/æt kəˈpæsəti/",
+        "pos": "phr",
+        "meaning": "đã kín lịch, hết công suất làm việc",
+        "collocation": "currently at capacity",
+        "example": "Our design team is currently at capacity until Friday.",
+        "exampleVi": "Nhóm thiết kế của chúng tôi hiện đã kín việc cho đến thứ Sáu.",
+        "audioWord": "audio/d34_v1_w.mp3",
+        "audioExample": "audio/d34_v1_e.mp3"
+      },
+      {
+        "id": "d34_v2",
+        "word": "on my plate",
+        "ipa": "/ɑːn maɪ pleɪt/",
+        "pos": "phr",
+        "meaning": "khối lượng công việc đang phải gánh",
+        "collocation": "have a lot on my plate",
+        "example": "I have too much on my plate this week to take on a new project.",
+        "exampleVi": "Tuần này tôi có quá nhiều việc phải xử lý nên chưa nhận thêm dự án mới được.",
+        "audioWord": "audio/d34_v2_w.mp3",
+        "audioExample": "audio/d34_v2_e.mp3"
+      },
+      {
+        "id": "d34_v3",
+        "word": "alternative",
+        "ipa": "/ɔːlˈtɜːrnətɪv/",
+        "pos": "n",
+        "meaning": "phương án thay thế",
+        "collocation": "propose an alternative",
+        "example": "As an alternative, we could move the launch to next Tuesday.",
+        "exampleVi": "Như một phương án thay thế, chúng ta có thể dời ngày ra mắt sang thứ Ba tuần sau.",
+        "audioWord": "audio/d34_v3_w.mp3",
+        "audioExample": "audio/d34_v3_e.mp3"
+      },
+      {
+        "id": "d34_v4",
+        "word": "unfortunately",
+        "ipa": "/ʌnˈfɔːrtʃənətli/",
+        "pos": "adv",
+        "meaning": "thật tiếc, không may là (làm mềm câu từ chối)",
+        "collocation": "unfortunately, I cannot join",
+        "example": "Unfortunately, I won't be able to attend the workshop today.",
+        "exampleVi": "Thật tiếc là hôm nay tôi không thể tham dự buổi hội thảo được.",
+        "audioWord": "audio/d34_v4_w.mp3",
+        "audioExample": "audio/d34_v4_e.mp3"
+      },
+      {
+        "id": "d34_v5",
+        "word": "delegate",
+        "ipa": "/ˈdelɪɡeɪt/",
+        "pos": "v",
+        "meaning": "bàn giao, ủy thác đầu việc cho người khác",
+        "collocation": "delegate a task to someone",
+        "example": "I can delegate the testing task to Huy so we stay on track.",
+        "exampleVi": "Tôi có thể bàn giao phần kiểm thử cho Huy để chúng ta giữ đúng tiến độ.",
+        "audioWord": "audio/d34_v5_w.mp3",
+        "audioExample": "audio/d34_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I'd love to help, but [lý do ngắn gọn]. Instead, we could [phương án thay thế].",
+      "usage": "Từ chối khéo léo trong công việc theo 3 bước: giữ thiện chí → nêu giới hạn khách quan → đề xuất giải pháp thay thế.",
+      "examples": [
+        {
+          "en": "I'd love to help, but I'm at capacity today. Instead, we could review it tomorrow morning.",
+          "vi": "Tôi rất muốn giúp, nhưng hôm nay tôi đã kín lịch. Thay vào đó, chúng ta có thể xem lại vào sáng mai.",
+          "audio": "audio/d34_p1.mp3"
+        },
+        {
+          "en": "I'd love to help, but I have a lot on my plate. Instead, we could delegate this to the support team.",
+          "vi": "Tôi rất muốn hỗ trợ, nhưng tôi đang quá nhiều việc. Thay vào đó, mình có thể giao việc này cho nhóm hỗ trợ.",
+          "audio": "audio/d34_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d34_q1",
+        "kind": "fill",
+        "prompt": "___, we cannot offer a discount on this plan, but we can add extra support.",
+        "options": [
+          "Promptly",
+          "Thoroughly",
+          "Unfortunately",
+          "Regarding"
+        ],
+        "answer": 2,
+        "explain": "'Unfortunately' đặt đầu câu giúp làm mềm lời từ chối một cách lịch sự."
+      },
+      {
+        "id": "d34_q2",
+        "kind": "fill",
+        "prompt": "Since I'm traveling, I will ___ the client onboarding to Trang.",
+        "options": [
+          "delegate",
+          "appreciate",
+          "attach",
+          "spare"
+        ],
+        "answer": 0,
+        "explain": "'delegate something to someone' nghĩa là bàn giao/ủy thác công việc cho ai."
+      },
+      {
+        "id": "d34_q3",
+        "kind": "listen",
+        "audioText": "I'm at capacity this afternoon. As an alternative, could we discuss it over email?",
+        "audio": "audio/d34_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói rảnh cả buổi chiều để gặp trực tiếp.",
+          "Người nói kín lịch chiều nay và đề xuất trao đổi qua email thay thế.",
+          "Người nói không muốn trả lời email công việc.",
+          "Người nói đã hoàn thành hết việc từ buổi sáng."
+        ],
+        "answer": 1,
+        "explain": "'at capacity' (kín lịch) và 'As an alternative, could we discuss it over email?' (đề xuất trao đổi qua email thay thế)."
+      },
+      {
+        "id": "d34_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi rất muốn giúp, nhưng hôm nay tôi đã kín lịch.'",
+        "words": [
+          "I'd",
+          "love",
+          "to",
+          "help,",
+          "but",
+          "I'm",
+          "at",
+          "capacity",
+          "today."
+        ],
+        "answerText": "I'd love to help, but I'm at capacity today.",
+        "explain": "Mẫu câu từ chối khéo: I'd love to help, but + lý do khách quan."
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "phase": 2,
+    "week": 5,
+    "type": "daily",
+    "title": "Cảm ơn, ghi nhận & phản hồi tích cực",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d35_v1",
+        "word": "appreciate",
+        "ipa": "/əˈpriːʃieɪt/",
+        "pos": "v",
+        "meaning": "trân trọng, cảm kích (lịch sự, chuyên nghiệp hơn thank)",
+        "collocation": "truly appreciate your support",
+        "example": "I truly appreciate your help with the client presentation.",
+        "exampleVi": "Tôi thực sự cảm kích sự giúp đỡ của bạn cho bài thuyết trình khách hàng.",
+        "audioWord": "audio/d35_v1_w.mp3",
+        "audioExample": "audio/d35_v1_e.mp3"
+      },
+      {
+        "id": "d35_v2",
+        "word": "prompt",
+        "ipa": "/prɑːmpt/",
+        "pos": "adj",
+        "meaning": "nhanh chóng, kịp thời",
+        "collocation": "a prompt reply",
+        "example": "Thank you for your prompt response to my inquiry.",
+        "exampleVi": "Cảm ơn bạn đã phản hồi nhanh chóng yêu cầu hỏi thông tin của tôi.",
+        "audioWord": "audio/d35_v2_w.mp3",
+        "audioExample": "audio/d35_v2_e.mp3"
+      },
+      {
+        "id": "d35_v3",
+        "word": "thorough",
+        "ipa": "/ˈθɜːroʊ/",
+        "pos": "adj",
+        "meaning": "kỹ lưỡng, chu đáo, chi tiết",
+        "collocation": "a thorough review",
+        "example": "Great job on such a thorough analysis of the user data.",
+        "exampleVi": "Làm tốt lắm với bản phân tích dữ liệu người dùng cực kỳ kỹ lưỡng như vậy.",
+        "audioWord": "audio/d35_v3_w.mp3",
+        "audioExample": "audio/d35_v3_e.mp3"
+      },
+      {
+        "id": "d35_v4",
+        "word": "valuable",
+        "ipa": "/ˈvæljuəbl/",
+        "pos": "adj",
+        "meaning": "giá trị, rất hữu ích",
+        "collocation": "valuable feedback",
+        "example": "Your feedback was really valuable for improving the landing page.",
+        "exampleVi": "Góp ý của bạn thực sự rất giá trị để cải thiện trang đích.",
+        "audioWord": "audio/d35_v4_w.mp3",
+        "audioExample": "audio/d35_v4_e.mp3"
+      },
+      {
+        "id": "d35_v5",
+        "word": "shout-out",
+        "ipa": "/ˈʃaʊt aʊt/",
+        "pos": "n",
+        "meaning": "lời khen ngợi, ghi nhận công khai trong nhóm",
+        "collocation": "give a quick shout-out to",
+        "example": "Big shout-out to Lan for fixing the checkout bug so fast!",
+        "exampleVi": "Gửi lời khen lớn tới Lan vì đã sửa lỗi thanh toán cực kỳ nhanh!",
+        "audioWord": "audio/d35_v5_w.mp3",
+        "audioExample": "audio/d35_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I really appreciate your [danh từ/V-ing] on [công việc/dự án].",
+      "usage": "Bày tỏ lời cảm ơn chân thành, chuyên nghiệp và nêu rõ điều bạn ghi nhận ở đồng nghiệp hoặc khách hàng.",
+      "examples": [
+        {
+          "en": "I really appreciate your thorough feedback on the product roadmap.",
+          "vi": "Tôi thực sự cảm kích những góp ý kỹ lưỡng của bạn về lộ trình sản phẩm.",
+          "audio": "audio/d35_p1.mp3"
+        },
+        {
+          "en": "I really appreciate your jumping in to help on the urgent demo.",
+          "vi": "Tôi thực sự trân trọng việc bạn đã vào hỗ trợ buổi demo khẩn cấp.",
+          "audio": "audio/d35_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d35_q1",
+        "kind": "fill",
+        "prompt": "Thank you for your ___ reply—it helped us move forward right away.",
+        "options": [
+          "prompt",
+          "alternative",
+          "attached",
+          "brief"
+        ],
+        "answer": 0,
+        "explain": "'prompt reply' là cụm chuẩn nghĩa là phản hồi nhanh chóng, kịp thời."
+      },
+      {
+        "id": "d35_q2",
+        "kind": "fill",
+        "prompt": "I'd like to give a quick ___ to the QA team for catching that issue.",
+        "options": [
+          "subject line",
+          "attachment",
+          "shout-out",
+          "takeaway"
+        ],
+        "answer": 2,
+        "explain": "'give a shout-out to...' nghĩa là gửi lời khen ngợi, ghi nhận công khai trong nhóm."
+      },
+      {
+        "id": "d35_q3",
+        "kind": "listen",
+        "audioText": "We truly appreciate your valuable input during yesterday's design review.",
+        "audio": "audio/d35_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ phàn nàn về buổi duyệt thiết kế hôm qua.",
+          "Họ cảm ơn những đóng góp giá trị trong buổi duyệt thiết kế hôm qua.",
+          "Họ muốn dời buổi duyệt thiết kế sang ngày mai.",
+          "Họ cần thêm ngân sách cho nhóm thiết kế."
+        ],
+        "answer": 1,
+        "explain": "'truly appreciate your valuable input' nghĩa là thực sự cảm kích đóng góp giá trị của bạn."
+      },
+      {
+        "id": "d35_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi thực sự cảm kích bản rà soát kỹ lưỡng của bạn về hợp đồng.'",
+        "words": [
+          "I",
+          "really",
+          "appreciate",
+          "your",
+          "thorough",
+          "review",
+          "of",
+          "the",
+          "contract."
+        ],
+        "answerText": "I really appreciate your thorough review of the contract.",
+        "explain": "Cấu trúc chuẩn: I really appreciate + your + tính từ + danh từ."
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "phase": 2,
+    "week": 5,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 5: Trao đổi email & tin nhắn dự án",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "dialogue": {
+      "title": "Project Email & Message Exchange",
+      "context": "Lan và David trao đổi qua tin nhắn công việc về bản đề xuất tiếp thị quý 2.",
+      "lines": [
+        {
+          "speaker": "Lan",
+          "voice": "female",
+          "en": "Hi David, I'm reaching out regarding the Q2 marketing proposal.",
+          "vi": "Chào David, tôi liên hệ liên quan đến bản đề xuất tiếp thị quý 2.",
+          "audio": "audio/d36_l1.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Hi Lan! Thanks for the prompt message. Is the draft ready?",
+          "vi": "Chào Lan! Cảm ơn vì tin nhắn nhanh chóng. Bản nháp xong chưa?",
+          "audio": "audio/d36_l2.mp3"
+        },
+        {
+          "speaker": "Lan",
+          "voice": "female",
+          "en": "Yes, I just sent an email with the attachment and a brief overview.",
+          "vi": "Rồi, tôi vừa gửi email kèm tệp đính kèm và một bản tóm tắt ngắn.",
+          "audio": "audio/d36_l3.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Great! Could you spare a minute to share the key takeaways here?",
+          "vi": "Tuyệt! Bạn có thể dành một phút chia sẻ các điểm cốt lõi ở đây không?",
+          "audio": "audio/d36_l4.mp3"
+        },
+        {
+          "speaker": "Lan",
+          "voice": "female",
+          "en": "Sure. We cut ad costs by ten percent. Would you mind taking a quick look today?",
+          "vi": "Được chứ. Chúng tôi đã giảm 10% chi phí quảng cáo. Bạn có phiền xem qua nhanh trong hôm nay không?",
+          "audio": "audio/d36_l5.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Unfortunately, I'm at capacity right now. As an alternative, I can review it tomorrow morning.",
+          "vi": "Tiếc là hiện tại tôi đang kín lịch. Như phương án thay thế, tôi có thể duyệt vào sáng mai.",
+          "audio": "audio/d36_l6.mp3"
+        },
+        {
+          "speaker": "Lan",
+          "voice": "female",
+          "en": "That works! I really appreciate your thorough feedback. Best regards!",
+          "vi": "Như vậy ổn lắm! Tôi thực sự cảm kích góp ý kỹ lưỡng của bạn. Trân trọng!",
+          "audio": "audio/d36_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d36_q1",
+        "kind": "fill",
+        "prompt": "I am writing ___ the partnership agreement we discussed last week.",
+        "options": [
+          "regarding",
+          "appreciating",
+          "delegating",
+          "sparing"
+        ],
+        "answer": 0,
+        "explain": "'regarding' là giới từ chuẩn trong email nghĩa là 'về / liên quan đến'."
+      },
+      {
+        "id": "d36_q2",
+        "kind": "fill",
+        "prompt": "Please ___ the updated price list for your reference.",
+        "options": [
+          "give a hand",
+          "find attached",
+          "reach out",
+          "get back"
+        ],
+        "answer": 1,
+        "explain": "'Please find attached + tài liệu' là mẫu câu gửi tệp đính kèm quen thuộc."
+      },
+      {
+        "id": "d36_q3",
+        "kind": "fill",
+        "prompt": "Could you ___ at my slide deck before the client call?",
+        "options": [
+          "take a quick look",
+          "do a shout-out",
+          "at capacity",
+          "for your reference"
+        ],
+        "answer": 0,
+        "explain": "'take a quick look at...' nghĩa là xem qua nhanh giúp."
+      },
+      {
+        "id": "d36_q4",
+        "kind": "fill",
+        "prompt": "I have too much ___ right now, so I'll need to push this task to Monday.",
+        "options": [
+          "in my subject line",
+          "on my plate",
+          "with my attachment",
+          "by my regards"
+        ],
+        "answer": 1,
+        "explain": "'have too much on my plate' diễn tả đang gánh quá nhiều đầu việc."
+      },
+      {
+        "id": "d36_q5",
+        "kind": "fill",
+        "prompt": "We can't meet at 2 PM, so let's suggest an ___ time.",
+        "options": [
+          "appreciate",
+          "unfortunately",
+          "alternative",
+          "overview"
+        ],
+        "answer": 2,
+        "explain": "'alternative' (phương án/lựa chọn thay thế) đứng trước 'time' để chỉ khung giờ thay thế."
+      },
+      {
+        "id": "d36_q6",
+        "kind": "fill",
+        "prompt": "Thanks again for your ___ suggestions—they made the report much clearer.",
+        "options": [
+          "valuable",
+          "attached",
+          "capacity",
+          "favor"
+        ],
+        "answer": 0,
+        "explain": "'valuable suggestions' nghĩa là những gợi ý giá trị, hữu ích."
+      },
+      {
+        "id": "d36_q7",
+        "kind": "listen",
+        "audioText": "I'll check with the finance team and get back to you before 5 PM.",
+        "audio": "audio/d36_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói sẽ hỏi nhóm tài chính và phản hồi trước 5 giờ chiều.",
+          "Nhóm tài chính đã nghỉ làm lúc 5 giờ chiều.",
+          "Người nói không đồng ý với báo cáo của nhóm tài chính.",
+          "Người nói yêu cầu gửi lại hóa đơn sau 5 giờ chiều."
+        ],
+        "answer": 0,
+        "explain": "'check with the finance team and get back to you before 5 PM' nghĩa là hỏi nhóm tài chính và phản hồi lại trước 5 giờ chiều."
+      },
+      {
+        "id": "d36_q8",
+        "kind": "listen",
+        "audioText": "Big shout-out to Minh for giving us a hand with the urgent client deck.",
+        "audio": "audio/d36_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Minh đang xin nghỉ phép vào tuần tới.",
+          "Nhóm gửi lời khen ngợi Minh vì đã phụ giúp bộ slide gấp cho khách hàng.",
+          "Minh quên gửi bộ slide cho khách hàng.",
+          "Khách hàng yêu cầu Minh thuyết trình lại."
+        ],
+        "answer": 1,
+        "explain": "'shout-out to Minh' (lời khen dành cho Minh) và 'giving us a hand' (đã phụ giúp một tay)."
+      },
+      {
+        "id": "d36_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn có phiền gửi bản tóm tắt ngắn qua email không?'",
+        "words": [
+          "Would",
+          "you",
+          "mind",
+          "sending",
+          "a",
+          "brief",
+          "overview",
+          "by",
+          "email?"
+        ],
+        "answerText": "Would you mind sending a brief overview by email?",
+        "explain": "Sau 'Would you mind' dùng V-ing ('sending') + cụm danh từ 'a brief overview'."
+      },
+      {
+        "id": "d36_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi thực sự cảm kích phản hồi nhanh chóng của bạn.'",
+        "words": [
+          "I",
+          "really",
+          "appreciate",
+          "your",
+          "prompt",
+          "response."
+        ],
+        "answerText": "I really appreciate your prompt response.",
+        "explain": "Mẫu câu cảm ơn chuyên nghiệp: I really appreciate + your prompt response."
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "phase": 2,
+    "week": 5,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 5",
+    "topic": "Email & Tin nhắn công việc lịch sự",
+    "estimatedMinutes": 3,
+    "message": "Chúc mừng bạn đã hoàn thành Tuần 5 về email và tin nhắn công sở! Hôm nay hãy nghỉ ngơi nhẹ nhàng, ôn vài thẻ SRS hoặc học bù bài còn thiếu để giữ vững streak.",
+    "tip": "Mẹo: Hãy thử áp dụng ngay 1–2 cụm như 'Please find attached' hoặc 'I really appreciate...' vào email hay tin nhắn công việc đầu tuần tới để nhớ lâu tự nhiên.",
+    "weekDays": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  },
+  {
+    "day": 38,
+    "phase": 2,
+    "week": 6,
+    "type": "daily",
+    "title": "Đặt lịch họp & chốt khung giờ phù hợp",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d38_v1",
+        "word": "availability",
+        "ipa": "/əˌveɪləˈbɪləti/",
+        "pos": "n",
+        "meaning": "thời gian rảnh, khung giờ trống để họp",
+        "collocation": "share your availability",
+        "example": "Could you share your availability for a 30-minute sync this week?",
+        "exampleVi": "Bạn có thể chia sẻ khung giờ rảnh cho buổi họp đồng bộ 30 phút tuần này không?",
+        "audioWord": "audio/d38_v1_w.mp3",
+        "audioExample": "audio/d38_v1_e.mp3"
+      },
+      {
+        "id": "d38_v2",
+        "word": "time slot",
+        "ipa": "/taɪm slɑːt/",
+        "pos": "n",
+        "meaning": "khung giờ (để họp hoặc hẹn)",
+        "collocation": "pick an open time slot",
+        "example": "The 10 AM time slot works best for both teams.",
+        "exampleVi": "Khung giờ 10 giờ sáng là phù hợp nhất cho cả hai nhóm.",
+        "audioWord": "audio/d38_v2_w.mp3",
+        "audioExample": "audio/d38_v2_e.mp3"
+      },
+      {
+        "id": "d38_v3",
+        "word": "calendar invite",
+        "ipa": "/ˈkælɪndər ˈɪnvaɪt/",
+        "pos": "n",
+        "meaning": "lời mời họp trên lịch điện tử",
+        "collocation": "send out a calendar invite",
+        "example": "Once we agree on a time, I'll send out the calendar invite.",
+        "exampleVi": "Sau khi chúng ta chốt giờ, tôi sẽ gửi lời mời họp qua lịch.",
+        "audioWord": "audio/d38_v3_w.mp3",
+        "audioExample": "audio/d38_v3_e.mp3"
+      },
+      {
+        "id": "d38_v4",
+        "word": "time zone",
+        "ipa": "/taɪm zoʊn/",
+        "pos": "n",
+        "meaning": "múi giờ",
+        "collocation": "across different time zones",
+        "example": "Please specify the time zone so nobody misses the call.",
+        "exampleVi": "Vui lòng ghi rõ múi giờ để không ai bị lỡ cuộc gọi.",
+        "audioWord": "audio/d38_v4_w.mp3",
+        "audioExample": "audio/d38_v4_e.mp3"
+      },
+      {
+        "id": "d38_v5",
+        "word": "push back",
+        "ipa": "/pʊʃ bæk/",
+        "pos": "phr",
+        "meaning": "lùi lịch, dời thời gian sang muộn hơn",
+        "collocation": "push back the meeting",
+        "example": "Could we push back our call by thirty minutes?",
+        "exampleVi": "Chúng ta có thể lùi cuộc gọi lại ba mươi phút được không?",
+        "audioWord": "audio/d38_v5_w.mp3",
+        "audioExample": "audio/d38_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Does [khung giờ 1] work for you, or would [khung giờ 2] be better?",
+      "usage": "Đề xuất sẵn 2 phương án khung giờ khi đặt lịch họp để giảm số lần nhắn tin qua lại.",
+      "examples": [
+        {
+          "en": "Does Tuesday at 2 PM work for you, or would Wednesday morning be better?",
+          "vi": "Thứ Ba lúc 2 giờ chiều có tiện cho bạn không, hay sáng thứ Tư sẽ tốt hơn?",
+          "audio": "audio/d38_p1.mp3"
+        },
+        {
+          "en": "Does 9:30 AM ICT work for you, or would an afternoon time slot be better?",
+          "vi": "9 giờ 30 sáng giờ Việt Nam có ổn với bạn không, hay khung giờ buổi chiều sẽ tiện hơn?",
+          "audio": "audio/d38_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d38_q1",
+        "kind": "fill",
+        "prompt": "Let me know your ___ next week so we can book a quick demo.",
+        "options": [
+          "availability",
+          "attachment",
+          "objective",
+          "blocker"
+        ],
+        "answer": 0,
+        "explain": "'availability' là thời gian rảnh, khung giờ trống để đặt lịch."
+      },
+      {
+        "id": "d38_q2",
+        "kind": "fill",
+        "prompt": "I have a conflict at 3 PM, so could we ___ the call to 4 PM?",
+        "options": [
+          "finalize",
+          "push back",
+          "resolve",
+          "appreciate"
+        ],
+        "answer": 1,
+        "explain": "'push back' nghĩa là lùi lịch cuộc họp/cuộc gọi sang khung giờ muộn hơn."
+      },
+      {
+        "id": "d38_q3",
+        "kind": "listen",
+        "audioText": "I've just sent a calendar invite for the 11 AM time slot in your local time zone.",
+        "audio": "audio/d38_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đã hủy cuộc họp lúc 11 giờ sáng.",
+          "Người nói vừa gửi lời mời lịch họp lúc 11 giờ sáng theo múi giờ người nhận.",
+          "Người nói không biết múi giờ của người nhận.",
+          "Người nói muốn họp vào buổi tối."
+        ],
+        "answer": 1,
+        "explain": "'sent a calendar invite' (gửi lời mời lịch) + '11 AM time slot in your local time zone' (khung giờ 11h sáng theo múi giờ địa phương của bạn)."
+      },
+      {
+        "id": "d38_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Thứ Năm lúc 10 giờ có tiện cho bạn không, hay thứ Sáu sẽ tốt hơn?'",
+        "words": [
+          "Does",
+          "Thursday",
+          "at",
+          "10",
+          "work",
+          "for",
+          "you,",
+          "or",
+          "would",
+          "Friday",
+          "be",
+          "better?"
+        ],
+        "answerText": "Does Thursday at 10 work for you, or would Friday be better?",
+        "explain": "Mẫu câu chốt lịch nhanh: Does [giờ 1] work for you, or would [giờ 2] be better?"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "phase": 2,
+    "week": 6,
+    "type": "daily",
+    "title": "Mở đầu cuộc họp & nêu mục tiêu (agenda)",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d39_v1",
+        "word": "kick off",
+        "ipa": "/kɪk ɔːf/",
+        "pos": "phr v",
+        "meaning": "bắt đầu, khởi động (cuộc họp, dự án)",
+        "collocation": "kick off the meeting",
+        "example": "Thanks for joining—let's kick off the meeting right on time.",
+        "exampleVi": "Cảm ơn mọi người đã tham gia—hãy bắt đầu cuộc họp đúng giờ nhé.",
+        "audioWord": "audio/d39_v1_w.mp3",
+        "audioExample": "audio/d39_v1_e.mp3"
+      },
+      {
+        "id": "d39_v2",
+        "word": "agenda",
+        "ipa": "/əˈdʒendə/",
+        "pos": "n",
+        "meaning": "chương trình họp, danh sách nội dung cần bàn",
+        "collocation": "stick to the agenda",
+        "example": "We have three main items on today's agenda.",
+        "exampleVi": "Chúng ta có ba nội dung chính trong chương trình họp hôm nay.",
+        "audioWord": "audio/d39_v2_w.mp3",
+        "audioExample": "audio/d39_v2_e.mp3"
+      },
+      {
+        "id": "d39_v3",
+        "word": "objective",
+        "ipa": "/əbˈdʒektɪv/",
+        "pos": "n",
+        "meaning": "mục tiêu cụ thể cần đạt được",
+        "collocation": "our main objective today",
+        "example": "Our main objective is to agree on the launch checklist.",
+        "exampleVi": "Mục tiêu chính của chúng ta là thống nhất danh sách kiểm tra trước ngày ra mắt.",
+        "audioWord": "audio/d39_v3_w.mp3",
+        "audioExample": "audio/d39_v3_e.mp3"
+      },
+      {
+        "id": "d39_v4",
+        "word": "walk through",
+        "ipa": "/wɔːk θruː/",
+        "pos": "phr v",
+        "meaning": "trình bày lần lượt, dẫn dắt đi qua từng phần",
+        "collocation": "walk through the presentation",
+        "example": "First, Khoa will walk us through the latest user metrics.",
+        "exampleVi": "Đầu tiên, Khoa sẽ dẫn dắt chúng ta đi qua các chỉ số người dùng mới nhất.",
+        "audioWord": "audio/d39_v4_w.mp3",
+        "audioExample": "audio/d39_v4_e.mp3"
+      },
+      {
+        "id": "d39_v5",
+        "word": "on the same page",
+        "ipa": "/ɑːn ðə seɪm peɪdʒ/",
+        "pos": "phr",
+        "meaning": "hiểu thống nhất, đồng bộ thông tin với nhau",
+        "collocation": "get everyone on the same page",
+        "example": "Let's review the scope so everyone is on the same page.",
+        "exampleVi": "Hãy rà lại phạm vi công việc để mọi người đều hiểu thống nhất với nhau.",
+        "audioWord": "audio/d39_v5_w.mp3",
+        "audioExample": "audio/d39_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Let's kick off today's meeting by [V-ing] so we're all on the same page.",
+      "usage": "Mở đầu cuộc họp ngắn gọn, chủ động kiểm soát nội dung và giúp cả nhóm nắm chung bối cảnh ngay từ phút đầu.",
+      "examples": [
+        {
+          "en": "Let's kick off today's meeting by reviewing the agenda so we're all on the same page.",
+          "vi": "Hãy mở đầu cuộc họp hôm nay bằng việc điểm qua chương trình họp để mọi người cùng nắm rõ.",
+          "audio": "audio/d39_p1.mp3"
+        },
+        {
+          "en": "Let's kick off today's meeting by walking through the Q2 goals so we're all on the same page.",
+          "vi": "Hãy bắt đầu cuộc họp hôm nay bằng việc đi qua các mục tiêu quý 2 để cả nhóm hiểu thống nhất.",
+          "audio": "audio/d39_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d39_q1",
+        "kind": "fill",
+        "prompt": "To save time, let's stick to the ___ and save side topics for later.",
+        "options": [
+          "time zone",
+          "agenda",
+          "attachment",
+          "shout-out"
+        ],
+        "answer": 1,
+        "explain": "'stick to the agenda' nghĩa là bám sát chương trình họp đã định."
+      },
+      {
+        "id": "d39_q2",
+        "kind": "fill",
+        "prompt": "Anna will ___ the new onboarding flow step by step.",
+        "options": [
+          "walk us through",
+          "get us back",
+          "do us a favor",
+          "spare us a minute"
+        ],
+        "answer": 0,
+        "explain": "'walk someone through something' nghĩa là trình bày lần lượt từng bước cho ai đó."
+      },
+      {
+        "id": "d39_q3",
+        "kind": "listen",
+        "audioText": "Our main objective today is to align on the release date and get everyone on the same page.",
+        "audio": "audio/d39_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Mục tiêu hôm nay là chốt ngày phát hành và giúp mọi người hiểu thống nhất.",
+          "Cuộc họp hôm nay bị hoãn sang ngày phát hành.",
+          "Mọi người đang đọc nhầm trang tài liệu.",
+          "Nhóm quyết định hủy kế hoạch phát hành."
+        ],
+        "answer": 0,
+        "explain": "'main objective' (mục tiêu chính) và 'get everyone on the same page' (giúp mọi người hiểu thống nhất)."
+      },
+      {
+        "id": "d39_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy bắt đầu cuộc họp bằng việc xem qua mục tiêu.'",
+        "words": [
+          "Let's",
+          "kick",
+          "off",
+          "the",
+          "meeting",
+          "by",
+          "reviewing",
+          "our",
+          "objectives."
+        ],
+        "answerText": "Let's kick off the meeting by reviewing our objectives.",
+        "explain": "Cấu trúc: Let's kick off + cuộc họp + by + V-ing."
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "phase": 2,
+    "week": 6,
+    "type": "daily",
+    "title": "Nhắc tiến độ (follow up) tinh tế không gây áp lực",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d40_v1",
+        "word": "follow-up",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "pos": "n",
+        "meaning": "tin nhắn/email nhắc tiến độ hoặc theo dõi tiếp",
+        "collocation": "send a quick follow-up",
+        "example": "I'm sending a quick follow-up on the contract we shared last Friday.",
+        "exampleVi": "Tôi gửi tin nhắn hỏi thăm nhanh tiến độ hợp đồng mà chúng tôi chia sẻ thứ Sáu tuần trước.",
+        "audioWord": "audio/d40_v1_w.mp3",
+        "audioExample": "audio/d40_v1_e.mp3"
+      },
+      {
+        "id": "d40_v2",
+        "word": "gentle reminder",
+        "ipa": "/ˈdʒentl rɪˈmaɪndər/",
+        "pos": "n",
+        "meaning": "lời nhắc nhẹ nhàng, lịch sự",
+        "collocation": "a gentle reminder about the form",
+        "example": "Just a gentle reminder to submit your timesheet before 5 PM.",
+        "exampleVi": "Chỉ là một lời nhắc nhẹ để bạn nộp bảng chấm công trước 5 giờ chiều nhé.",
+        "audioWord": "audio/d40_v2_w.mp3",
+        "audioExample": "audio/d40_v2_e.mp3"
+      },
+      {
+        "id": "d40_v3",
+        "word": "status update",
+        "ipa": "/ˈsteɪtəs ˈʌpdeɪt/",
+        "pos": "n",
+        "meaning": "cập nhật tình trạng, tiến độ công việc",
+        "collocation": "share a brief status update",
+        "example": "Could you share a brief status update on the mobile redesign?",
+        "exampleVi": "Bạn có thể chia sẻ cập nhật tiến độ ngắn gọn về việc thiết kế lại ứng dụng di động không?",
+        "audioWord": "audio/d40_v3_w.mp3",
+        "audioExample": "audio/d40_v3_e.mp3"
+      },
+      {
+        "id": "d40_v4",
+        "word": "blocker",
+        "ipa": "/ˈblɑːkər/",
+        "pos": "n",
+        "meaning": "trở ngại, vướng mắc đang làm chậm tiến độ",
+        "collocation": "flag any blockers early",
+        "example": "Please flag any blockers early so the team can jump in.",
+        "exampleVi": "Vui lòng báo sớm mọi vướng mắc để cả nhóm có thể vào hỗ trợ kịp thời.",
+        "audioWord": "audio/d40_v4_w.mp3",
+        "audioExample": "audio/d40_v4_e.mp3"
+      },
+      {
+        "id": "d40_v5",
+        "word": "touch base",
+        "ipa": "/tʌtʃ beɪs/",
+        "pos": "phr v",
+        "meaning": "kết nối nhanh để hỏi thăm/cập nhật tình hình",
+        "collocation": "touch base before the demo",
+        "example": "Let's touch base on Wednesday to see how the testing is going.",
+        "exampleVi": "Hãy kết nối nhanh vào thứ Tư để xem việc kiểm thử đang diễn ra thế nào nhé.",
+        "audioWord": "audio/d40_v5_w.mp3",
+        "audioExample": "audio/d40_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Just following up on [đầu việc] — is there anything blocking you on your end?",
+      "usage": "Nhắc tiến độ một cách tinh tế bằng cách hỏi xem đối phương có gặp vướng mắc cần hỗ trợ không, thay vì hối thúc gay gắt.",
+      "examples": [
+        {
+          "en": "Just following up on the API integration — is there anything blocking you on your end?",
+          "vi": "Mình hỏi thăm tiến độ tích hợp API một chút — bên bạn có đang vướng gì cần hỗ trợ không?",
+          "audio": "audio/d40_p1.mp3"
+        },
+        {
+          "en": "Just following up on the legal sign-off — is there anything blocking you on your end?",
+          "vi": "Mình nhắc nhẹ phần duyệt pháp lý — bên bạn có gặp trở ngại nào không?",
+          "audio": "audio/d40_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d40_q1",
+        "kind": "fill",
+        "prompt": "Just a ___ that the client feedback form closes at noon today.",
+        "options": [
+          "time slot",
+          "gentle reminder",
+          "calendar invite",
+          "brief overview"
+        ],
+        "answer": 1,
+        "explain": "'gentle reminder' là lời nhắc nhẹ nhàng, lịch sự không gây áp lực."
+      },
+      {
+        "id": "d40_q2",
+        "kind": "fill",
+        "prompt": "Are there any ___ stopping you from finishing the report today?",
+        "options": [
+          "blockers",
+          "agendas",
+          "takeaways",
+          "favors"
+        ],
+        "answer": 0,
+        "explain": "'blockers' chỉ những vướng mắc, trở ngại làm chậm tiến độ công việc."
+      },
+      {
+        "id": "d40_q3",
+        "kind": "listen",
+        "audioText": "Hi Tuan, I wanted to touch base and get a quick status update on the landing page.",
+        "audio": "audio/d40_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói muốn kết nối nhanh để cập nhật tiến độ trang đích.",
+          "Người nói báo rằng trang đích đã ngừng hoạt động.",
+          "Người nói yêu cầu Tuấn thiết kế lại logo.",
+          "Người nói muốn hủy dự án trang đích."
+        ],
+        "answer": 0,
+        "explain": "'touch base' (kết nối nhanh) + 'status update on the landing page' (cập nhật tiến độ trang đích)."
+      },
+      {
+        "id": "d40_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chỉ là một lời nhắc nhẹ về bản nháp ngân sách.'",
+        "words": [
+          "Just",
+          "a",
+          "gentle",
+          "reminder",
+          "about",
+          "the",
+          "budget",
+          "draft."
+        ],
+        "answerText": "Just a gentle reminder about the budget draft.",
+        "explain": "Cấu trúc nhắc lịch sự: Just a gentle reminder about + đầu việc."
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "phase": 2,
+    "week": 6,
+    "type": "daily",
+    "title": "Báo cáo kết quả đã hoàn thành (Present Perfect)",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d41_v1",
+        "word": "finalize",
+        "ipa": "/ˈfaɪnəlaɪz/",
+        "pos": "v",
+        "meaning": "hoàn thiện bản cuối, chốt xong",
+        "collocation": "finalize the Q3 plan",
+        "example": "We have finalized the hiring plan for the engineering team.",
+        "exampleVi": "Chúng tôi đã chốt xong kế hoạch tuyển dụng cho đội ngũ kỹ sư.",
+        "audioWord": "audio/d41_v1_w.mp3",
+        "audioExample": "audio/d41_v1_e.mp3"
+      },
+      {
+        "id": "d41_v2",
+        "word": "milestone",
+        "ipa": "/ˈmaɪlstoʊn/",
+        "pos": "n",
+        "meaning": "cột mốc quan trọng của dự án",
+        "collocation": "hit a major milestone",
+        "example": "The product team has reached its first launch milestone.",
+        "exampleVi": "Nhóm sản phẩm đã đạt được cột mốc ra mắt đầu tiên.",
+        "audioWord": "audio/d41_v2_w.mp3",
+        "audioExample": "audio/d41_v2_e.mp3"
+      },
+      {
+        "id": "d41_v3",
+        "word": "ahead of schedule",
+        "ipa": "/əˈhed əv ˈskedʒuːl/",
+        "pos": "phr",
+        "meaning": "sớm hơn kế hoạch, vượt tiến độ",
+        "collocation": "complete ahead of schedule",
+        "example": "Thanks to great teamwork, we've finished two days ahead of schedule.",
+        "exampleVi": "Nhờ phối hợp nhóm rất tốt, chúng tôi đã hoàn thành sớm hơn kế hoạch hai ngày.",
+        "audioWord": "audio/d41_v3_w.mp3",
+        "audioExample": "audio/d41_v3_e.mp3"
+      },
+      {
+        "id": "d41_v4",
+        "word": "resolve",
+        "ipa": "/rɪˈzɑːlv/",
+        "pos": "v",
+        "meaning": "giải quyết dứt điểm (lỗi, sự cố)",
+        "collocation": "resolve a payment issue",
+        "example": "Our engineers have resolved the server issue reported this morning.",
+        "exampleVi": "Các kỹ sư của chúng tôi đã giải quyết xong lỗi máy chủ được báo sáng nay.",
+        "audioWord": "audio/d41_v4_w.mp3",
+        "audioExample": "audio/d41_v4_e.mp3"
+      },
+      {
+        "id": "d41_v5",
+        "word": "deliverable",
+        "ipa": "/dɪˈlɪvərəbl/",
+        "pos": "n",
+        "meaning": "đầu mục, sản phẩm bàn giao cụ thể",
+        "collocation": "submit all deliverables on time",
+        "example": "We have delivered all key deliverables for Phase 1.",
+        "exampleVi": "Chúng tôi đã bàn giao đầy đủ tất cả các đầu mục chính của Giai đoạn 1.",
+        "audioWord": "audio/d41_v5_w.mp3",
+        "audioExample": "audio/d41_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "We have already [V3/ed] [đầu việc], and we are now [V-ing] [bước tiếp theo].",
+      "usage": "Dùng thì Hiện tại hoàn thành (Present Perfect) để báo cáo kết quả đã hoàn tất có tác động đến hiện tại, rồi nối tự nhiên sang bước kế tiếp.",
+      "examples": [
+        {
+          "en": "We have already finalized the design mockups, and we are now preparing the client demo.",
+          "vi": "Chúng tôi đã hoàn thiện xong bản mẫu thiết kế, và hiện đang chuẩn bị buổi demo cho khách hàng.",
+          "audio": "audio/d41_p1.mp3"
+        },
+        {
+          "en": "We have already resolved the checkout bug, and we are now running final tests.",
+          "vi": "Chúng tôi đã xử lý xong lỗi thanh toán, và hiện đang chạy kiểm thử lần cuối.",
+          "audio": "audio/d41_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d41_q1",
+        "kind": "fill",
+        "prompt": "Good news—we ___ the contract terms with the vendor.",
+        "options": [
+          "have finalized",
+          "finalizing",
+          "are finalize",
+          "has finalized"
+        ],
+        "answer": 0,
+        "explain": "Chủ ngữ 'we' dùng 'have + V3/ed' ('have finalized') để báo cáo kết quả đã xong."
+      },
+      {
+        "id": "d41_q2",
+        "kind": "fill",
+        "prompt": "Because the team worked smoothly, we completed the sprint ___.",
+        "options": [
+          "at capacity",
+          "ahead of schedule",
+          "for your reference",
+          "on my plate"
+        ],
+        "answer": 1,
+        "explain": "'ahead of schedule' nghĩa là hoàn thành sớm hơn kế hoạch, vượt tiến độ."
+      },
+      {
+        "id": "d41_q3",
+        "kind": "listen",
+        "audioText": "We have resolved the login error and uploaded all deliverables for this milestone.",
+        "audio": "audio/d41_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nhóm vẫn đang tìm nguyên nhân lỗi đăng nhập.",
+          "Nhóm đã sửa xong lỗi đăng nhập và tải lên đủ sản phẩm bàn giao cho cột mốc này.",
+          "Nhóm cần gia hạn thêm thời gian cho cột mốc này.",
+          "Khách hàng không thể tải xuống sản phẩm bàn giao."
+        ],
+        "answer": 1,
+        "explain": "'have resolved the login error' (đã sửa xong lỗi đăng nhập) và 'uploaded all deliverables for this milestone' (đã tải đủ đầu mục bàn giao cho cột mốc này)."
+      },
+      {
+        "id": "d41_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi đã đạt cột mốc đầu tiên sớm hơn kế hoạch.'",
+        "words": [
+          "We",
+          "have",
+          "reached",
+          "our",
+          "first",
+          "milestone",
+          "ahead",
+          "of",
+          "schedule."
+        ],
+        "answerText": "We have reached our first milestone ahead of schedule.",
+        "explain": "Thì Hiện tại hoàn thành: We have + V3 ('reached') + tân ngữ + 'ahead of schedule'."
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "phase": 2,
+    "week": 6,
+    "type": "daily",
+    "title": "Chốt đầu việc (action items) & hạn chót (deadline)",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d42_v1",
+        "word": "action item",
+        "ipa": "/ˈækʃn ˈaɪtəm/",
+        "pos": "n",
+        "meaning": "đầu việc cụ thể cần triển khai sau cuộc họp",
+        "collocation": "assign clear action items",
+        "example": "Let's list our key action items before ending the call.",
+        "exampleVi": "Hãy liệt kê các đầu việc chính cần làm trước khi kết thúc cuộc gọi nhé.",
+        "audioWord": "audio/d42_v1_w.mp3",
+        "audioExample": "audio/d42_v1_e.mp3"
+      },
+      {
+        "id": "d42_v2",
+        "word": "deadline",
+        "ipa": "/ˈdedlaɪn/",
+        "pos": "n",
+        "meaning": "hạn chót hoàn thành",
+        "collocation": "meet a tight deadline",
+        "example": "Is Friday at 3 PM a realistic deadline for the draft?",
+        "exampleVi": "3 giờ chiều thứ Sáu có phải là hạn chót khả thi cho bản nháp không?",
+        "audioWord": "audio/d42_v2_w.mp3",
+        "audioExample": "audio/d42_v2_e.mp3"
+      },
+      {
+        "id": "d42_v3",
+        "word": "take ownership",
+        "ipa": "/teɪk ˈoʊnərʃɪp/",
+        "pos": "phr",
+        "meaning": "nhận trách nhiệm chính cho một đầu việc",
+        "collocation": "take ownership of a task",
+        "example": "Huy will take ownership of the analytics dashboard update.",
+        "exampleVi": "Huy sẽ nhận trách nhiệm chính cho việc cập nhật bảng phân tích dữ liệu.",
+        "audioWord": "audio/d42_v3_w.mp3",
+        "audioExample": "audio/d42_v3_e.mp3"
+      },
+      {
+        "id": "d42_v4",
+        "word": "recap",
+        "ipa": "/ˈriːkæp/",
+        "pos": "v",
+        "meaning": "tóm tắt lại các ý chính đã thống nhất",
+        "collocation": "recap the next steps",
+        "example": "Before we close, let me quickly recap what we agreed on.",
+        "exampleVi": "Trước khi kết thúc, để tôi tóm tắt nhanh những gì chúng ta đã thống nhất.",
+        "audioWord": "audio/d42_v4_w.mp3",
+        "audioExample": "audio/d42_v4_e.mp3"
+      },
+      {
+        "id": "d42_v5",
+        "word": "by end of day",
+        "ipa": "/baɪ end əv deɪ/",
+        "pos": "phr",
+        "meaning": "trước cuối ngày làm việc (thường viết tắt EOD)",
+        "collocation": "deliver by end of day",
+        "example": "I'll send the updated meeting notes by end of day.",
+        "exampleVi": "Tôi sẽ gửi biên bản cuộc họp cập nhật trước cuối ngày hôm nay.",
+        "audioWord": "audio/d42_v5_w.mp3",
+        "audioExample": "audio/d42_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "To recap, [tên người] will take ownership of [đầu việc] by [hạn chót].",
+      "usage": "Chốt rõ 3 yếu tố 'Ai làm – Việc gì – Khi nào xong' ở cuối cuộc họp để không ai bỏ sót đầu việc.",
+      "examples": [
+        {
+          "en": "To recap, Mai will take ownership of the client deck by end of day Thursday.",
+          "vi": "Tóm tắt lại, Mai sẽ phụ trách bộ slide khách hàng với hạn chót là cuối ngày thứ Năm.",
+          "audio": "audio/d42_p1.mp3"
+        },
+        {
+          "en": "To recap, Duc will take ownership of the QA checklist by Friday at noon.",
+          "vi": "Tóm tắt lại, Đức sẽ chịu trách nhiệm chính cho danh sách kiểm thử trước trưa thứ Sáu.",
+          "audio": "audio/d42_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d42_q1",
+        "kind": "fill",
+        "prompt": "Who will ___ of sending the follow-up email to the partner?",
+        "options": [
+          "take ownership",
+          "kick off",
+          "touch base",
+          "walk through"
+        ],
+        "answer": 0,
+        "explain": "'take ownership of + V-ing/danh từ' nghĩa là nhận trách nhiệm chính về một đầu việc."
+      },
+      {
+        "id": "d42_q2",
+        "kind": "fill",
+        "prompt": "Let's quickly ___ the key decisions before we leave the room.",
+        "options": [
+          "reschedule",
+          "recap",
+          "delegate",
+          "attach"
+        ],
+        "answer": 1,
+        "explain": "'recap' nghĩa là tóm tắt lại nhanh những nội dung, quyết định đã thống nhất."
+      },
+      {
+        "id": "d42_q3",
+        "kind": "listen",
+        "audioText": "I'll share all action items and deadlines in Slack by end of day.",
+        "audio": "audio/d42_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói sẽ chia sẻ đầu việc và hạn chót trên Slack trước cuối ngày.",
+          "Người nói muốn dời hạn chót sang cuối tháng.",
+          "Người nói quên ghi chú đầu việc trong cuộc họp.",
+          "Người nói sẽ gọi điện riêng cho từng thành viên."
+        ],
+        "answer": 0,
+        "explain": "'action items and deadlines' (các đầu việc và hạn chót) + 'by end of day' (trước cuối ngày)."
+      },
+      {
+        "id": "d42_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tóm tắt lại, Lan sẽ phụ trách báo cáo trước cuối ngày.'",
+        "words": [
+          "To",
+          "recap,",
+          "Lan",
+          "will",
+          "take",
+          "ownership",
+          "of",
+          "the",
+          "report",
+          "by",
+          "end",
+          "of",
+          "day."
+        ],
+        "answerText": "To recap, Lan will take ownership of the report by end of day.",
+        "explain": "Mẫu câu chốt cuối họp: To recap, [người] will take ownership of [việc] by [hạn chót]."
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "phase": 2,
+    "week": 6,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 6: Họp đồng bộ tiến độ tuần",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "dialogue": {
+      "title": "Weekly Progress Sync",
+      "context": "Sarah và Minh họp đồng bộ tiến độ đầu tuần cùng nhóm sản phẩm.",
+      "lines": [
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "Let's kick off our weekly sync. Our main objective is to review Q3 deliverables.",
+          "vi": "Hãy bắt đầu buổi họp đồng bộ tuần nhé. Mục tiêu chính của chúng ta là rà soát các đầu mục bàn giao quý 3.",
+          "audio": "audio/d43_l1.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Sounds good. We've already finalized the design milestone ahead of schedule.",
+          "vi": "Nghe ổn đấy. Chúng tôi đã chốt xong cột mốc thiết kế sớm hơn kế hoạch.",
+          "audio": "audio/d43_l2.mp3"
+        },
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "Awesome! Just a quick follow-up on the login bug. Have you resolved it?",
+          "vi": "Tuyệt vời! Hỏi thăm nhanh về lỗi đăng nhập một chút. Bạn đã xử lý xong chưa?",
+          "audio": "audio/d43_l3.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Not yet—there's a minor API blocker, so I'll touch base with the backend team.",
+          "vi": "Chưa xong—có một vướng mắc nhỏ ở API, nên tôi sẽ kết nối nhanh với nhóm backend.",
+          "audio": "audio/d43_l4.mp3"
+        },
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "Thanks for the status update. Let's get everyone on the same page before Friday.",
+          "vi": "Cảm ơn bạn đã cập nhật tiến độ. Hãy giúp cả nhóm hiểu thống nhất trước thứ Sáu nhé.",
+          "audio": "audio/d43_l5.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Got it. I'll take ownership of the fix and share a recap by end of day.",
+          "vi": "Rõ rồi. Tôi sẽ phụ trách phần sửa lỗi và gửi bản tóm tắt trước cuối ngày.",
+          "audio": "audio/d43_l6.mp3"
+        },
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "Perfect. I'll send a calendar invite for Thursday's time slot to check the action items.",
+          "vi": "Hoàn hảo. Tôi sẽ gửi lời mời lịch cho khung giờ thứ Năm để kiểm tra các đầu việc.",
+          "audio": "audio/d43_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d43_q1",
+        "kind": "fill",
+        "prompt": "Since we work in different ___, let's confirm whether 9 AM is ICT or PST.",
+        "options": [
+          "time zones",
+          "action items",
+          "deliverables",
+          "blockers"
+        ],
+        "answer": 0,
+        "explain": "'time zones' là các múi giờ khác nhau, rất cần ghi rõ khi họp xuyên quốc gia."
+      },
+      {
+        "id": "d43_q2",
+        "kind": "fill",
+        "prompt": "Before we start, let's review the ___ so we finish within 30 minutes.",
+        "options": [
+          "deadline",
+          "agenda",
+          "follow-up",
+          "availability"
+        ],
+        "answer": 1,
+        "explain": "'agenda' là chương trình họp giúp buổi họp đi đúng trọng tâm và đúng giờ."
+      },
+      {
+        "id": "d43_q3",
+        "kind": "fill",
+        "prompt": "Just a ___ about the design feedback—please add your comments today.",
+        "options": [
+          "calendar invite",
+          "gentle reminder",
+          "time slot",
+          "milestone"
+        ],
+        "answer": 1,
+        "explain": "'gentle reminder' là lời nhắc nhẹ nhàng, tinh tế."
+      },
+      {
+        "id": "d43_q4",
+        "kind": "fill",
+        "prompt": "Our team ___ all Q2 deliverables and sent them to the client.",
+        "options": [
+          "has finalized",
+          "is finalize",
+          "have finalizing",
+          "finalizes yet"
+        ],
+        "answer": 0,
+        "explain": "Dùng Hiện tại hoàn thành 'has finalized' với chủ ngữ số ít 'Our team' để báo cáo kết quả đã hoàn tất."
+      },
+      {
+        "id": "d43_q5",
+        "kind": "fill",
+        "prompt": "Can we ___ this afternoon to see if you need help with the blocker?",
+        "options": [
+          "touch base",
+          "kick off",
+          "take ownership",
+          "reschedule"
+        ],
+        "answer": 0,
+        "explain": "'touch base' nghĩa là kết nối nhanh để cập nhật tình hình."
+      },
+      {
+        "id": "d43_q6",
+        "kind": "fill",
+        "prompt": "Please make sure every ___ has a clear owner and deadline.",
+        "options": [
+          "time zone",
+          "action item",
+          "status update",
+          "availability"
+        ],
+        "answer": 1,
+        "explain": "'action item' là đầu việc cụ thể cần có người phụ trách (owner) và hạn chót (deadline)."
+      },
+      {
+        "id": "d43_q7",
+        "kind": "listen",
+        "audioText": "Does Friday at 2 PM work for you, or should we reschedule to Monday morning?",
+        "audio": "audio/d43_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói hỏi 2 giờ chiều thứ Sáu có tiện không, hay dời sang sáng thứ Hai.",
+          "Người nói xác nhận cuộc họp diễn ra vào 2 giờ chiều thứ Hai.",
+          "Người nói muốn hủy cả hai cuộc họp.",
+          "Người nói báo thứ Sáu công ty nghỉ lễ."
+        ],
+        "answer": 0,
+        "explain": "'Does Friday at 2 PM work for you' (2h chiều thứ Sáu có tiện không) và 'reschedule to Monday morning' (dời sang sáng thứ Hai)."
+      },
+      {
+        "id": "d43_q8",
+        "kind": "listen",
+        "audioText": "Good news—we have resolved the payment bug ahead of schedule.",
+        "audio": "audio/d43_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Lỗi thanh toán làm chậm tiến độ dự án.",
+          "Họ đã xử lý xong lỗi thanh toán sớm hơn kế hoạch.",
+          "Khách hàng vừa phát hiện thêm lỗi thanh toán mới.",
+          "Họ sẽ bắt đầu sửa lỗi thanh toán vào tuần tới."
+        ],
+        "answer": 1,
+        "explain": "'have resolved the payment bug' (đã giải quyết lỗi thanh toán) + 'ahead of schedule' (sớm hơn kế hoạch)."
+      },
+      {
+        "id": "d43_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi muốn kết nối nhanh để nhận cập nhật tiến độ.'",
+        "words": [
+          "I",
+          "wanted",
+          "to",
+          "touch",
+          "base",
+          "for",
+          "a",
+          "quick",
+          "status",
+          "update."
+        ],
+        "answerText": "I wanted to touch base for a quick status update.",
+        "explain": "Mẫu câu follow-up nhẹ nhàng: I wanted to touch base for + a quick status update."
+      },
+      {
+        "id": "d43_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi sẽ gửi bản tóm tắt cuộc họp trước cuối ngày.'",
+        "words": [
+          "I",
+          "will",
+          "send",
+          "the",
+          "meeting",
+          "recap",
+          "by",
+          "end",
+          "of",
+          "day."
+        ],
+        "answerText": "I will send the meeting recap by end of day.",
+        "explain": "Cấu trúc cam kết sau họp: I will send + the meeting recap + by end of day."
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "phase": 2,
+    "week": 6,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 6",
+    "topic": "Lịch họp, Xác nhận & Follow-up tiến độ",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã hoàn thành Tuần 6 và làm chủ bộ mẫu câu đặt lịch, mở họp, follow-up và chốt đầu việc. Hôm nay hãy ôn nhanh SRS hoặc học bù bài còn thiếu để giữ streak nhé.",
+    "tip": "Mẹo: Trước buổi họp tuần tới, hãy chuẩn bị sẵn 1 câu mở họp ('Let's kick off...') và 1 câu chốt đầu việc ('To recap, ... will take ownership of...') để phản xạ thật tự nhiên.",
+    "weekDays": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
+    ]
+  }
+]

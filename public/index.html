@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>English 90 — Lộ trình 90 ngày tiếng Anh</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Sticky Header -->
+    <header class="top-bar">
+      <div class="top-bar-left">
+        <button id="btn-back" class="icon-btn hidden" aria-label="Quay lại">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="brand-wrap">
+          <span class="brand-title" id="header-title">English 90</span>
+          <span class="brand-sub" id="header-sub">A1+/A2 → B1</span>
+        </div>
+      </div>
+      <div class="top-bar-right">
+        <button id="btn-speed" class="pill-btn" title="Tốc độ nghe">1.0x</button>
+        <div class="streak-pill" id="streak-pill" title="Chuỗi ngày học liên tiếp">
+          <span class="streak-flame">🔥</span>
+          <span id="streak-count">0</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main View Container -->
+    <main id="main-content" class="main-content">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Đang tải giáo án 90 ngày...</p>
+      </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Điều hướng chính">
+      <button class="nav-item active" data-tab="today">
+        <span class="nav-icon">🎯</span>
+        <span class="nav-label">Hôm nay</span>
+      </button>
+      <button class="nav-item" data-tab="roadmap">
+        <span class="nav-icon">🗺️</span>
+        <span class="nav-label">Lộ trình</span>
+      </button>
+      <button class="nav-item" data-tab="vault">
+        <span class="nav-icon">🗂️</span>
+        <span class="nav-label">Kho từ</span>
+        <span class="nav-badge hidden" id="srs-due-badge">0</span>
+      </button>
+      <button class="nav-item" data-tab="profile">
+        <span class="nav-icon">🏆</span>
+        <span class="nav-label">Hồ sơ</span>
+      </button>
+    </nav>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

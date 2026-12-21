@@ -1,0 +1,1628 @@
+[
+  {
+    "day": 61,
+    "phase": 3,
+    "week": 9,
+    "type": "daily",
+    "title": "Phrasal verbs công việc",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d61_v1",
+        "word": "set up",
+        "ipa": "/set ʌp/",
+        "pos": "phr v",
+        "meaning": "thiết lập, sắp xếp, tổ chức (cuộc họp, hệ thống)",
+        "collocation": "set up a meeting",
+        "example": "Could you set up a quick call with the design team tomorrow morning?",
+        "exampleVi": "Bạn có thể sắp xếp một cuộc gọi nhanh với nhóm thiết kế vào sáng mai không?",
+        "audioWord": "audio/d61_v1_w.mp3",
+        "audioExample": "audio/d61_v1_e.mp3"
+      },
+      {
+        "id": "d61_v2",
+        "word": "carry out",
+        "ipa": "/ˈkæri aʊt/",
+        "pos": "phr v",
+        "meaning": "tiến hành, thực hiện (kế hoạch, khảo sát, kiểm tra)",
+        "collocation": "carry out a survey",
+        "example": "Our marketing team will carry out a customer survey next week.",
+        "exampleVi": "Nhóm tiếp thị của chúng tôi sẽ tiến hành một cuộc khảo sát khách hàng vào tuần tới.",
+        "audioWord": "audio/d61_v2_w.mp3",
+        "audioExample": "audio/d61_v2_e.mp3"
+      },
+      {
+        "id": "d61_v3",
+        "word": "follow up",
+        "ipa": "/ˈfɑːloʊ ʌp/",
+        "pos": "phr v",
+        "meaning": "theo sát, nhắc lại tiến độ sau trao đổi trước đó",
+        "collocation": "follow up on an email",
+        "example": "I'll follow up with the supplier if they don't reply by Friday.",
+        "exampleVi": "Tôi sẽ liên hệ nhắc lại với nhà cung cấp nếu họ không trả lời trước thứ Sáu.",
+        "audioWord": "audio/d61_v3_w.mp3",
+        "audioExample": "audio/d61_v3_e.mp3"
+      },
+      {
+        "id": "d61_v4",
+        "word": "sort out",
+        "ipa": "/sɔːrt aʊt/",
+        "pos": "phr v",
+        "meaning": "giải quyết, xử lý ổn thỏa (vấn đề, rắc rối)",
+        "collocation": "sort out an issue",
+        "example": "Don't worry, we'll sort out the billing issue before lunch.",
+        "exampleVi": "Đừng lo, chúng tôi sẽ giải quyết ổn thỏa vấn đề hóa đơn trước bữa trưa.",
+        "audioWord": "audio/d61_v4_w.mp3",
+        "audioExample": "audio/d61_v4_e.mp3"
+      },
+      {
+        "id": "d61_v5",
+        "word": "wrap up",
+        "ipa": "/ræp ʌp/",
+        "pos": "phr v",
+        "meaning": "kết thúc, khép lại (cuộc họp, dự án, công việc)",
+        "collocation": "wrap up a meeting",
+        "example": "Let's wrap up the meeting and share the action items in the group chat.",
+        "exampleVi": "Chúng ta hãy kết thúc cuộc họp và chia sẻ các đầu việc cần làm trong nhóm chat nhé.",
+        "audioWord": "audio/d61_v5_w.mp3",
+        "audioExample": "audio/d61_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Let's [phrasal verb] + [đầu việc] before [mốc thời gian].",
+      "usage": "Dùng để đề xuất cùng xử lý hoặc hoàn tất một đầu việc gọn gàng trước hạn chót trong môi trường công sở.",
+      "examples": [
+        {
+          "en": "Let's sort out the delivery schedule before the client calls.",
+          "vi": "Hãy giải quyết ổn thỏa lịch giao hàng trước khi khách hàng gọi đến.",
+          "audio": "audio/d61_p1.mp3"
+        },
+        {
+          "en": "Let's wrap up the quarterly report before five o'clock.",
+          "vi": "Hãy hoàn tất báo cáo quý trước năm giờ chiều nhé.",
+          "audio": "audio/d61_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d61_q1",
+        "kind": "fill",
+        "prompt": "We need to ___ a short onboarding session for our new intern.",
+        "options": ["wrap up", "set up", "follow up", "carry out"],
+        "answer": 1,
+        "explain": "'set up' nghĩa là sắp xếp, tổ chức (một buổi họp hoặc buổi hướng dẫn)."
+      },
+      {
+        "id": "d61_q2",
+        "kind": "fill",
+        "prompt": "The QA team will ___ final testing before we release the app.",
+        "options": ["carry out", "sort out", "wrap up", "set up"],
+        "answer": 0,
+        "explain": "'carry out' dùng với các danh từ như testing, research, survey để chỉ việc tiến hành thực hiện."
+      },
+      {
+        "id": "d61_q3",
+        "kind": "listen",
+        "audioText": "I'll follow up with the vendor tomorrow and sort out the missing invoice.",
+        "audio": "audio/d61_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói sẽ hủy hợp đồng với nhà cung cấp vào ngày mai.",
+          "Người nói sẽ nhắc lại nhà cung cấp vào ngày mai và xử lý hóa đơn bị thiếu.",
+          "Người nói đã nhận đủ hóa đơn từ hôm qua.",
+          "Người nói muốn kết thúc cuộc họp sớm hơn dự kiến."
+        ],
+        "answer": 1,
+        "explain": "'follow up with the vendor' là liên hệ theo sát nhà cung cấp, còn 'sort out the missing invoice' là giải quyết hóa đơn bị thiếu."
+      },
+      {
+        "id": "d61_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy kết thúc cuộc họp trước năm giờ.'",
+        "words": ["Let's", "wrap", "up", "the", "meeting", "before", "five."],
+        "answerText": "Let's wrap up the meeting before five.",
+        "explain": "Mẫu câu: Let's + phrasal verb (wrap up) + tân ngữ (the meeting) + before + thời điểm."
+      }
+    ]
+  },
+  {
+    "day": 62,
+    "phase": 3,
+    "week": 9,
+    "type": "daily",
+    "title": "Phrasal verbs giao tiếp",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d62_v1",
+        "word": "bring up",
+        "ipa": "/brɪŋ ʌp/",
+        "pos": "phr v",
+        "meaning": "đề cập, nêu ra (một chủ đề hoặc vấn đề trong cuộc nói chuyện)",
+        "collocation": "bring up a topic",
+        "example": "Thanks for bringing up the budget concern during our weekly review.",
+        "exampleVi": "Cảm ơn bạn đã nêu ra mối lo về ngân sách trong buổi rà soát tuần của chúng ta.",
+        "audioWord": "audio/d62_v1_w.mp3",
+        "audioExample": "audio/d62_v1_e.mp3"
+      },
+      {
+        "id": "d62_v2",
+        "word": "point out",
+        "ipa": "/pɔɪnt aʊt/",
+        "pos": "phr v",
+        "meaning": "chỉ ra, lưu ý (một chi tiết quan trọng hoặc lỗi sai)",
+        "collocation": "point out a mistake",
+        "example": "She pointed out a small error on the last slide before the pitch.",
+        "exampleVi": "Cô ấy đã chỉ ra một lỗi nhỏ ở trang trình chiếu cuối cùng trước buổi thuyết trình.",
+        "audioWord": "audio/d62_v2_w.mp3",
+        "audioExample": "audio/d62_v2_e.mp3"
+      },
+      {
+        "id": "d62_v3",
+        "word": "get across",
+        "ipa": "/ɡet əˈkrɔːs/",
+        "pos": "phr v",
+        "meaning": "truyền đạt rõ ràng để người nghe hiểu được ý",
+        "collocation": "get a message across",
+        "example": "Using simple charts helps you get your main point across faster.",
+        "exampleVi": "Dùng biểu đồ đơn giản giúp bạn truyền đạt ý chính nhanh hơn.",
+        "audioWord": "audio/d62_v3_w.mp3",
+        "audioExample": "audio/d62_v3_e.mp3"
+      },
+      {
+        "id": "d62_v4",
+        "word": "go over",
+        "ipa": "/ɡoʊ ˈoʊvər/",
+        "pos": "phr v",
+        "meaning": "xem lại, rà soát kỹ lưỡng từng phần",
+        "collocation": "go over the details",
+        "example": "Let's quickly go over the contract terms before signing anything.",
+        "exampleVi": "Chúng ta hãy xem lại nhanh các điều khoản hợp đồng trước khi ký bất cứ thứ gì.",
+        "audioWord": "audio/d62_v4_w.mp3",
+        "audioExample": "audio/d62_v4_e.mp3"
+      },
+      {
+        "id": "d62_v5",
+        "word": "catch up",
+        "ipa": "/kætʃ ʌp/",
+        "pos": "phr v",
+        "meaning": "cập nhật tình hình, trò chuyện hàn huyên hoặc bắt kịp việc tồn đọng",
+        "collocation": "catch up on emails",
+        "example": "After my holiday, I needed two days to catch up on emails.",
+        "exampleVi": "Sau kỳ nghỉ, tôi mất hai ngày để xử lý bắt kịp toàn bộ email.",
+        "audioWord": "audio/d62_v5_w.mp3",
+        "audioExample": "audio/d62_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I'd like to [bring up / go over] + [nội dung] so everyone is on the same page.",
+      "usage": "Dùng để mở lời nêu vấn đề hoặc rà soát thông tin trong cuộc họp sao cho cả nhóm hiểu thống nhất.",
+      "examples": [
+        {
+          "en": "I'd like to go over the project timeline so everyone is on the same page.",
+          "vi": "Tôi muốn xem lại tiến độ dự án để mọi người đều nắm rõ như nhau.",
+          "audio": "audio/d62_p1.mp3"
+        },
+        {
+          "en": "I'd like to bring up one small risk so everyone is on the same page.",
+          "vi": "Tôi muốn nêu ra một rủi ro nhỏ để cả nhóm cùng thống nhất.",
+          "audio": "audio/d62_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d62_q1",
+        "kind": "fill",
+        "prompt": "He struggled to ___ his idea ___ because the slides had too much text.",
+        "options": ["bring ... up", "get ... across", "go ... over", "catch ... up"],
+        "answer": 1,
+        "explain": "'get something across' nghĩa là truyền đạt một ý tưởng/thông điệp rõ ràng."
+      },
+      {
+        "id": "d62_q2",
+        "kind": "fill",
+        "prompt": "Before submitting the proposal, please ___ the numbers one more time.",
+        "options": ["point out", "catch up", "go over", "bring up"],
+        "answer": 2,
+        "explain": "'go over' nghĩa là xem lại, rà soát kỹ trước khi nộp."
+      },
+      {
+        "id": "d62_q3",
+        "kind": "listen",
+        "audioText": "Let's grab coffee this afternoon so we can catch up on the new project.",
+        "audio": "audio/d62_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói muốn rủ đi uống cà phê chiều nay để cập nhật về dự án mới.",
+          "Người nói muốn chỉ ra lỗi sai trong dự án mới.",
+          "Người nói bận không thể uống cà phê chiều nay.",
+          "Người nói muốn hủy dự án mới vào buổi chiều."
+        ],
+        "answer": 0,
+        "explain": "'catch up on the new project' nghĩa là cập nhật tình hình về dự án mới."
+      },
+      {
+        "id": "d62_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Cô ấy đã chỉ ra một lỗi quan trọng trong báo cáo.'",
+        "words": ["She", "pointed", "out", "an", "important", "mistake", "in", "the", "report."],
+        "answerText": "She pointed out an important mistake in the report.",
+        "explain": "'point out' chia quá khứ thành 'pointed out', theo sau là tân ngữ 'an important mistake'."
+      }
+    ]
+  },
+  {
+    "day": 63,
+    "phase": 3,
+    "week": 9,
+    "type": "daily",
+    "title": "Phrasal verbs kế hoạch",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d63_v1",
+        "word": "put off",
+        "ipa": "/pʊt ɔːf/",
+        "pos": "phr v",
+        "meaning": "trì hoãn, dời lại sang thời điểm muộn hơn",
+        "collocation": "put off a decision",
+        "example": "We had to put off the product launch until next month.",
+        "exampleVi": "Chúng tôi đã phải dời lịch ra mắt sản phẩm sang tháng sau.",
+        "audioWord": "audio/d63_v1_w.mp3",
+        "audioExample": "audio/d63_v1_e.mp3"
+      },
+      {
+        "id": "d63_v2",
+        "word": "call off",
+        "ipa": "/kɔːl ɔːf/",
+        "pos": "phr v",
+        "meaning": "hủy bỏ hoàn toàn (một sự kiện, chuyến đi, kế hoạch)",
+        "collocation": "call off an event",
+        "example": "They called off the outdoor workshop because of the heavy storm.",
+        "exampleVi": "Họ đã hủy buổi hội thảo ngoài trời vì cơn bão lớn.",
+        "audioWord": "audio/d63_v2_w.mp3",
+        "audioExample": "audio/d63_v2_e.mp3"
+      },
+      {
+        "id": "d63_v3",
+        "word": "turn down",
+        "ipa": "/tɜːrn daʊn/",
+        "pos": "phr v",
+        "meaning": "từ chối (lời mời, lời đề nghị, ứng viên)",
+        "collocation": "turn down an offer",
+        "example": "He turned down the job offer because the daily commute was too long.",
+        "exampleVi": "Anh ấy đã từ chối lời mời làm việc vì quãng đường đi làm hằng ngày quá xa.",
+        "audioWord": "audio/d63_v3_w.mp3",
+        "audioExample": "audio/d63_v3_e.mp3"
+      },
+      {
+        "id": "d63_v4",
+        "word": "figure out",
+        "ipa": "/ˈfɪɡjər aʊt/",
+        "pos": "phr v",
+        "meaning": "tìm ra cách giải quyết, hiểu ra nguyên nhân",
+        "collocation": "figure out a solution",
+        "example": "Give me an hour to figure out why these numbers don't match.",
+        "exampleVi": "Cho tôi một tiếng để tìm ra lý do tại sao các con số này không khớp.",
+        "audioWord": "audio/d63_v4_w.mp3",
+        "audioExample": "audio/d63_v4_e.mp3"
+      },
+      {
+        "id": "d63_v5",
+        "word": "work out",
+        "ipa": "/wɜːrk aʊt/",
+        "pos": "phr v",
+        "meaning": "diễn ra suôn sẻ; tính toán hoặc xây dựng kế hoạch cụ thể",
+        "collocation": "work out a plan",
+        "example": "Even though the schedule changed, everything worked out well in the end.",
+        "exampleVi": "Dù lịch trình thay đổi nhưng cuối cùng mọi thứ vẫn diễn ra suôn sẻ.",
+        "audioWord": "audio/d63_v5_w.mp3",
+        "audioExample": "audio/d63_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "We had to [put off / call off] + [sự kiện] due to [lý do].",
+      "usage": "Dùng để thông báo dời lịch hoặc hủy kế hoạch một cách chuyên nghiệp và rõ ràng lý do.",
+      "examples": [
+        {
+          "en": "We had to put off the training session due to a scheduling conflict.",
+          "vi": "Chúng tôi đã phải dời buổi đào tạo do bị trùng lịch.",
+          "audio": "audio/d63_p1.mp3"
+        },
+        {
+          "en": "We had to call off the field trip due to bad weather.",
+          "vi": "Chúng tôi đã phải hủy chuyến đi thực tế do thời tiết xấu.",
+          "audio": "audio/d63_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d63_q1",
+        "kind": "fill",
+        "prompt": "Why did Sarah ___ such a generous partnership offer?",
+        "options": ["figure out", "work out", "turn down", "put off"],
+        "answer": 2,
+        "explain": "'turn down an offer' nghĩa là từ chối một lời đề nghị."
+      },
+      {
+        "id": "d63_q2",
+        "kind": "fill",
+        "prompt": "Don't panic—we'll ___ a backup plan if the speaker arrives late.",
+        "options": ["call off", "work out", "turn down", "put off"],
+        "answer": 1,
+        "explain": "'work out a backup plan' nghĩa là xây dựng/tính toán một phương án dự phòng."
+      },
+      {
+        "id": "d63_q3",
+        "kind": "listen",
+        "audioText": "We didn't call off the launch; we only put it off by two weeks.",
+        "audio": "audio/d63_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Buổi ra mắt đã bị hủy bỏ hoàn toàn.",
+          "Buổi ra mắt diễn ra sớm hơn hai tuần.",
+          "Buổi ra mắt không bị hủy mà chỉ dời lại hai tuần.",
+          "Họ đã từ chối tham gia buổi ra mắt."
+        ],
+        "answer": 2,
+        "explain": "'call off' là hủy bỏ hoàn toàn, còn 'put off by two weeks' là dời lại hai tuần."
+      },
+      {
+        "id": "d63_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng ta cần tìm ra một giải pháp tốt hơn.'",
+        "words": ["We", "need", "to", "figure", "out", "a", "better", "solution."],
+        "answerText": "We need to figure out a better solution.",
+        "explain": "Cấu trúc: We need to + figure out + a better solution."
+      }
+    ]
+  },
+  {
+    "day": 64,
+    "phase": 3,
+    "week": 9,
+    "type": "daily",
+    "title": "Phrasal verbs đời sống",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d64_v1",
+        "word": "cut down on",
+        "ipa": "/kʌt daʊn ɑːn/",
+        "pos": "phr v",
+        "meaning": "cắt giảm (lượng tiêu thụ, chi tiêu hoặc thói quen không tốt)",
+        "collocation": "cut down on sugar",
+        "example": "I'm trying to cut down on coffee and drink more water instead.",
+        "exampleVi": "Tôi đang cố gắng cắt giảm cà phê và uống nhiều nước hơn thay vào đó.",
+        "audioWord": "audio/d64_v1_w.mp3",
+        "audioExample": "audio/d64_v1_e.mp3"
+      },
+      {
+        "id": "d64_v2",
+        "word": "keep up with",
+        "ipa": "/kiːp ʌp wɪð/",
+        "pos": "phr v",
+        "meaning": "theo kịp, bắt kịp (xu hướng, tin tức, nhịp độ)",
+        "collocation": "keep up with the latest trends",
+        "example": "It's hard to keep up with all the new AI tools launching every week.",
+        "exampleVi": "Thật khó để theo kịp tất cả các công cụ AI mới ra mắt mỗi tuần.",
+        "audioWord": "audio/d64_v2_w.mp3",
+        "audioExample": "audio/d64_v2_e.mp3"
+      },
+      {
+        "id": "d64_v3",
+        "word": "run out of",
+        "ipa": "/rʌn aʊt əv/",
+        "pos": "phr v",
+        "meaning": "hết, cạn kiệt (thời gian, tiền bạc, nguyên liệu)",
+        "collocation": "run out of time",
+        "example": "We ran out of time at the end of the workshop, so we skipped Q&A.",
+        "exampleVi": "Chúng tôi bị hết giờ ở cuối buổi hội thảo nên đã bỏ qua phần hỏi đáp.",
+        "audioWord": "audio/d64_v3_w.mp3",
+        "audioExample": "audio/d64_v3_e.mp3"
+      },
+      {
+        "id": "d64_v4",
+        "word": "end up",
+        "ipa": "/end ʌp/",
+        "pos": "phr v",
+        "meaning": "rốt cuộc lại, cuối cùng lại (rơi vào tình huống ngoài dự định)",
+        "collocation": "end up staying home",
+        "example": "We planned to eat out, but we ended up ordering pizza at home.",
+        "exampleVi": "Chúng tôi định đi ăn ngoài, nhưng cuối cùng lại gọi pizza ăn ở nhà.",
+        "audioWord": "audio/d64_v4_w.mp3",
+        "audioExample": "audio/d64_v4_e.mp3"
+      },
+      {
+        "id": "d64_v5",
+        "word": "look forward to",
+        "ipa": "/lʊk ˈfɔːrwərd tuː/",
+        "pos": "phr v",
+        "meaning": "mong chờ, hào hứng chờ đợi (đi kèm danh từ hoặc V-ing)",
+        "collocation": "look forward to seeing you",
+        "example": "I'm really looking forward to taking a long weekend break in Da Lat.",
+        "exampleVi": "Tôi thực sự rất mong chờ kỳ nghỉ cuối tuần dài ở Đà Lạt.",
+        "audioWord": "audio/d64_v5_w.mp3",
+        "audioExample": "audio/d64_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I'm trying to [cut down on / keep up with] + [danh từ/V-ing] these days.",
+      "usage": "Dùng để chia sẻ tự nhiên về thói quen bạn đang điều chỉnh hoặc nỗ lực duy trì gần đây.",
+      "examples": [
+        {
+          "en": "I'm trying to cut down on late-night scrolling these days.",
+          "vi": "Dạo này tôi đang cố cắt giảm việc lướt điện thoại khuya.",
+          "audio": "audio/d64_p1.mp3"
+        },
+        {
+          "en": "I'm trying to keep up with tech news by reading one short summary a day.",
+          "vi": "Tôi đang cố theo kịp tin tức công nghệ bằng cách đọc một bản tóm tắt ngắn mỗi ngày.",
+          "audio": "audio/d64_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d64_q1",
+        "kind": "fill",
+        "prompt": "My phone battery ___ power right before I reached the station.",
+        "options": ["ended up", "ran out of", "cut down on", "kept up with"],
+        "answer": 1,
+        "explain": "'run out of' (quá khứ: ran out of) nghĩa là cạn kiệt, hết (pin, thời gian, đồ dùng)."
+      },
+      {
+        "id": "d64_q2",
+        "kind": "fill",
+        "prompt": "We are looking forward to ___ your team in person next month.",
+        "options": ["meet", "met", "meeting", "meets"],
+        "answer": 2,
+        "explain": "'to' trong 'look forward to' là giới từ nên động từ theo sau luôn chia dạng V-ing (meeting)."
+      },
+      {
+        "id": "d64_q3",
+        "kind": "listen",
+        "audioText": "We took a wrong turn and ended up finding a wonderful little bakery.",
+        "audio": "audio/d64_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đi nhầm đường nhưng rốt cuộc lại tìm thấy một tiệm bánh nhỏ tuyệt vời.",
+          "Tiệm bánh đã hết bánh khi họ đến nơi.",
+          "Họ đang cắt giảm ăn đồ ngọt ở tiệm bánh.",
+          "Họ mong chờ tiệm bánh mở cửa trở lại."
+        ],
+        "answer": 0,
+        "explain": "'ended up finding...' diễn tả kết quả bất ngờ cuối cùng xảy ra sau một sự việc."
+      },
+      {
+        "id": "d64_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi đang cố gắng cắt giảm thời gian dùng màn hình.'",
+        "words": ["I'm", "trying", "to", "cut", "down", "on", "screen", "time."],
+        "answerText": "I'm trying to cut down on screen time.",
+        "explain": "Cụm 3 từ 'cut down on' luôn đi trọn bộ trước danh từ 'screen time'."
+      }
+    ]
+  },
+  {
+    "day": 65,
+    "phase": 3,
+    "week": 9,
+    "type": "daily",
+    "title": "Phrasal verbs công nghệ",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d65_v1",
+        "word": "log in",
+        "ipa": "/lɔːɡ ɪn/",
+        "pos": "phr v",
+        "meaning": "đăng nhập vào hệ thống hoặc tài khoản trực tuyến",
+        "collocation": "log in to an account",
+        "example": "Please log in to the company portal using your work email.",
+        "exampleVi": "Vui lòng đăng nhập vào cổng thông tin công ty bằng email công việc của bạn.",
+        "audioWord": "audio/d65_v1_w.mp3",
+        "audioExample": "audio/d65_v1_e.mp3"
+      },
+      {
+        "id": "d65_v2",
+        "word": "back up",
+        "ipa": "/bæk ʌp/",
+        "pos": "phr v",
+        "meaning": "sao lưu dữ liệu sang ổ cứng hoặc đám mây",
+        "collocation": "back up important files",
+        "example": "Remember to back up your photos and documents to the cloud every week.",
+        "exampleVi": "Hãy nhớ sao lưu ảnh và tài liệu của bạn lên đám mây mỗi tuần nhé.",
+        "audioWord": "audio/d65_v2_w.mp3",
+        "audioExample": "audio/d65_v2_e.mp3"
+      },
+      {
+        "id": "d65_v3",
+        "word": "shut down",
+        "ipa": "/ʃʌt daʊn/",
+        "pos": "phr v",
+        "meaning": "tắt máy hoàn toàn; tạm dừng hoặc đóng cửa hệ thống",
+        "collocation": "shut down the computer",
+        "example": "The server will shut down for scheduled maintenance at midnight tonight.",
+        "exampleVi": "Máy chủ sẽ tắt để bảo trì định kỳ vào nửa đêm nay.",
+        "audioWord": "audio/d65_v3_w.mp3",
+        "audioExample": "audio/d65_v3_e.mp3"
+      },
+      {
+        "id": "d65_v4",
+        "word": "break down",
+        "ipa": "/breɪk daʊn/",
+        "pos": "phr v",
+        "meaning": "hỏng hóc, ngừng hoạt động đột ngột (máy móc, thiết bị, xe cộ)",
+        "collocation": "break down unexpectedly",
+        "example": "Our office printer broke down right before we needed to print the handouts.",
+        "exampleVi": "Máy in văn phòng bị hỏng ngay trước lúc chúng tôi cần in tài liệu phát tay.",
+        "audioWord": "audio/d65_v4_w.mp3",
+        "audioExample": "audio/d65_v4_e.mp3"
+      },
+      {
+        "id": "d65_v5",
+        "word": "look into",
+        "ipa": "/lʊk ˈɪntuː/",
+        "pos": "phr v",
+        "meaning": "kiểm tra, xem xét, điều tra tìm nguyên nhân sự cố",
+        "collocation": "look into an issue",
+        "example": "Our IT support team is looking into the login error right now.",
+        "exampleVi": "Đội hỗ trợ IT của chúng tôi hiện đang kiểm tra lỗi đăng nhập này.",
+        "audioWord": "audio/d65_v5_w.mp3",
+        "audioExample": "audio/d65_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Make sure you [back up / shut down] + [dữ liệu/thiết bị] before [hành động].",
+      "usage": "Dùng để nhắc nhở thao tác công nghệ an toàn trước khi cập nhật, sửa máy hoặc rời văn phòng.",
+      "examples": [
+        {
+          "en": "Make sure you back up all project files before installing the system update.",
+          "vi": "Hãy đảm bảo bạn sao lưu mọi tệp dự án trước khi cài bản cập nhật hệ thống.",
+          "audio": "audio/d65_p1.mp3"
+        },
+        {
+          "en": "Make sure you shut down your laptop properly before packing it in your bag.",
+          "vi": "Hãy đảm bảo bạn tắt máy tính đúng cách trước khi cho vào túi.",
+          "audio": "audio/d65_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d65_q1",
+        "kind": "fill",
+        "prompt": "I couldn't ___ to my account because I forgot my new password.",
+        "options": ["shut down", "break down", "log in", "back up"],
+        "answer": 2,
+        "explain": "'log in to an account' nghĩa là đăng nhập vào tài khoản."
+      },
+      {
+        "id": "d65_q2",
+        "kind": "fill",
+        "prompt": "Thanks for reporting the bug. Our engineers will ___ it this afternoon.",
+        "options": ["look into", "break down", "shut down", "log in"],
+        "answer": 0,
+        "explain": "'look into something' nghĩa là điều tra, kiểm tra nguyên nhân một vấn đề hoặc lỗi kỹ thuật."
+      },
+      {
+        "id": "d65_q3",
+        "kind": "listen",
+        "audioText": "My laptop broke down yesterday, luckily I backed up my work to Google Drive.",
+        "audio": "audio/d65_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Máy tính của người nói bị mất toàn bộ dữ liệu quan trọng.",
+          "Máy tính bị hỏng hôm qua, nhưng may mắn là dữ liệu đã được sao lưu lên Google Drive.",
+          "Người nói không thể đăng nhập vào Google Drive hôm qua.",
+          "Đội IT đã tắt máy tính của người nói để bảo trì."
+        ],
+        "answer": 1,
+        "explain": "'broke down' là bị hỏng, và 'backed up my work' là đã sao lưu công việc."
+      },
+      {
+        "id": "d65_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đội IT đang kiểm tra lỗi thanh toán.'",
+        "words": ["The", "IT", "team", "is", "looking", "into", "the", "payment", "error."],
+        "answerText": "The IT team is looking into the payment error.",
+        "explain": "Thì hiện tại tiếp diễn với phrasal verb: is looking into + tân ngữ (the payment error)."
+      }
+    ]
+  },
+  {
+    "day": 66,
+    "phase": 3,
+    "week": 9,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 9: Dùng phrasal verbs tự nhiên trong công việc",
+    "topic": "Cụm động từ (Phrasal Verbs) thực dụng",
+    "estimatedMinutes": 9,
+    "reviewDays": [61, 62, 63, 64, 65],
+    "dialogue": {
+      "title": "Wrapping Up a Busy Friday",
+      "context": "Nam và Linh trao đổi nhanh cuối chiều thứ Sáu về sự cố máy chủ buổi sáng và chốt kế hoạch tuần tới.",
+      "lines": [
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Hey Nam, did IT look into why the checkout server broke down this morning?",
+          "vi": "Chào Nam, bộ phận IT đã kiểm tra lý do máy chủ thanh toán bị hỏng sáng nay chưa?",
+          "audio": "audio/d66_l1.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Yes, they sorted out the bug and backed up all customer records an hour ago.",
+          "vi": "Rồi, họ đã xử lý xong lỗi và sao lưu toàn bộ hồ sơ khách hàng từ một tiếng trước.",
+          "audio": "audio/d66_l2.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "What a relief! Should we put off Monday's release to double-check everything first?",
+          "vi": "Nhẹ cả người! Chúng ta có nên dời bản phát hành thứ Hai lại để kiểm tra kỹ mọi thứ trước không?",
+          "audio": "audio/d66_l3.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Good point. Let's bring up that idea with the client and go over the new timeline.",
+          "vi": "Ý hay đấy. Hãy nêu ý kiến đó với khách hàng và cùng xem lại mốc thời gian mới nhé.",
+          "audio": "audio/d66_l4.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "I'll follow up with them by email right now so we can get our message across clearly.",
+          "vi": "Mình sẽ gửi email trao đổi tiếp với họ ngay bây giờ để truyền đạt thông điệp thật rõ ràng.",
+          "audio": "audio/d66_l5.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Great. Let's wrap up early today—we really need to cut down on overtime this month.",
+          "vi": "Tuyệt. Hôm nay mình kết thúc công việc sớm nhé—tháng này chúng ta thực sự cần cắt giảm làm thêm giờ.",
+          "audio": "audio/d66_l6.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Agreed! I'm definitely looking forward to a quiet weekend.",
+          "vi": "Đồng ý luôn! Mình thực sự rất mong chờ một cuối tuần yên tĩnh.",
+          "audio": "audio/d66_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d66_q1",
+        "kind": "fill",
+        "prompt": "Could you ___ a kickoff call with the client for Tuesday at 10 a.m.?",
+        "options": ["set up", "call off", "shut down", "end up"],
+        "answer": 0,
+        "explain": "'set up a call' nghĩa là sắp xếp, đặt lịch một cuộc gọi."
+      },
+      {
+        "id": "d66_q2",
+        "kind": "fill",
+        "prompt": "During the review, Minh ___ a subtle calculation mistake in the spreadsheet.",
+        "options": ["ran out of", "pointed out", "turned down", "logged in"],
+        "answer": 1,
+        "explain": "'point out a mistake' nghĩa là chỉ ra một lỗi sai."
+      },
+      {
+        "id": "d66_q3",
+        "kind": "fill",
+        "prompt": "Because the main speaker caught the flu, the organizers had to ___ the seminar completely.",
+        "options": ["carry out", "keep up with", "call off", "catch up"],
+        "answer": 2,
+        "explain": "'call off' nghĩa là hủy bỏ hoàn toàn một sự kiện."
+      },
+      {
+        "id": "d66_q4",
+        "kind": "fill",
+        "prompt": "We planned to take the bus, but it rained heavily so we ___ booking a taxi.",
+        "options": ["worked out", "sorted out", "brought up", "ended up"],
+        "answer": 3,
+        "explain": "'end up + V-ing' diễn tả kết quả cuối cùng ngoài dự tính ban đầu."
+      },
+      {
+        "id": "d66_q5",
+        "kind": "fill",
+        "prompt": "If we don't manage our budget carefully, we might ___ funds before December.",
+        "options": ["run out of", "look forward to", "get across", "go over"],
+        "answer": 0,
+        "explain": "'run out of funds' nghĩa là cạn kiệt nguồn tiền/ngân sách."
+      },
+      {
+        "id": "d66_q6",
+        "kind": "fill",
+        "prompt": "Please ___ your workstation completely before leaving the office for the holiday.",
+        "options": ["figure out", "shut down", "follow up", "turn down"],
+        "answer": 1,
+        "explain": "'shut down' nghĩa là tắt hoàn toàn máy tính hoặc hệ thống."
+      },
+      {
+        "id": "d66_q7",
+        "kind": "listen",
+        "audioText": "We need to carry out user testing first, then figure out which features to prioritize.",
+        "audio": "audio/d66_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đã hủy đợt thử nghiệm người dùng vì thiếu tính năng.",
+          "Họ cần tiến hành thử nghiệm người dùng trước, rồi tìm ra tính năng nào cần ưu tiên.",
+          "Người dùng không thể đăng nhập để thử nghiệm tính năng mới.",
+          "Họ muốn kết thúc buổi thử nghiệm trước khi chọn tính năng."
+        ],
+        "answer": 1,
+        "explain": "'carry out user testing' là tiến hành thử nghiệm người dùng; 'figure out' là tìm ra/xác định."
+      },
+      {
+        "id": "d66_q8",
+        "kind": "listen",
+        "audioText": "She turned down the freelance project because she couldn't keep up with the tight deadlines.",
+        "audio": "audio/d66_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Cô ấy nhận dự án tự do vì thời hạn rất thoải mái.",
+          "Cô ấy xin dời hạn chót của dự án tự do thêm một tuần.",
+          "Cô ấy đã từ chối dự án tự do vì không thể theo kịp thời hạn quá gấp.",
+          "Cô ấy đang xem lại thời hạn của dự án tự do."
+        ],
+        "answer": 2,
+        "explain": "'turned down' là từ chối; 'keep up with the tight deadlines' là theo kịp các hạn chót gấp gáp."
+      },
+      {
+        "id": "d66_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy sao lưu toàn bộ dữ liệu trước khi cập nhật ứng dụng.'",
+        "words": ["Please", "back", "up", "all", "data", "before", "updating", "the", "app."],
+        "answerText": "Please back up all data before updating the app.",
+        "explain": "Cấu trúc mệnh lệnh lịch sự: Please + back up + tân ngữ + before + V-ing."
+      },
+      {
+        "id": "d66_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi rất mong chờ được gặp đội ngũ của bạn.'",
+        "words": ["I'm", "really", "looking", "forward", "to", "meeting", "your", "team."],
+        "answerText": "I'm really looking forward to meeting your team.",
+        "explain": "'look forward to' luôn đi với V-ing (meeting) khi theo sau là hành động."
+      }
+    ]
+  },
+  {
+    "day": 67,
+    "phase": 3,
+    "week": 9,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 9",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã chinh phục 25 cụm động từ (phrasal verbs) thực dụng nhất trong công việc, giao tiếp và công nghệ. Hôm nay hãy ôn nhanh vài thẻ SRS hoặc học bù bài còn thiếu để giữ vững streak nhé.",
+    "tip": "Mẹo: Thay vì học thuộc từng phrasal verb rời rạc, hãy nhớ chúng theo cặp trái nghĩa hoặc cùng ngữ cảnh (ví dụ: put off ≠ call off, log in ≠ shut down) để bật ra nhanh hơn khi nói.",
+    "weekDays": [61, 62, 63, 64, 65, 66]
+  },
+  {
+    "day": 68,
+    "phase": 3,
+    "week": 10,
+    "type": "daily",
+    "title": "Làm việc từ xa & xu hướng công việc số",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d68_v1",
+        "word": "remote work",
+        "ipa": "/rɪˈmoʊt wɜːrk/",
+        "pos": "n",
+        "meaning": "hình thức làm việc từ xa (không cần đến văn phòng)",
+        "collocation": "switch to remote work",
+        "example": "Remote work saves commuters at least an hour of heavy traffic every day.",
+        "exampleVi": "Làm việc từ xa giúp người đi làm tiết kiệm ít nhất một tiếng kẹt xe mỗi ngày.",
+        "audioWord": "audio/d68_v1_w.mp3",
+        "audioExample": "audio/d68_v1_e.mp3"
+      },
+      {
+        "id": "d68_v2",
+        "word": "hybrid",
+        "ipa": "/ˈhaɪbrɪd/",
+        "pos": "adj",
+        "meaning": "kết hợp (mô hình làm việc xen kẽ giữa tại nhà và văn phòng)",
+        "collocation": "a hybrid schedule",
+        "example": "Many tech companies now offer a hybrid schedule with three days in the office.",
+        "exampleVi": "Nhiều công ty công nghệ hiện áp dụng lịch làm việc kết hợp với ba ngày tại văn phòng.",
+        "audioWord": "audio/d68_v2_w.mp3",
+        "audioExample": "audio/d68_v2_e.mp3"
+      },
+      {
+        "id": "d68_v3",
+        "word": "flexibility",
+        "ipa": "/ˌfleksəˈbɪləti/",
+        "pos": "n",
+        "meaning": "sự linh hoạt (về thời gian, địa điểm hoặc cách làm việc)",
+        "collocation": "offer greater flexibility",
+        "example": "Young professionals often value workplace flexibility as much as a higher salary.",
+        "exampleVi": "Người đi làm trẻ thường coi trọng sự linh hoạt trong công việc không kém gì mức lương cao hơn.",
+        "audioWord": "audio/d68_v3_w.mp3",
+        "audioExample": "audio/d68_v3_e.mp3"
+      },
+      {
+        "id": "d68_v4",
+        "word": "collaboration",
+        "ipa": "/kəˌlæbəˈreɪʃn/",
+        "pos": "n",
+        "meaning": "sự cộng tác, phối hợp làm việc nhóm",
+        "collocation": "online collaboration tools",
+        "example": "Smooth collaboration across time zones requires clear written updates.",
+        "exampleVi": "Sự phối hợp trơn tru giữa các múi giờ đòi hỏi những cập nhật bằng văn bản thật rõ ràng.",
+        "audioWord": "audio/d68_v4_w.mp3",
+        "audioExample": "audio/d68_v4_e.mp3"
+      },
+      {
+        "id": "d68_v5",
+        "word": "digital nomad",
+        "ipa": "/ˈdɪdʒɪtl ˈnoʊmæd/",
+        "pos": "n",
+        "meaning": "người làm việc từ xa kết hợp di chuyển, du lịch nhiều nơi",
+        "collocation": "live as a digital nomad",
+        "example": "As a digital nomad, she works from quiet cafes in Da Nang and Chiang Mai.",
+        "exampleVi": "Là một người làm việc du mục số, cô ấy làm việc từ các quán cà phê yên tĩnh ở Đà Nẵng và Chiang Mai.",
+        "audioWord": "audio/d68_v5_w.mp3",
+        "audioExample": "audio/d68_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "One major advantage of [chủ đề] is that it allows people to [động từ].",
+      "usage": "Dùng khi đọc hiểu, tóm tắt bài báo hoặc nêu điểm mạnh của một xu hướng hiện đại chuẩn B1.",
+      "examples": [
+        {
+          "en": "One major advantage of remote work is that it allows people to save commuting time.",
+          "vi": "Một lợi thế lớn của làm việc từ xa là nó cho phép mọi người tiết kiệm thời gian di chuyển.",
+          "audio": "audio/d68_p1.mp3"
+        },
+        {
+          "en": "One major advantage of a hybrid model is that it allows teams to balance focus and face-to-face collaboration.",
+          "vi": "Một lợi thế lớn của mô hình kết hợp là nó giúp các nhóm cân bằng giữa sự tập trung và cộng tác trực tiếp.",
+          "audio": "audio/d68_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d68_q1",
+        "kind": "fill",
+        "prompt": "Our company adopted a ___ model: we work from home on Mondays and Fridays.",
+        "options": ["flexibility", "hybrid", "collaboration", "remote work"],
+        "answer": 1,
+        "explain": "'a hybrid model' (tính từ hybrid đứng trước danh từ model) chỉ mô hình kết hợp làm tại nhà và văn phòng."
+      },
+      {
+        "id": "d68_q2",
+        "kind": "fill",
+        "prompt": "Cloud documents and chat apps make team ___ much faster across different cities.",
+        "options": ["digital nomad", "hybrid", "collaboration", "flexibility"],
+        "answer": 2,
+        "explain": "'team collaboration' nghĩa là sự cộng tác, phối hợp trong nhóm."
+      },
+      {
+        "id": "d68_q3",
+        "kind": "listen",
+        "audioText": "Many developers choose remote work because it gives them more flexibility to travel.",
+        "audio": "audio/d68_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nhiều lập trình viên chọn làm việc từ xa vì có thêm sự linh hoạt để đi du lịch.",
+          "Các lập trình viên buộc phải đến văn phòng mỗi ngày.",
+          "Làm việc từ xa làm giảm sự linh hoạt của lập trình viên.",
+          "Họ thích đi công tác hơn là làm việc trực tuyến."
+        ],
+        "answer": 0,
+        "explain": "'more flexibility to travel' nghĩa là có thêm sự linh hoạt để di chuyển, du lịch."
+      },
+      {
+        "id": "d68_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Làm việc từ xa cho phép mọi người tiết kiệm thời gian.'",
+        "words": ["Remote", "work", "allows", "people", "to", "save", "time."],
+        "answerText": "Remote work allows people to save time.",
+        "explain": "Cấu trúc: Chủ ngữ (Remote work) + allows + someone + to + V nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "day": 69,
+    "phase": 3,
+    "week": 10,
+    "type": "daily",
+    "title": "An toàn thông tin & thói quen dùng mạng",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d69_v1",
+        "word": "privacy",
+        "ipa": "/ˈpraɪvəsi/",
+        "pos": "n",
+        "meaning": "quyền riêng tư, sự bảo mật thông tin cá nhân",
+        "collocation": "protect online privacy",
+        "example": "You should check your privacy settings before posting personal details online.",
+        "exampleVi": "Bạn nên kiểm tra cài đặt quyền riêng tư trước khi đăng thông tin cá nhân lên mạng.",
+        "audioWord": "audio/d69_v1_w.mp3",
+        "audioExample": "audio/d69_v1_e.mp3"
+      },
+      {
+        "id": "d69_v2",
+        "word": "phishing",
+        "ipa": "/ˈfɪʃɪŋ/",
+        "pos": "n",
+        "meaning": "hình thức lừa đảo giả mạo qua email/tin nhắn để đánh cắp mật khẩu, tài khoản",
+        "collocation": "a phishing scam",
+        "example": "Never click on an unknown bank link because it could be a phishing scam.",
+        "exampleVi": "Đừng bao giờ bấm vào đường link ngân hàng lạ vì đó có thể là một vụ lừa đảo đánh cắp thông tin.",
+        "audioWord": "audio/d69_v2_w.mp3",
+        "audioExample": "audio/d69_v2_e.mp3"
+      },
+      {
+        "id": "d69_v3",
+        "word": "two-factor authentication",
+        "ipa": "/ˌtuː ˈfæktər ɔːˌθentɪˈkeɪʃn/",
+        "pos": "n",
+        "meaning": "xác thực hai lớp (2FA — dùng mật khẩu kèm mã xác nhận)",
+        "collocation": "enable two-factor authentication",
+        "example": "Enabling two-factor authentication adds an extra layer of security to your email.",
+        "exampleVi": "Bật xác thực hai lớp sẽ thêm một lớp bảo mật nữa cho email của bạn.",
+        "audioWord": "audio/d69_v3_w.mp3",
+        "audioExample": "audio/d69_v3_e.mp3"
+      },
+      {
+        "id": "d69_v4",
+        "word": "data breach",
+        "ipa": "/ˈdeɪtə briːtʃ/",
+        "pos": "n",
+        "meaning": "sự cố rò rỉ hoặc xâm phạm dữ liệu",
+        "collocation": "prevent a data breach",
+        "example": "The company advised users to update their passwords after a data breach.",
+        "exampleVi": "Công ty khuyến cáo người dùng đổi mật khẩu sau một sự cố rò rỉ dữ liệu.",
+        "audioWord": "audio/d69_v4_w.mp3",
+        "audioExample": "audio/d69_v4_e.mp3"
+      },
+      {
+        "id": "d69_v5",
+        "word": "suspicious",
+        "ipa": "/səˈspɪʃəs/",
+        "pos": "adj",
+        "meaning": "đáng ngờ, có dấu hiệu bất thường",
+        "collocation": "suspicious activity",
+        "example": "My bank froze my card automatically after detecting suspicious activity abroad.",
+        "exampleVi": "Ngân hàng đã tự động khóa thẻ của tôi sau khi phát hiện hoạt động đáng ngờ ở nước ngoài.",
+        "audioWord": "audio/d69_v5_w.mp3",
+        "audioExample": "audio/d69_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "To stay safe online, users should [hành động an toàn] rather than [thói quen rủi ro].",
+      "usage": "Dùng để đưa ra lời khuyên hoặc tóm tắt khuyến cáo an toàn thông tin có so sánh đối chiếu.",
+      "examples": [
+        {
+          "en": "To stay safe online, users should use a password manager rather than reusing one password everywhere.",
+          "vi": "Để an toàn trên mạng, người dùng nên dùng trình quản lý mật khẩu thay vì dùng lại một mật khẩu ở khắp nơi.",
+          "audio": "audio/d69_p1.mp3"
+        },
+        {
+          "en": "To stay safe online, users should verify the sender rather than clicking suspicious attachments.",
+          "vi": "Để an toàn trên mạng, người dùng nên xác minh người gửi thay vì bấm vào các tệp đính kèm đáng ngờ.",
+          "audio": "audio/d69_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d69_q1",
+        "kind": "fill",
+        "prompt": "Please report any ___ emails that ask for your bank PIN or OTP code.",
+        "options": ["privacy", "suspicious", "data breach", "phishing"],
+        "answer": 1,
+        "explain": "Cần một tính từ đứng trước danh từ 'emails': 'suspicious emails' (các email đáng ngờ)."
+      },
+      {
+        "id": "d69_q2",
+        "kind": "fill",
+        "prompt": "Even if someone steals your password, ___ can stop them from entering your account.",
+        "options": ["a data breach", "phishing", "two-factor authentication", "suspicious activity"],
+        "answer": 2,
+        "explain": "'two-factor authentication' (xác thực hai lớp) giúp ngăn truy cập trái phép ngay cả khi lộ mật khẩu."
+      },
+      {
+        "id": "d69_q3",
+        "kind": "listen",
+        "audioText": "Millions of customer records were exposed in last year's major data breach.",
+        "audio": "audio/d69_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Công ty đã bảo vệ thành công dữ liệu khách hàng năm ngoái.",
+          "Hàng triệu hồ sơ khách hàng đã bị lộ trong vụ rò rỉ dữ liệu lớn năm ngoái.",
+          "Khách hàng phải bật xác thực hai lớp từ năm ngoái.",
+          "Email lừa đảo đã tăng gấp đôi trong năm ngoái."
+        ],
+        "answer": 1,
+        "explain": "'exposed in a major data breach' nghĩa là bị lộ trong một sự cố rò rỉ dữ liệu nghiêm trọng."
+      },
+      {
+        "id": "d69_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn nên bảo vệ quyền riêng tư trực tuyến của mình.'",
+        "words": ["You", "should", "protect", "your", "online", "privacy."],
+        "answerText": "You should protect your online privacy.",
+        "explain": "Cấu trúc lời khuyên chuẩn: You should + động từ nguyên mẫu (protect) + cụm danh từ (your online privacy)."
+      }
+    ]
+  },
+  {
+    "day": 70,
+    "phase": 3,
+    "week": 10,
+    "type": "daily",
+    "title": "Năng suất cá nhân & quản lý sự tập trung",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d70_v1",
+        "word": "distraction",
+        "ipa": "/dɪˈstrækʃn/",
+        "pos": "n",
+        "meaning": "yếu tố gây xao nhãng, làm mất tập trung",
+        "collocation": "minimize distractions",
+        "example": "Silencing phone notifications is the easiest way to minimize distractions.",
+        "exampleVi": "Tắt tiếng thông báo điện thoại là cách dễ nhất để giảm thiểu sự xao nhãng.",
+        "audioWord": "audio/d70_v1_w.mp3",
+        "audioExample": "audio/d70_v1_e.mp3"
+      },
+      {
+        "id": "d70_v2",
+        "word": "prioritize",
+        "ipa": "/praɪˈɔːrətaɪz/",
+        "pos": "v",
+        "meaning": "ưu tiên, sắp xếp thứ tự quan trọng trước sau",
+        "collocation": "prioritize key tasks",
+        "example": "Every morning, I prioritize three key tasks before opening my inbox.",
+        "exampleVi": "Mỗi sáng, tôi ưu tiên ba đầu việc quan trọng nhất trước khi mở hộp thư.",
+        "audioWord": "audio/d70_v2_w.mp3",
+        "audioExample": "audio/d70_v2_e.mp3"
+      },
+      {
+        "id": "d70_v3",
+        "word": "multitasking",
+        "ipa": "/ˌmʌltiˈtæskɪŋ/",
+        "pos": "n",
+        "meaning": "làm nhiều việc cùng một lúc (đa nhiệm)",
+        "collocation": "avoid multitasking",
+        "example": "Research shows that constant multitasking actually lowers your focus and accuracy.",
+        "exampleVi": "Nghiên cứu cho thấy việc làm đa nhiệm liên tục thực ra làm giảm sự tập trung và độ chính xác của bạn.",
+        "audioWord": "audio/d70_v3_w.mp3",
+        "audioExample": "audio/d70_v3_e.mp3"
+      },
+      {
+        "id": "d70_v4",
+        "word": "deep work",
+        "ipa": "/diːp wɜːrk/",
+        "pos": "n",
+        "meaning": "trạng thái làm việc tập trung sâu, không bị ngắt quãng",
+        "collocation": "schedule deep work",
+        "example": "I block two hours every morning for deep work without any meetings.",
+        "exampleVi": "Tôi dành riêng hai tiếng mỗi sáng để làm việc tập trung sâu mà không họp hành gì cả.",
+        "audioWord": "audio/d70_v4_w.mp3",
+        "audioExample": "audio/d70_v4_e.mp3"
+      },
+      {
+        "id": "d70_v5",
+        "word": "procrastinate",
+        "ipa": "/prəˈkræstɪneɪt/",
+        "pos": "v",
+        "meaning": "trì hoãn, lần lữa chưa chịu bắt tay vào làm",
+        "collocation": "stop procrastinating",
+        "example": "Breaking a big report into tiny steps helps me stop procrastinating.",
+        "exampleVi": "Chia một bản báo cáo lớn thành những bước thật nhỏ giúp tôi ngừng trì hoãn.",
+        "audioWord": "audio/d70_v5_w.mp3",
+        "audioExample": "audio/d70_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Instead of [thói quen gây mất tập trung], try to [thói quen hiệu quả] for [khoảng thời gian].",
+      "usage": "Dùng để đề xuất phương pháp cải thiện năng suất làm việc hoặc học tập một cách cụ thể.",
+      "examples": [
+        {
+          "en": "Instead of checking social media, try to focus on deep work for forty-five minutes.",
+          "vi": "Thay vì kiểm tra mạng xã hội, hãy thử tập trung làm việc sâu trong bốn mươi lăm phút.",
+          "audio": "audio/d70_p1.mp3"
+        },
+        {
+          "en": "Instead of multitasking all afternoon, try to finish one priority task at a time.",
+          "vi": "Thay vì làm nhiều việc cùng lúc cả buổi chiều, hãy thử hoàn thành từng việc ưu tiên một.",
+          "audio": "audio/d70_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d70_q1",
+        "kind": "fill",
+        "prompt": "When your to-do list is long, learn to ___ the tasks with the highest impact.",
+        "options": ["procrastinate", "prioritize", "multitasking", "distraction"],
+        "answer": 1,
+        "explain": "Sau 'learn to' cần động từ nguyên mẫu: 'prioritize' (ưu tiên những việc có tác động lớn nhất)."
+      },
+      {
+        "id": "d70_q2",
+        "kind": "fill",
+        "prompt": "I often ___ when a task feels too complicated, so I start with a five-minute timer.",
+        "options": ["prioritize", "deep work", "distraction", "procrastinate"],
+        "answer": 3,
+        "explain": "'procrastinate' là động từ nghĩa là trì hoãn, lần lữa khi thấy việc phức tạp."
+      },
+      {
+        "id": "d70_q3",
+        "kind": "listen",
+        "audioText": "Turning off chat alerts gave me two uninterrupted hours of deep work this morning.",
+        "audio": "audio/d70_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Tắt thông báo chat giúp người nói có hai tiếng làm việc tập trung sâu sáng nay.",
+          "Người nói bỏ lỡ cuộc họp quan trọng vì tắt thông báo chat.",
+          "Người nói dành hai tiếng sáng nay để trả lời tin nhắn chat.",
+          "Người nói làm nhiều việc cùng lúc hiệu quả hơn vào buổi sáng."
+        ],
+        "answer": 0,
+        "explain": "'uninterrupted hours of deep work' là những giờ làm việc tập trung sâu không bị gián đoạn."
+      },
+      {
+        "id": "d70_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Làm đa nhiệm thường làm giảm sự tập trung của bạn.'",
+        "words": ["Multitasking", "often", "lowers", "your", "focus."],
+        "answerText": "Multitasking often lowers your focus.",
+        "explain": "Danh từ 'Multitasking' làm chủ ngữ số ít nên động từ 'lower' chia 'lowers'."
+      }
+    ]
+  },
+  {
+    "day": 71,
+    "phase": 3,
+    "week": 10,
+    "type": "daily",
+    "title": "Tài chính cá nhân & chi tiêu thông minh",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d71_v1",
+        "word": "budget",
+        "ipa": "/ˈbʌdʒɪt/",
+        "pos": "n",
+        "meaning": "ngân sách, kế hoạch thu chi định kỳ",
+        "collocation": "stick to a budget",
+        "example": "Tracking daily expenses makes it much easier to stick to a monthly budget.",
+        "exampleVi": "Ghi chép chi tiêu hằng ngày giúp việc tuân thủ ngân sách tháng dễ dàng hơn nhiều.",
+        "audioWord": "audio/d71_v1_w.mp3",
+        "audioExample": "audio/d71_v1_e.mp3"
+      },
+      {
+        "id": "d71_v2",
+        "word": "emergency fund",
+        "ipa": "/ɪˈmɜːrdʒənsi fʌnd/",
+        "pos": "n",
+        "meaning": "quỹ dự phòng khẩn cấp (dùng khi ốm đau, mất việc, sự cố bất ngờ)",
+        "collocation": "build an emergency fund",
+        "example": "Experts recommend building an emergency fund that covers six months of living costs.",
+        "exampleVi": "Các chuyên gia khuyên nên xây dựng quỹ dự phòng đủ trang trải sáu tháng sinh hoạt phí.",
+        "audioWord": "audio/d71_v2_w.mp3",
+        "audioExample": "audio/d71_v2_e.mp3"
+      },
+      {
+        "id": "d71_v3",
+        "word": "impulse buying",
+        "ipa": "/ˈɪmpʌls ˈbaɪɪŋ/",
+        "pos": "n",
+        "meaning": "hành vi mua sắm bốc đồng, mua theo cảm hứng không có kế hoạch",
+        "collocation": "avoid impulse buying",
+        "example": "Waiting twenty-four hours before checking out helps you avoid impulse buying.",
+        "exampleVi": "Chờ hai mươi bốn giờ trước khi bấm thanh toán giúp bạn tránh mua sắm bốc đồng.",
+        "audioWord": "audio/d71_v3_w.mp3",
+        "audioExample": "audio/d71_v3_e.mp3"
+      },
+      {
+        "id": "d71_v4",
+        "word": "subscription",
+        "ipa": "/səbˈskrɪpʃn/",
+        "pos": "n",
+        "meaning": "gói đăng ký dịch vụ định kỳ (trả phí theo tháng hoặc năm)",
+        "collocation": "cancel unused subscriptions",
+        "example": "I saved forty dollars a month by canceling three app subscriptions I rarely used.",
+        "exampleVi": "Tôi tiết kiệm được bốn mươi đô mỗi tháng nhờ hủy ba gói đăng ký ứng dụng ít dùng.",
+        "audioWord": "audio/d71_v4_w.mp3",
+        "audioExample": "audio/d71_v4_e.mp3"
+      },
+      {
+        "id": "d71_v5",
+        "word": "invest",
+        "ipa": "/ɪnˈvest/",
+        "pos": "v",
+        "meaning": "đầu tư (tiền bạc, thời gian để sinh lời lâu dài)",
+        "collocation": "invest for the long term",
+        "example": "Even a modest monthly amount can grow steadily if you invest for the long term.",
+        "exampleVi": "Ngay cả một khoản tiền nhỏ mỗi tháng cũng có thể tăng trưởng đều nếu bạn đầu tư dài hạn.",
+        "audioWord": "audio/d71_v5_w.mp3",
+        "audioExample": "audio/d71_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "It's wise to [hành động tài chính] so that you can [mục tiêu lâu dài].",
+      "usage": "Dùng để nêu lời khuyên tài chính chín chắn, chỉ rõ hành động và lợi ích đạt được.",
+      "examples": [
+        {
+          "en": "It's wise to build an emergency fund so that you can handle unexpected bills calmly.",
+          "vi": "Thật khôn ngoan khi xây dựng quỹ dự phòng để bạn có thể bình tĩnh xử lý các hóa đơn bất ngờ.",
+          "audio": "audio/d71_p1.mp3"
+        },
+        {
+          "en": "It's wise to review your subscriptions every quarter so that you don't waste money.",
+          "vi": "Nên rà soát các gói đăng ký định kỳ mỗi quý để bạn không lãng phí tiền bạc.",
+          "audio": "audio/d71_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d71_q1",
+        "kind": "fill",
+        "prompt": "Flash sales are designed to trigger ___, so make a shopping list beforehand.",
+        "options": ["emergency fund", "impulse buying", "budget", "invest"],
+        "answer": 1,
+        "explain": "'impulse buying' là mua sắm bốc đồng theo cảm hứng khi thấy khuyến mãi chớp nhoáng."
+      },
+      {
+        "id": "d71_q2",
+        "kind": "fill",
+        "prompt": "Before you ___ in the stock market, make sure you have enough savings set aside.",
+        "options": ["budget", "subscription", "invest", "impulse buying"],
+        "answer": 2,
+        "explain": "'invest in + lĩnh vực' nghĩa là đầu tư vào (thị trường chứng khoán)."
+      },
+      {
+        "id": "d71_q3",
+        "kind": "listen",
+        "audioText": "Reviewing my bank statement helped me spot two forgotten streaming subscriptions.",
+        "audio": "audio/d71_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói phát hiện hai gói đăng ký xem phim bị quên khi xem sao kê ngân hàng.",
+          "Người nói mới đăng ký thêm hai dịch vụ xem phim trực tuyến.",
+          "Ngân hàng đã trừ nhầm tiền quỹ dự phòng của người nói.",
+          "Người nói không dùng sao kê ngân hàng để lập ngân sách."
+        ],
+        "answer": 0,
+        "explain": "'spot two forgotten streaming subscriptions' nghĩa là phát hiện hai gói đăng ký xem phim trực tuyến bị bỏ quên."
+      },
+      {
+        "id": "d71_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Thật khôn ngoan khi tuân thủ một ngân sách hàng tháng.'",
+        "words": ["It's", "wise", "to", "stick", "to", "a", "monthly", "budget."],
+        "answerText": "It's wise to stick to a monthly budget.",
+        "explain": "Mẫu câu: It's wise to + stick to (tuân thủ) + a monthly budget."
+      }
+    ]
+  },
+  {
+    "day": 72,
+    "phase": 3,
+    "week": 10,
+    "type": "daily",
+    "title": "Sức khỏe tinh thần & cân bằng cuộc sống",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d72_v1",
+        "word": "burnout",
+        "ipa": "/ˈbɜːrnaʊt/",
+        "pos": "n",
+        "meaning": "trạng thái kiệt sức về tinh thần và thể chất do làm việc quá tải",
+        "collocation": "prevent burnout",
+        "example": "Working late every single night without rest can quickly lead to burnout.",
+        "exampleVi": "Làm việc muộn mỗi tối mà không nghỉ ngơi có thể nhanh chóng dẫn đến kiệt sức.",
+        "audioWord": "audio/d72_v1_w.mp3",
+        "audioExample": "audio/d72_v1_e.mp3"
+      },
+      {
+        "id": "d72_v2",
+        "word": "work-life balance",
+        "ipa": "/ˌwɜːrk laɪf ˈbæləns/",
+        "pos": "n",
+        "meaning": "sự cân bằng giữa công việc và đời sống cá nhân",
+        "collocation": "maintain a healthy work-life balance",
+        "example": "Setting fixed office hours helps remote workers maintain a healthy work-life balance.",
+        "exampleVi": "Đặt khung giờ làm việc cố định giúp người làm từ xa duy trì cân bằng công việc và cuộc sống lành mạnh.",
+        "audioWord": "audio/d72_v2_w.mp3",
+        "audioExample": "audio/d72_v2_e.mp3"
+      },
+      {
+        "id": "d72_v3",
+        "word": "recharge",
+        "ipa": "/ˌriːˈtʃɑːrdʒ/",
+        "pos": "v",
+        "meaning": "nạp lại năng lượng, nghỉ ngơi để phục hồi tinh thần",
+        "collocation": "recharge your batteries",
+        "example": "A quiet weekend away from screens is the best way for me to recharge.",
+        "exampleVi": "Một cuối tuần yên tĩnh tránh xa màn hình là cách tốt nhất để tôi nạp lại năng lượng.",
+        "audioWord": "audio/d72_v3_w.mp3",
+        "audioExample": "audio/d72_v3_e.mp3"
+      },
+      {
+        "id": "d72_v4",
+        "word": "mindfulness",
+        "ipa": "/ˈmaɪndflnəs/",
+        "pos": "n",
+        "meaning": "chánh niệm, sự chú tâm tỉnh thức vào khoảnh khắc hiện tại",
+        "collocation": "practice mindfulness",
+        "example": "Practicing mindfulness for ten minutes each morning noticeably lowers my stress.",
+        "exampleVi": "Thực hành chánh niệm mười phút mỗi sáng làm giảm rõ rệt mức độ căng thẳng của tôi.",
+        "audioWord": "audio/d72_v4_w.mp3",
+        "audioExample": "audio/d72_v4_e.mp3"
+      },
+      {
+        "id": "d72_v5",
+        "word": "boundary",
+        "ipa": "/ˈbaʊndri/",
+        "pos": "n",
+        "meaning": "ranh giới, giới hạn lành mạnh để bảo vệ thời gian và cảm xúc",
+        "collocation": "set clear boundaries",
+        "example": "Learning to set clear boundaries at work protects both your time and energy.",
+        "exampleVi": "Học cách đặt ra ranh giới rõ ràng nơi công sở giúp bảo vệ cả thời gian lẫn năng lượng của bạn.",
+        "audioWord": "audio/d72_v5_w.mp3",
+        "audioExample": "audio/d72_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Without [thói quen bảo vệ sức khỏe], it's easy to [hệ quả], so I make time to [thói quen tốt].",
+      "usage": "Dùng để chia sẻ kinh nghiệm giữ sức khỏe tinh thần với cấu trúc nguyên nhân – giải pháp mạch lạc.",
+      "examples": [
+        {
+          "en": "Without clear boundaries, it's easy to experience burnout, so I make time to unplug after seven.",
+          "vi": "Nếu không có ranh giới rõ ràng, rất dễ rơi vào kiệt sức, vì vậy tôi dành thời gian ngắt kết nối sau bảy giờ tối.",
+          "audio": "audio/d72_p1.mp3"
+        },
+        {
+          "en": "Without regular breaks, it's easy to lose motivation, so I make time to walk outside and recharge.",
+          "vi": "Nếu không nghỉ ngơi đều đặn, rất dễ mất động lực, nên tôi dành thời gian đi dạo ngoài trời để nạp lại năng lượng.",
+          "audio": "audio/d72_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d72_q1",
+        "kind": "fill",
+        "prompt": "After finishing the intense product launch, the whole team took Friday off to ___.",
+        "options": ["burnout", "boundary", "recharge", "mindfulness"],
+        "answer": 2,
+        "explain": "Sau 'to' cần động từ nguyên mẫu: 'recharge' (nạp lại năng lượng, nghỉ ngơi phục hồi)."
+      },
+      {
+        "id": "d72_q2",
+        "kind": "fill",
+        "prompt": "Not replying to non-urgent messages at midnight is a healthy ___ to set.",
+        "options": ["boundary", "burnout", "recharge", "work-life balance"],
+        "answer": 0,
+        "explain": "'set a healthy boundary' nghĩa là đặt ra một ranh giới lành mạnh."
+      },
+      {
+        "id": "d72_q3",
+        "kind": "listen",
+        "audioText": "Daily mindfulness exercises helped her manage anxiety and prevent burnout.",
+        "audio": "audio/d72_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Cô ấy bị kiệt sức vì phải tập thể dục mỗi ngày.",
+          "Các bài tập chánh niệm hằng ngày giúp cô ấy kiểm soát lo âu và ngăn ngừa kiệt sức.",
+          "Cô ấy nghỉ việc để tìm lại cân bằng cuộc sống.",
+          "Cô ấy đặt ranh giới không làm việc vào cuối tuần."
+        ],
+        "answer": 1,
+        "explain": "'mindfulness exercises' là bài tập chánh niệm; 'prevent burnout' là ngăn ngừa tình trạng kiệt sức."
+      },
+      {
+        "id": "d72_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Học cách đặt ra những ranh giới rõ ràng rất quan trọng.'",
+        "words": ["Learning", "to", "set", "clear", "boundaries", "is", "very", "important."],
+        "answerText": "Learning to set clear boundaries is very important.",
+        "explain": "Cụm danh động từ 'Learning to set clear boundaries' làm chủ ngữ số ít đi với 'is'."
+      }
+    ]
+  },
+  {
+    "day": 73,
+    "phase": 3,
+    "week": 10,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 10: Thảo luận xu hướng công nghệ & đời sống số",
+    "topic": "Đọc hiểu Công nghệ, Tin tức & Đời sống hiện đại",
+    "estimatedMinutes": 9,
+    "reviewDays": [68, 69, 70, 71, 72],
+    "dialogue": {
+      "title": "Living Smarter in the Digital Age",
+      "context": "Khoa và Mai trò chuyện giờ nghỉ trưa về một bài báo công nghệ bàn về làm việc kết hợp, bảo mật và cân bằng sống số.",
+      "lines": [
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "Did you read that article about hybrid work? Most employees love the flexibility.",
+          "vi": "Cậu đã đọc bài báo về làm việc kết hợp chưa? Hầu hết nhân viên đều thích sự linh hoạt đó.",
+          "audio": "audio/d73_l1.mp3"
+        },
+        {
+          "speaker": "Khoa",
+          "voice": "male",
+          "en": "I did, but working from home brings constant distractions unless you protect time for deep work.",
+          "vi": "Mình đọc rồi, nhưng làm việc ở nhà mang lại đủ thứ xao nhãng nếu cậu không giữ khung giờ tập trung sâu.",
+          "audio": "audio/d73_l2.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "True. The article also warned about online privacy and using two-factor authentication on personal laptops.",
+          "vi": "Đúng thật. Bài báo cũng cảnh báo về quyền riêng tư trực tuyến và việc dùng xác thực hai lớp trên laptop cá nhân.",
+          "audio": "audio/d73_l3.mp3"
+        },
+        {
+          "speaker": "Khoa",
+          "voice": "male",
+          "en": "Speaking of digital habits, I just canceled three unused app subscriptions to stick to my budget.",
+          "vi": "Nhắc đến thói quen số, mình vừa hủy ba gói đăng ký ứng dụng không dùng tới để bám sát ngân sách.",
+          "audio": "audio/d73_l4.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "Smart move! Setting clear boundaries helps with both money and mental health.",
+          "vi": "Khôn ngoan đấy! Đặt ranh giới rõ ràng giúp ích cho cả tiền bạc lẫn sức khỏe tinh thần.",
+          "audio": "audio/d73_l5.mp3"
+        },
+        {
+          "speaker": "Khoa",
+          "voice": "male",
+          "en": "Definitely. Without a real work-life balance, it's way too easy to hit burnout.",
+          "vi": "Chắc chắn rồi. Nếu không có cân bằng công việc và cuộc sống thực sự thì quá dễ bị kiệt sức.",
+          "audio": "audio/d73_l6.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "So true—let's close our laptops on time tonight and actually recharge.",
+          "vi": "Chuẩn luôn—tối nay mình gấp máy tính đúng giờ và thực sự nạp lại năng lượng nhé.",
+          "audio": "audio/d73_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d73_q1",
+        "kind": "fill",
+        "prompt": "As a ___, Lucas spends winters in Vietnam while managing clients in Europe.",
+        "options": ["digital nomad", "data breach", "emergency fund", "deep work"],
+        "answer": 0,
+        "explain": "'digital nomad' là người làm việc từ xa kết hợp sinh sống, du lịch ở nhiều nơi."
+      },
+      {
+        "id": "d73_q2",
+        "kind": "fill",
+        "prompt": "That text message promising a free prize is clearly a ___ attempt—delete it immediately.",
+        "options": ["mindfulness", "phishing", "collaboration", "flexibility"],
+        "answer": 1,
+        "explain": "'phishing attempt' là chiêu lừa đảo giả mạo nhằm đánh cắp thông tin cá nhân."
+      },
+      {
+        "id": "d73_q3",
+        "kind": "fill",
+        "prompt": "Instead of ___ until the deadline, break the assignment into two short sessions today.",
+        "options": ["recharging", "investing", "procrastinating", "prioritizing"],
+        "answer": 2,
+        "explain": "Sau 'Instead of' dùng V-ing: 'procrastinating' (trì hoãn cho tới sát hạn)."
+      },
+      {
+        "id": "d73_q4",
+        "kind": "fill",
+        "prompt": "Having an ___ gives you peace of mind if your car needs sudden repairs.",
+        "options": ["impulse buying", "hybrid schedule", "online privacy", "emergency fund"],
+        "answer": 3,
+        "explain": "'an emergency fund' (quỹ dự phòng khẩn cấp) giúp chi trả cho các sự cố bất ngờ."
+      },
+      {
+        "id": "d73_q5",
+        "kind": "fill",
+        "prompt": "Constant ___ between chat windows and spreadsheets makes simple tasks take twice as long.",
+        "options": ["multitasking", "mindfulness", "burnout", "boundary"],
+        "answer": 0,
+        "explain": "'multitasking' là chuyển qua lại làm nhiều việc cùng lúc, dễ làm chậm tiến độ."
+      },
+      {
+        "id": "d73_q6",
+        "kind": "fill",
+        "prompt": "Good ___ tools let remote teammates edit the same document in real time.",
+        "options": ["suspicious", "collaboration", "subscription", "distraction"],
+        "answer": 1,
+        "explain": "'collaboration tools' là các công cụ hỗ trợ cộng tác nhóm."
+      },
+      {
+        "id": "d73_q7",
+        "kind": "listen",
+        "audioText": "Removing my saved credit card from shopping apps helped me stop impulse buying.",
+        "audio": "audio/d73_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói bị lộ thông tin thẻ tín dụng trên ứng dụng mua sắm.",
+          "Người nói xóa thẻ tín dụng lưu sẵn khỏi ứng dụng mua sắm để ngừng mua sắm bốc đồng.",
+          "Người nói hủy gói đăng ký ứng dụng mua sắm vì quá đắt.",
+          "Người nói đầu tư tiền tiết kiệm vào ứng dụng mua sắm."
+        ],
+        "answer": 1,
+        "explain": "'stop impulse buying' là ngừng mua sắm bốc đồng."
+      },
+      {
+        "id": "d73_q8",
+        "kind": "listen",
+        "audioText": "We need to prioritize mental health and set clear boundaries around after-hours messages.",
+        "audio": "audio/d73_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ muốn ưu tiên trả lời tin nhắn ngoài giờ càng nhanh càng tốt.",
+          "Họ cho rằng làm việc từ xa gây ảnh hưởng xấu đến sức khỏe tinh thần.",
+          "Họ cần ưu tiên sức khỏe tinh thần và đặt ranh giới rõ ràng với tin nhắn ngoài giờ.",
+          "Họ sẽ bắt đầu thực hành chánh niệm vào cuối mỗi buổi họp."
+        ],
+        "answer": 2,
+        "explain": "'prioritize mental health' là ưu tiên sức khỏe tinh thần; 'set clear boundaries' là đặt ranh giới rõ ràng."
+      },
+      {
+        "id": "d73_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy bật xác thực hai lớp cho email công việc của bạn.'",
+        "words": ["Please", "enable", "two-factor", "authentication", "for", "your", "work", "email."],
+        "answerText": "Please enable two-factor authentication for your work email.",
+        "explain": "Collocation chuẩn: enable two-factor authentication for + tài khoản."
+      },
+      {
+        "id": "d73_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đầu tư dài hạn giúp tiền tiết kiệm của bạn tăng trưởng.'",
+        "words": ["Investing", "for", "the", "long", "term", "helps", "your", "savings", "grow."],
+        "answerText": "Investing for the long term helps your savings grow.",
+        "explain": "Cụm 'Investing for the long term' làm chủ ngữ số ít đi với động từ 'helps' + tân ngữ + V nguyên mẫu (grow)."
+      }
+    ]
+  },
+  {
+    "day": 74,
+    "phase": 3,
+    "week": 10,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 10",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Chúc mừng bạn đã hoàn thành Tuần 10 về Công nghệ, Tin tức và Đời sống hiện đại! Hôm nay hãy nghỉ ngơi, ôn nhẹ vài thẻ SRS và nạp lại năng lượng trước khi bước vào tuần lập luận và nêu quan điểm nhé.",
+    "tip": "Mẹo: Hãy thử đọc một mẩu tin công nghệ ngắn bằng tiếng Anh dài 100 từ và gạch chân 3 từ khóa bạn đã học trong Tuần 10 để thấy khả năng đọc hiểu thực chiến của mình tiến bộ rõ rệt.",
+    "weekDays": [68, 69, 70, 71, 72, 73]
+  }
+]

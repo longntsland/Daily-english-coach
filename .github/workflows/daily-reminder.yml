@@ -1,0 +1,46 @@
+name: Telegram Daily English Reminder
+
+on:
+  schedule:
+    # 07:30 sáng giờ Việt Nam (UTC+7) = 00:30 UTC
+    - cron: '30 0 * * *'
+    # 21:00 tối giờ Việt Nam (UTC+7) = 14:00 UTC (nhắc ôn SRS nhẹ)
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Chế độ nhắc (morning hoặc evening)'
+        required: true
+        default: 'morning'
+      force_day:
+        description: 'Bỏ trống để tự tính theo START_DATE, hoặc nhập 1..90'
+        required: false
+        default: ''
+
+jobs:
+  send-reminder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Send Telegram Reminder
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MINI_APP_URL: ${{ vars.MINI_APP_URL }}
+          START_DATE: ${{ vars.START_DATE }}
+          FORCE_DAY: ${{ github.event.inputs.force_day }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            MODE="${{ github.event.inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 14 * * *" ]; then
+            MODE="evening"
+          else
+            MODE="morning"
+          fi
+          REMINDER_MODE="$MODE" python3 bot/daily_reminder.py

@@ -1,0 +1,1635 @@
+[
+  {
+    "day": 1,
+    "phase": 1,
+    "week": 1,
+    "type": "daily",
+    "title": "Chào hỏi & giới thiệu công việc",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d1_v1",
+        "word": "work as",
+        "ipa": "/wɜːrk æz/",
+        "pos": "phr",
+        "meaning": "làm nghề gì đó",
+        "collocation": "work as a developer",
+        "example": "I work as a software engineer in Hanoi.",
+        "exampleVi": "Tôi làm kỹ sư phần mềm ở Hà Nội.",
+        "audioWord": "audio/d01_v1_w.mp3",
+        "audioExample": "audio/d01_v1_e.mp3"
+      },
+      {
+        "id": "d1_v2",
+        "word": "in charge of",
+        "ipa": "/ɪn tʃɑːrdʒ əv/",
+        "pos": "phr",
+        "meaning": "phụ trách, chịu trách nhiệm về",
+        "collocation": "in charge of marketing",
+        "example": "She is in charge of customer support.",
+        "exampleVi": "Cô ấy phụ trách mảng hỗ trợ khách hàng.",
+        "audioWord": "audio/d01_v2_w.mp3",
+        "audioExample": "audio/d01_v2_e.mp3"
+      },
+      {
+        "id": "d1_v3",
+        "word": "colleague",
+        "ipa": "/ˈkɑːliːɡ/",
+        "pos": "n",
+        "meaning": "đồng nghiệp",
+        "collocation": "a friendly colleague",
+        "example": "My colleagues are very helpful and kind.",
+        "exampleVi": "Các đồng nghiệp của tôi rất nhiệt tình và tốt bụng.",
+        "audioWord": "audio/d01_v3_w.mp3",
+        "audioExample": "audio/d01_v3_e.mp3"
+      },
+      {
+        "id": "d1_v4",
+        "word": "based in",
+        "ipa": "/beɪst ɪn/",
+        "pos": "phr",
+        "meaning": "đặt trụ sở hoặc làm việc chính tại đâu",
+        "collocation": "based in Ho Chi Minh City",
+        "example": "Our team is based in Da Nang.",
+        "exampleVi": "Nhóm của chúng tôi làm việc tại Đà Nẵng.",
+        "audioWord": "audio/d01_v4_w.mp3",
+        "audioExample": "audio/d01_v4_e.mp3"
+      },
+      {
+        "id": "d1_v5",
+        "word": "nice to meet you",
+        "ipa": "/naɪs tuː miːt juː/",
+        "pos": "phr",
+        "meaning": "rất vui được gặp bạn",
+        "collocation": "nice to meet you in person",
+        "example": "Hi, I'm Nam. It's nice to meet you!",
+        "exampleVi": "Chào bạn, tôi là Nam. Rất vui được gặp bạn!",
+        "audioWord": "audio/d01_v5_w.mp3",
+        "audioExample": "audio/d01_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I work as a/an [nghề nghiệp] at [công ty/nơi làm việc].",
+      "usage": "Dùng để giới thiệu nghề nghiệp và nơi làm việc tự nhiên, ngắn gọn khi mới làm quen.",
+      "examples": [
+        {
+          "en": "I work as a product designer at a tech startup.",
+          "vi": "Tôi làm thiết kế sản phẩm tại một công ty khởi nghiệp công nghệ.",
+          "audio": "audio/d01_p1.mp3"
+        },
+        {
+          "en": "He works as an accountant at a local bank.",
+          "vi": "Anh ấy làm kế toán tại một ngân hàng địa phương.",
+          "audio": "audio/d01_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d1_q1",
+        "kind": "fill",
+        "prompt": "I ___ a project manager at a small agency.",
+        "options": ["work as", "work on", "work to", "work by"],
+        "answer": 0,
+        "explain": "'work as + nghề nghiệp' dùng để giới thiệu bạn làm nghề gì."
+      },
+      {
+        "id": "d1_q2",
+        "kind": "fill",
+        "prompt": "Our main office is ___ Ho Chi Minh City.",
+        "options": ["lived in", "based in", "worked in", "stayed in"],
+        "answer": 1,
+        "explain": "'be based in + địa điểm' nghĩa là đặt trụ sở hoặc làm việc chính tại nơi đó."
+      },
+      {
+        "id": "d1_q3",
+        "kind": "listen",
+        "audioText": "Nice to meet you. I'm in charge of marketing here.",
+        "audio": "audio/d01_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đang tìm việc mới.",
+          "Người nói vừa nghỉ việc.",
+          "Người nói phụ trách mảng tiếp thị.",
+          "Người nói muốn gặp giám đốc."
+        ],
+        "answer": 2,
+        "explain": "'in charge of marketing' nghĩa là phụ trách mảng tiếp thị."
+      },
+      {
+        "id": "d1_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi làm việc cùng những đồng nghiệp rất thân thiện.'",
+        "words": ["I", "work", "with", "very", "friendly", "colleagues."],
+        "answerText": "I work with very friendly colleagues.",
+        "explain": "Cấu trúc: Chủ ngữ + work with + tính từ + danh từ (colleagues)."
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "phase": 1,
+    "week": 1,
+    "type": "daily",
+    "title": "Lịch trình sáng – tối",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d2_v1",
+        "word": "wake up",
+        "ipa": "/weɪk ʌp/",
+        "pos": "phr v",
+        "meaning": "thức giấc",
+        "collocation": "wake up early",
+        "example": "I usually wake up at 6:30 every morning.",
+        "exampleVi": "Tôi thường thức giấc lúc 6 giờ 30 mỗi sáng.",
+        "audioWord": "audio/d02_v1_w.mp3",
+        "audioExample": "audio/d02_v1_e.mp3"
+      },
+      {
+        "id": "d2_v2",
+        "word": "have breakfast",
+        "ipa": "/hæv ˈbrekfəst/",
+        "pos": "phr",
+        "meaning": "ăn sáng",
+        "collocation": "have breakfast at home",
+        "example": "We have breakfast together before leaving the house.",
+        "exampleVi": "Chúng tôi ăn sáng cùng nhau trước khi ra khỏi nhà.",
+        "audioWord": "audio/d02_v2_w.mp3",
+        "audioExample": "audio/d02_v2_e.mp3"
+      },
+      {
+        "id": "d2_v3",
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "pos": "v",
+        "meaning": "đi làm hằng ngày (di chuyển giữa nhà và chỗ làm)",
+        "collocation": "commute to work",
+        "example": "It takes me thirty minutes to commute to work.",
+        "exampleVi": "Tôi mất 30 phút để đi làm mỗi ngày.",
+        "audioWord": "audio/d02_v3_w.mp3",
+        "audioExample": "audio/d02_v3_e.mp3"
+      },
+      {
+        "id": "d2_v4",
+        "word": "get off work",
+        "ipa": "/ɡet ɔːf wɜːrk/",
+        "pos": "phr",
+        "meaning": "tan làm, hết giờ làm",
+        "collocation": "get off work at six",
+        "example": "I normally get off work at 6 p.m.",
+        "exampleVi": "Tôi thường tan làm lúc 6 giờ tối.",
+        "audioWord": "audio/d02_v4_w.mp3",
+        "audioExample": "audio/d02_v4_e.mp3"
+      },
+      {
+        "id": "d2_v5",
+        "word": "go to bed",
+        "ipa": "/ɡoʊ tuː bed/",
+        "pos": "phr",
+        "meaning": "đi ngủ",
+        "collocation": "go to bed early",
+        "example": "Try to go to bed before eleven tonight.",
+        "exampleVi": "Hãy cố gắng đi ngủ trước 11 giờ tối nay nhé.",
+        "audioWord": "audio/d02_v5_w.mp3",
+        "audioExample": "audio/d02_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I usually [hành động 1] before/after [hành động 2 / V-ing].",
+      "usage": "Dùng để kể trình tự các hoạt động quen thuộc trong ngày theo thì hiện tại đơn.",
+      "examples": [
+        {
+          "en": "I usually drink coffee before checking my emails.",
+          "vi": "Tôi thường uống cà phê trước khi kiểm tra email.",
+          "audio": "audio/d02_p1.mp3"
+        },
+        {
+          "en": "She usually cooks dinner after getting off work.",
+          "vi": "Cô ấy thường nấu bữa tối sau khi tan làm.",
+          "audio": "audio/d02_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d2_q1",
+        "kind": "fill",
+        "prompt": "I ___ at 5:30 p.m. and head straight home.",
+        "options": ["wake up", "get off work", "go to bed", "have breakfast"],
+        "answer": 1,
+        "explain": "'get off work' nghĩa là tan làm, phù hợp với ngữ cảnh 5:30 chiều về nhà."
+      },
+      {
+        "id": "d2_q2",
+        "kind": "fill",
+        "prompt": "Many people ___ to the city center by motorbike.",
+        "options": ["sleep", "arrive", "commute", "stay"],
+        "answer": 2,
+        "explain": "'commute' chỉ việc di chuyển đều đặn hằng ngày giữa nhà và nơi làm việc."
+      },
+      {
+        "id": "d2_q3",
+        "kind": "listen",
+        "audioText": "I wake up at six and have breakfast at home.",
+        "audio": "audio/d02_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói thức dậy lúc 6 giờ và ăn sáng ở nhà.",
+          "Người nói đi ngủ lúc 6 giờ tối.",
+          "Người nói ăn sáng ở quán gần công ty.",
+          "Người nói thức dậy lúc 7 giờ."
+        ],
+        "answer": 0,
+        "explain": "'wake up at six' (thức giấc lúc 6 giờ) và 'have breakfast at home' (ăn sáng ở nhà)."
+      },
+      {
+        "id": "d2_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi thường đi ngủ trước 11 giờ.'",
+        "words": ["I", "usually", "go", "to", "bed", "before", "eleven."],
+        "answerText": "I usually go to bed before eleven.",
+        "explain": "Trạng từ tần suất 'usually' đứng trước động từ thường 'go to bed'."
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "phase": 1,
+    "week": 1,
+    "type": "daily",
+    "title": "Sở thích & thói quen",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d3_v1",
+        "word": "be into",
+        "ipa": "/biː ˈɪntuː/",
+        "pos": "phr",
+        "meaning": "rất thích, đam mê điều gì đó",
+        "collocation": "be into photography",
+        "example": "I'm really into cooking Vietnamese food.",
+        "exampleVi": "Tôi rất thích nấu các món ăn Việt Nam.",
+        "audioWord": "audio/d03_v1_w.mp3",
+        "audioExample": "audio/d03_v1_e.mp3"
+      },
+      {
+        "id": "d3_v2",
+        "word": "in my free time",
+        "ipa": "/ɪn maɪ friː taɪm/",
+        "pos": "phr",
+        "meaning": "vào thời gian rảnh của tôi",
+        "collocation": "read books in my free time",
+        "example": "In my free time, I listen to English podcasts.",
+        "exampleVi": "Vào thời gian rảnh, tôi nghe các chương trình podcast tiếng Anh.",
+        "audioWord": "audio/d03_v2_w.mp3",
+        "audioExample": "audio/d03_v2_e.mp3"
+      },
+      {
+        "id": "d3_v3",
+        "word": "go jogging",
+        "ipa": "/ɡoʊ ˈdʒɑːɡɪŋ/",
+        "pos": "phr",
+        "meaning": "đi chạy bộ",
+        "collocation": "go jogging in the park",
+        "example": "He goes jogging around the lake every morning.",
+        "exampleVi": "Anh ấy đi chạy bộ quanh hồ mỗi sáng.",
+        "audioWord": "audio/d03_v3_w.mp3",
+        "audioExample": "audio/d03_v3_e.mp3"
+      },
+      {
+        "id": "d3_v4",
+        "word": "hang out",
+        "ipa": "/hæŋ aʊt/",
+        "pos": "phr v",
+        "meaning": "đi chơi, tụ tập bạn bè",
+        "collocation": "hang out with friends",
+        "example": "We often hang out at a coffee shop on Sundays.",
+        "exampleVi": "Chúng tôi thường tụ tập ở quán cà phê vào Chủ Nhật.",
+        "audioWord": "audio/d03_v4_w.mp3",
+        "audioExample": "audio/d03_v4_e.mp3"
+      },
+      {
+        "id": "d3_v5",
+        "word": "spend time",
+        "ipa": "/spend taɪm/",
+        "pos": "phr",
+        "meaning": "dành thời gian (làm gì)",
+        "collocation": "spend time reading",
+        "example": "I love to spend time playing with my dog.",
+        "exampleVi": "Tôi thích dành thời gian chơi với chú chó của mình.",
+        "audioWord": "audio/d03_v5_w.mp3",
+        "audioExample": "audio/d03_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "In my free time, I enjoy [V-ing] because it helps me [lợi ích].",
+      "usage": "Dùng để nói về sở thích kèm lý do ngắn gọn, giúp câu trả lời tự nhiên và có chiều sâu hơn.",
+      "examples": [
+        {
+          "en": "In my free time, I enjoy reading because it helps me relax.",
+          "vi": "Vào thời gian rảnh, tôi thích đọc sách vì nó giúp tôi thư giãn.",
+          "audio": "audio/d03_p1.mp3"
+        },
+        {
+          "en": "In my free time, I enjoy jogging because it helps me stay healthy.",
+          "vi": "Vào thời gian rảnh, tôi thích chạy bộ vì nó giúp tôi giữ sức khỏe.",
+          "audio": "audio/d03_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d3_q1",
+        "kind": "fill",
+        "prompt": "My brother is really ___ playing video games.",
+        "options": ["at", "on", "into", "over"],
+        "answer": 2,
+        "explain": "Cấu trúc 'be into + danh từ / V-ing' diễn tả sự yêu thích, đam mê."
+      },
+      {
+        "id": "d3_q2",
+        "kind": "fill",
+        "prompt": "Do you want to ___ with us after dinner?",
+        "options": ["hang out", "wake up", "work as", "get off"],
+        "answer": 0,
+        "explain": "'hang out with someone' nghĩa là đi chơi, tụ tập với ai đó."
+      },
+      {
+        "id": "d3_q3",
+        "kind": "listen",
+        "audioText": "I spend time going jogging in the park every weekend.",
+        "audio": "audio/d03_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đi làm thêm ở công viên mỗi cuối tuần.",
+          "Người nói dành thời gian chạy bộ ở công viên mỗi cuối tuần.",
+          "Người nói đi mua sắm với bạn mỗi cuối tuần.",
+          "Người nói không thích chạy bộ ngoài trời."
+        ],
+        "answer": 1,
+        "explain": "'spend time going jogging in the park' nghĩa là dành thời gian chạy bộ ở công viên."
+      },
+      {
+        "id": "d3_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Vào thời gian rảnh, tôi thích xem phim.'",
+        "words": ["In", "my", "free", "time,", "I", "enjoy", "watching", "movies."],
+        "answerText": "In my free time, I enjoy watching movies.",
+        "explain": "Sau 'enjoy' luôn dùng động từ đuôi -ing (watching)."
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "phase": 1,
+    "week": 1,
+    "type": "daily",
+    "title": "Gia đình & mối quan hệ",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d4_v1",
+        "word": "get along with",
+        "ipa": "/ɡet əˈlɔːŋ wɪð/",
+        "pos": "phr v",
+        "meaning": "hòa hợp, thân thiết với ai",
+        "collocation": "get along with my sister",
+        "example": "I get along very well with my younger brother.",
+        "exampleVi": "Tôi rất hòa hợp với em trai mình.",
+        "audioWord": "audio/d04_v1_w.mp3",
+        "audioExample": "audio/d04_v1_e.mp3"
+      },
+      {
+        "id": "d4_v2",
+        "word": "close friend",
+        "ipa": "/kloʊs frend/",
+        "pos": "n phr",
+        "meaning": "bạn thân",
+        "collocation": "a close friend from college",
+        "example": "Linh has been my close friend for ten years.",
+        "exampleVi": "Linh là bạn thân của tôi suốt mười năm nay.",
+        "audioWord": "audio/d04_v2_w.mp3",
+        "audioExample": "audio/d04_v2_e.mp3"
+      },
+      {
+        "id": "d4_v3",
+        "word": "live with",
+        "ipa": "/lɪv wɪð/",
+        "pos": "phr v",
+        "meaning": "sống cùng với ai",
+        "collocation": "live with my parents",
+        "example": "Do you live with your family or by yourself?",
+        "exampleVi": "Bạn sống cùng gia đình hay ở một mình?",
+        "audioWord": "audio/d04_v3_w.mp3",
+        "audioExample": "audio/d04_v3_e.mp3"
+      },
+      {
+        "id": "d4_v4",
+        "word": "take care of",
+        "ipa": "/teɪk ker əv/",
+        "pos": "phr",
+        "meaning": "chăm sóc, lo liệu cho ai/cái gì",
+        "collocation": "take care of the kids",
+        "example": "My parents help take care of my baby on weekends.",
+        "exampleVi": "Bố mẹ tôi giúp chăm em bé vào cuối tuần.",
+        "audioWord": "audio/d04_v4_w.mp3",
+        "audioExample": "audio/d04_v4_e.mp3"
+      },
+      {
+        "id": "d4_v5",
+        "word": "stay in touch",
+        "ipa": "/steɪ ɪn tʌtʃ/",
+        "pos": "phr",
+        "meaning": "giữ liên lạc",
+        "collocation": "stay in touch by phone",
+        "example": "We still stay in touch even though we live far apart.",
+        "exampleVi": "Chúng tôi vẫn giữ liên lạc dù sống xa nhau.",
+        "audioWord": "audio/d04_v5_w.mp3",
+        "audioExample": "audio/d04_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I'm quite close to [người] and we often [hoạt động chung].",
+      "usage": "Dùng để giới thiệu mối quan hệ thân thiết với người thân hoặc bạn bè.",
+      "examples": [
+        {
+          "en": "I'm quite close to my mom and we often talk on the phone.",
+          "vi": "Tôi khá thân với mẹ và chúng tôi thường gọi điện nói chuyện.",
+          "audio": "audio/d04_p1.mp3"
+        },
+        {
+          "en": "I'm quite close to my cousin and we often travel together.",
+          "vi": "Tôi khá thân với anh họ và chúng tôi thường đi du lịch cùng nhau.",
+          "audio": "audio/d04_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d4_q1",
+        "kind": "fill",
+        "prompt": "Please ___ after you move to a new city!",
+        "options": ["get off work", "stay in touch", "wake up", "go jogging"],
+        "answer": 1,
+        "explain": "'stay in touch' nghĩa là giữ liên lạc, rất hay dùng khi tạm biệt ai đó."
+      },
+      {
+        "id": "d4_q2",
+        "kind": "fill",
+        "prompt": "She needs to stay home to ___ her grandmother.",
+        "options": ["work as", "hang out", "be into", "take care of"],
+        "answer": 3,
+        "explain": "'take care of + ai đó' nghĩa là chăm sóc cho ai."
+      },
+      {
+        "id": "d4_q3",
+        "kind": "listen",
+        "audioText": "I live with my older sister and we get along really well.",
+        "audio": "audio/d04_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói ở riêng vì hay cãi nhau với chị gái.",
+          "Người nói sống cùng chị gái và hai người rất hòa thuận.",
+          "Chị gái của người nói sống ở nước ngoài.",
+          "Người nói sống cùng bạn thân từ thời đại học."
+        ],
+        "answer": 1,
+        "explain": "'live with my older sister' (sống cùng chị gái) và 'get along really well' (rất hòa hợp)."
+      },
+      {
+        "id": "d4_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Minh là một người bạn thân của tôi.'",
+        "words": ["Minh", "is", "a", "close", "friend", "of", "mine."],
+        "answerText": "Minh is a close friend of mine.",
+        "explain": "Cụm tự nhiên 'a close friend of mine' nghĩa là một người bạn thân của tôi."
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "phase": 1,
+    "week": 1,
+    "type": "daily",
+    "title": "Miêu tả cảm xúc, trạng thái",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d5_v1",
+        "word": "exhausted",
+        "ipa": "/ɪɡˈzɔːstɪd/",
+        "pos": "adj",
+        "meaning": "kiệt sức, mệt nhoài",
+        "collocation": "feel completely exhausted",
+        "example": "I was exhausted after working ten hours today.",
+        "exampleVi": "Tôi mệt nhoài sau khi làm việc mười tiếng hôm nay.",
+        "audioWord": "audio/d05_v1_w.mp3",
+        "audioExample": "audio/d05_v1_e.mp3"
+      },
+      {
+        "id": "d5_v2",
+        "word": "excited about",
+        "ipa": "/ɪkˈsaɪtɪd əˈbaʊt/",
+        "pos": "phr",
+        "meaning": "hào hứng, phấn khích về điều gì",
+        "collocation": "excited about the trip",
+        "example": "Everyone is excited about the holiday next week.",
+        "exampleVi": "Mọi người đều hào hứng về kỳ nghỉ tuần tới.",
+        "audioWord": "audio/d05_v2_w.mp3",
+        "audioExample": "audio/d05_v2_e.mp3"
+      },
+      {
+        "id": "d5_v3",
+        "word": "stressed out",
+        "ipa": "/strest aʊt/",
+        "pos": "adj phr",
+        "meaning": "căng thẳng, áp lực nặng",
+        "collocation": "stressed out at work",
+        "example": "She feels stressed out before big exams.",
+        "exampleVi": "Cô ấy cảm thấy rất căng thẳng trước các kỳ thi lớn.",
+        "audioWord": "audio/d05_v3_w.mp3",
+        "audioExample": "audio/d05_v3_e.mp3"
+      },
+      {
+        "id": "d5_v4",
+        "word": "relaxed",
+        "ipa": "/rɪˈlækst/",
+        "pos": "adj",
+        "meaning": "thư giãn, thoải mái",
+        "collocation": "feel calm and relaxed",
+        "example": "A warm cup of tea makes me feel relaxed.",
+        "exampleVi": "Một tách trà ấm giúp tôi cảm thấy thư giãn.",
+        "audioWord": "audio/d05_v4_w.mp3",
+        "audioExample": "audio/d05_v4_e.mp3"
+      },
+      {
+        "id": "d5_v5",
+        "word": "in a good mood",
+        "ipa": "/ɪn ə ɡʊd muːd/",
+        "pos": "phr",
+        "meaning": "đang có tâm trạng vui vẻ",
+        "collocation": "be in a good mood today",
+        "example": "Our manager is in a good mood this morning.",
+        "exampleVi": "Sáng nay quản lý của chúng tôi đang có tâm trạng rất vui.",
+        "audioWord": "audio/d05_v5_w.mp3",
+        "audioExample": "audio/d05_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I feel [tính từ cảm xúc] today because [lý do].",
+      "usage": "Dùng để chia sẻ trạng thái, cảm xúc cá nhân một cách rõ ràng trong giao tiếp hằng ngày.",
+      "examples": [
+        {
+          "en": "I feel relaxed today because I finished all my tasks.",
+          "vi": "Hôm nay tôi thấy thoải mái vì đã xong hết việc.",
+          "audio": "audio/d05_p1.mp3"
+        },
+        {
+          "en": "I feel exhausted today because I didn't sleep well last night.",
+          "vi": "Hôm nay tôi thấy kiệt sức vì tối qua ngủ không ngon.",
+          "audio": "audio/d05_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d5_q1",
+        "kind": "fill",
+        "prompt": "He is really ___ his new job starting next Monday.",
+        "options": ["stressed out", "excited about", "in charge of", "based in"],
+        "answer": 1,
+        "explain": "'excited about + danh từ' dùng để diễn tả sự hào hứng về việc sắp tới."
+      },
+      {
+        "id": "d5_q2",
+        "kind": "fill",
+        "prompt": "After a long flight, I felt completely ___ and went straight to bed.",
+        "options": ["friendly", "close", "exhausted", "relaxed"],
+        "answer": 2,
+        "explain": "'exhausted' nghĩa là kiệt sức, mệt nhoài sau chuyến bay dài."
+      },
+      {
+        "id": "d5_q3",
+        "kind": "listen",
+        "audioText": "I'm in a good mood today because the weather is sunny and cool.",
+        "audio": "audio/d05_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đang căng thẳng vì thời tiết nóng.",
+          "Người nói cảm thấy mệt vì làm việc nhiều.",
+          "Người nói đang có tâm trạng vui vẻ vì trời nắng mát.",
+          "Người nói muốn nghỉ ở nhà cả ngày."
+        ],
+        "answer": 2,
+        "explain": "'in a good mood' nghĩa là tâm trạng vui vẻ."
+      },
+      {
+        "id": "d5_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đừng quá căng thẳng về bài kiểm tra nhé.'",
+        "words": ["Don't", "get", "too", "stressed", "out", "about", "the", "test."],
+        "answerText": "Don't get too stressed out about the test.",
+        "explain": "Cụm 'get stressed out about something' diễn tả việc trở nên căng thẳng về điều gì."
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "phase": 1,
+    "week": 1,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 1: Giới thiệu bản thân & nhịp sống",
+    "topic": "Làm quen & Nhịp sống hằng ngày",
+    "estimatedMinutes": 9,
+    "reviewDays": [1, 2, 3, 4, 5],
+    "dialogue": {
+      "title": "Coffee Chat with a New Colleague",
+      "context": "Minh và Anna trò chuyện trong giờ nghỉ cà phê tuần đầu tiên tại công ty mới.",
+      "lines": [
+        {
+          "speaker": "Anna",
+          "voice": "female",
+          "en": "Hi Minh, nice to meet you! How is your first week going?",
+          "vi": "Chào Minh, rất vui được gặp bạn! Tuần đầu tiên của bạn thế nào?",
+          "audio": "audio/d06_l1.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Thanks, Anna! I'm excited about the new role, though I feel a bit exhausted.",
+          "vi": "Cảm ơn Anna! Mình rất hào hứng với vị trí mới, dù hơi mệt một chút.",
+          "audio": "audio/d06_l2.mp3"
+        },
+        {
+          "speaker": "Anna",
+          "voice": "female",
+          "en": "I understand. Do you commute far to get to the office?",
+          "vi": "Mình hiểu mà. Bạn đi làm đến văn phòng có xa không?",
+          "audio": "audio/d06_l3.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Yes, I wake up at six and get off work around six thirty.",
+          "vi": "Có, mình thức dậy lúc 6 giờ và tan làm khoảng 6 giờ rưỡi.",
+          "audio": "audio/d06_l4.mp3"
+        },
+        {
+          "speaker": "Anna",
+          "voice": "female",
+          "en": "That's a long day! What do you do in your free time?",
+          "vi": "Một ngày dài thật đấy! Vào thời gian rảnh bạn hay làm gì?",
+          "audio": "audio/d06_l5.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "I'm into running, so I go jogging or hang out with my close friends.",
+          "vi": "Mình thích chạy bộ, nên mình hay đi chạy hoặc tụ tập với bạn thân.",
+          "audio": "audio/d06_l6.mp3"
+        },
+        {
+          "speaker": "Anna",
+          "voice": "female",
+          "en": "Sounds great! You'll get along with our colleagues here very well.",
+          "vi": "Nghe tuyệt đấy! Bạn sẽ hòa hợp rất tốt với các đồng nghiệp ở đây.",
+          "audio": "audio/d06_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d6_q1",
+        "kind": "fill",
+        "prompt": "Lan ___ a graphic designer at an international studio.",
+        "options": ["works as", "works in", "works on", "works to"],
+        "answer": 0,
+        "explain": "Dùng 'work as + nghề nghiệp' (chủ ngữ ngôi thứ 3 số ít thêm -s: works as)."
+      },
+      {
+        "id": "d6_q2",
+        "kind": "fill",
+        "prompt": "Who is ___ organizing the team lunch this Friday?",
+        "options": ["based in", "in charge of", "excited about", "in a good mood"],
+        "answer": 1,
+        "explain": "'in charge of + V-ing' nghĩa là phụ trách việc gì đó."
+      },
+      {
+        "id": "d6_q3",
+        "kind": "fill",
+        "prompt": "I always ___ early so I can have breakfast calmly.",
+        "options": ["go to bed", "get off work", "wake up", "hang out"],
+        "answer": 2,
+        "explain": "'wake up early' nghĩa là thức giấc sớm để kịp ăn sáng."
+      },
+      {
+        "id": "d6_q4",
+        "kind": "fill",
+        "prompt": "My sister is really ___ painting and modern art.",
+        "options": ["with", "from", "under", "into"],
+        "answer": 3,
+        "explain": "'be into + danh từ/V-ing' diễn tả sở thích, niềm đam mê."
+      },
+      {
+        "id": "d6_q5",
+        "kind": "fill",
+        "prompt": "Even after graduation, I still ___ with my college roommates.",
+        "options": ["stay in touch", "take care of", "commute", "go jogging"],
+        "answer": 0,
+        "explain": "'stay in touch with someone' nghĩa là giữ liên lạc với ai."
+      },
+      {
+        "id": "d6_q6",
+        "kind": "fill",
+        "prompt": "Listening to soft music helps me feel ___ after a busy day.",
+        "options": ["exhausted", "stressed out", "relaxed", "based in"],
+        "answer": 2,
+        "explain": "'relaxed' nghĩa là thư giãn, thoải mái."
+      },
+      {
+        "id": "d6_q7",
+        "kind": "listen",
+        "audioText": "I usually commute by bus and get off work at five thirty.",
+        "audio": "audio/d06_q7.mp3",
+        "prompt": "Nghe câu audio và chọn thông tin đúng:",
+        "options": [
+          "Người nói đi làm bằng xe máy và tan làm lúc 6 giờ.",
+          "Người nói đi làm bằng xe buýt và tan làm lúc 5 giờ 30.",
+          "Người nói làm việc tại nhà cả tuần.",
+          "Người nói dậy lúc 5 giờ 30 sáng."
+        ],
+        "answer": 1,
+        "explain": "'commute by bus' (đi làm bằng xe buýt) và 'get off work at five thirty' (tan làm lúc 5:30)."
+      },
+      {
+        "id": "d6_q8",
+        "kind": "listen",
+        "audioText": "She is stressed out because she has to take care of two projects.",
+        "audio": "audio/d06_q8.mp3",
+        "prompt": "Nghe câu audio và chọn lý do cô ấy cảm thấy căng thẳng:",
+        "options": [
+          "Cô ấy phải chăm sóc em bé ở nhà.",
+          "Cô ấy vừa đổi công ty mới.",
+          "Cô ấy không hòa hợp với đồng nghiệp.",
+          "Cô ấy phải lo liệu hai dự án cùng lúc."
+        ],
+        "answer": 3,
+        "explain": "'take care of two projects' trong công việc nghĩa là lo liệu, phụ trách hai dự án."
+      },
+      {
+        "id": "d6_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi dành thời gian đi chơi với bạn thân vào cuối tuần.'",
+        "words": ["I", "spend", "time", "hanging", "out", "with", "close", "friends", "on", "weekends."],
+        "answerText": "I spend time hanging out with close friends on weekends.",
+        "explain": "Cấu trúc 'spend time + V-ing' diễn tả việc dành thời gian làm gì."
+      },
+      {
+        "id": "d6_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hôm nay tôi có tâm trạng rất tốt.'",
+        "words": ["I", "am", "in", "a", "good", "mood", "today."],
+        "answerText": "I am in a good mood today.",
+        "explain": "Cụm cố định 'be in a good mood' nghĩa là đang có tâm trạng vui vẻ."
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "phase": 1,
+    "week": 1,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 1",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Chúc mừng bạn đã hoàn thành Tuần 1! Hôm nay hãy ôn nhanh vài thẻ SRS hoặc học bù bài còn thiếu để giữ chuỗi streak nhé.",
+    "tip": "Mẹo: Đọc to các cụm từ khi ôn thẻ Flashcard giúp tăng khả năng ghi nhớ phát âm gấp đôi.",
+    "weekDays": [1, 2, 3, 4, 5, 6]
+  },
+  {
+    "day": 8,
+    "phase": 1,
+    "week": 2,
+    "type": "daily",
+    "title": "Nói giờ, ngày, tần suất",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d8_v1",
+        "word": "on time",
+        "ipa": "/ɑːn taɪm/",
+        "pos": "phr",
+        "meaning": "đúng giờ",
+        "collocation": "arrive on time",
+        "example": "Please try to arrive on time for the meeting.",
+        "exampleVi": "Vui lòng cố gắng đến đúng giờ cho cuộc họp nhé.",
+        "audioWord": "audio/d08_v1_w.mp3",
+        "audioExample": "audio/d08_v1_e.mp3"
+      },
+      {
+        "id": "d8_v2",
+        "word": "twice a week",
+        "ipa": "/twaɪs ə wiːk/",
+        "pos": "phr",
+        "meaning": "hai lần một tuần",
+        "collocation": "practice twice a week",
+        "example": "I take English speaking classes twice a week.",
+        "exampleVi": "Tôi học lớp giao tiếp tiếng Anh hai lần một tuần.",
+        "audioWord": "audio/d08_v2_w.mp3",
+        "audioExample": "audio/d08_v2_e.mp3"
+      },
+      {
+        "id": "d8_v3",
+        "word": "quarter past",
+        "ipa": "/ˈkwɔːrtər pæst/",
+        "pos": "phr",
+        "meaning": "giờ hơn 15 phút",
+        "collocation": "a quarter past nine",
+        "example": "The train leaves at a quarter past eight.",
+        "exampleVi": "Chuyến tàu khởi hành lúc 8 giờ 15 phút.",
+        "audioWord": "audio/d08_v3_w.mp3",
+        "audioExample": "audio/d08_v3_e.mp3"
+      },
+      {
+        "id": "d8_v4",
+        "word": "every other day",
+        "ipa": "/ˈevri ˈʌðər deɪ/",
+        "pos": "phr",
+        "meaning": "cách ngày (hai ngày một lần)",
+        "collocation": "exercise every other day",
+        "example": "I water my plants every other day.",
+        "exampleVi": "Tôi tưới cây cách ngày một lần.",
+        "audioWord": "audio/d08_v4_w.mp3",
+        "audioExample": "audio/d08_v4_e.mp3"
+      },
+      {
+        "id": "d8_v5",
+        "word": "on weekdays",
+        "ipa": "/ɑːn ˈwiːkdeɪz/",
+        "pos": "phr",
+        "meaning": "vào các ngày trong tuần (thứ 2 đến thứ 6)",
+        "collocation": "busy on weekdays",
+        "example": "The gym is less crowded on weekdays.",
+        "exampleVi": "Phòng tập ít đông hơn vào các ngày trong tuần.",
+        "audioWord": "audio/d08_v5_w.mp3",
+        "audioExample": "audio/d08_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "How often do you [hành động]? — I usually [hành động] [tần suất].",
+      "usage": "Dùng để hỏi và trả lời về mức độ thường xuyên của một thói quen hay lịch trình.",
+      "examples": [
+        {
+          "en": "How often do you visit your parents? — I usually visit them twice a month.",
+          "vi": "Bạn có thường về thăm bố mẹ không? — Tôi thường về thăm hai lần một tháng.",
+          "audio": "audio/d08_p1.mp3"
+        },
+        {
+          "en": "How often do you swim? — I usually swim every other day.",
+          "vi": "Bạn có thường đi bơi không? — Tôi thường đi bơi cách ngày.",
+          "audio": "audio/d08_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d8_q1",
+        "kind": "fill",
+        "prompt": "The workshop starts at 9 a.m., so make sure you get there ___.",
+        "options": ["on weekdays", "on time", "twice a week", "every other day"],
+        "answer": 1,
+        "explain": "'on time' nghĩa là đúng giờ, không bị trễ."
+      },
+      {
+        "id": "d8_q2",
+        "kind": "fill",
+        "prompt": "She goes to yoga class ___ — every Tuesday and Thursday.",
+        "options": ["every other day", "quarter past", "twice a week", "on time"],
+        "answer": 2,
+        "explain": "Thứ Ba và Thứ Năm là hai buổi mỗi tuần → 'twice a week'."
+      },
+      {
+        "id": "d8_q3",
+        "kind": "listen",
+        "audioText": "Our daily stand-up meeting begins at a quarter past nine on weekdays.",
+        "audio": "audio/d08_q3.mp3",
+        "prompt": "Nghe câu audio và chọn thời gian diễn ra cuộc họp:",
+        "options": [
+          "9 giờ 15 sáng các ngày từ thứ 2 đến thứ 6.",
+          "8 giờ 45 sáng cuối tuần.",
+          "9 giờ 30 sáng mỗi ngày.",
+          "9 giờ 15 tối thứ 7."
+        ],
+        "answer": 0,
+        "explain": "'a quarter past nine' là 9:15 và 'on weekdays' là các ngày trong tuần (T2–T6)."
+      },
+      {
+        "id": "d8_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi tập thể dục cách ngày một lần.'",
+        "words": ["I", "exercise", "every", "other", "day."],
+        "answerText": "I exercise every other day.",
+        "explain": "Cụm trạng ngữ tần suất 'every other day' đặt ở cuối câu."
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "phase": 1,
+    "week": 2,
+    "type": "daily",
+    "title": "Hẹn gặp & đổi lịch",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d9_v1",
+        "word": "make an appointment",
+        "ipa": "/meɪk ən əˈpɔɪntmənt/",
+        "pos": "phr",
+        "meaning": "đặt lịch hẹn (bác sĩ, đối tác, dịch vụ)",
+        "collocation": "make an appointment with the dentist",
+        "example": "I need to make an appointment with the doctor.",
+        "exampleVi": "Tôi cần đặt lịch hẹn khám với bác sĩ.",
+        "audioWord": "audio/d09_v1_w.mp3",
+        "audioExample": "audio/d09_v1_e.mp3"
+      },
+      {
+        "id": "d9_v2",
+        "word": "reschedule",
+        "ipa": "/ˌriːˈskedʒuːl/",
+        "pos": "v",
+        "meaning": "đổi lịch, dời lịch hẹn",
+        "collocation": "reschedule our meeting",
+        "example": "Can we reschedule our call to tomorrow afternoon?",
+        "exampleVi": "Chúng ta có thể dời cuộc gọi sang chiều mai được không?",
+        "audioWord": "audio/d09_v2_w.mp3",
+        "audioExample": "audio/d09_v2_e.mp3"
+      },
+      {
+        "id": "d9_v3",
+        "word": "available",
+        "ipa": "/əˈveɪləbəl/",
+        "pos": "adj",
+        "meaning": "rảnh, có thời gian trống",
+        "collocation": "available on Thursday morning",
+        "example": "Are you available for coffee at three today?",
+        "exampleVi": "Hôm nay lúc 3 giờ bạn có rảnh đi uống cà phê không?",
+        "audioWord": "audio/d09_v3_w.mp3",
+        "audioExample": "audio/d09_v3_e.mp3"
+      },
+      {
+        "id": "d9_v4",
+        "word": "something came up",
+        "ipa": "/ˈsʌmθɪŋ keɪm ʌp/",
+        "pos": "phr",
+        "meaning": "có việc đột xuất xảy ra",
+        "collocation": "sorry, something came up",
+        "example": "I'm so sorry, something came up at the office.",
+        "exampleVi": "Tôi rất xin lỗi, có việc đột xuất ở văn phòng.",
+        "audioWord": "audio/d09_v4_w.mp3",
+        "audioExample": "audio/d09_v4_e.mp3"
+      },
+      {
+        "id": "d9_v5",
+        "word": "work for you",
+        "ipa": "/wɜːrk fɔːr juː/",
+        "pos": "phr",
+        "meaning": "tiện, phù hợp với lịch của bạn",
+        "collocation": "Does Friday work for you?",
+        "example": "Does 10 a.m. tomorrow work for you?",
+        "exampleVi": "10 giờ sáng mai có tiện cho bạn không?",
+        "audioWord": "audio/d09_v5_w.mp3",
+        "audioExample": "audio/d09_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Could we reschedule our [cuộc hẹn] to [thời gian mới]? Does that work for you?",
+      "usage": "Mẫu câu lịch sự, chuẩn bản xứ khi muốn đề nghị đổi lịch hẹn và hỏi sự đồng ý.",
+      "examples": [
+        {
+          "en": "Could we reschedule our meeting to Friday morning? Does that work for you?",
+          "vi": "Chúng ta dời cuộc họp sang sáng thứ Sáu được không? Giờ đó có tiện với bạn không?",
+          "audio": "audio/d09_p1.mp3"
+        },
+        {
+          "en": "Could we reschedule our dinner to 7 p.m.? Does that work for you?",
+          "vi": "Chúng ta dời bữa tối sang 7 giờ nhé? Như vậy có tiện với bạn không?",
+          "audio": "audio/d09_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d9_q1",
+        "kind": "fill",
+        "prompt": "I'm afraid I can't make it tonight because ___ at home.",
+        "options": ["on time", "something came up", "work for you", "twice a week"],
+        "answer": 1,
+        "explain": "'something came up' dùng để báo có việc đột xuất xảy ra ngoài dự kiến."
+      },
+      {
+        "id": "d9_q2",
+        "kind": "fill",
+        "prompt": "Let me check my calendar to see if I'm ___ next Wednesday.",
+        "options": ["exhausted", "relaxed", "available", "friendly"],
+        "answer": 2,
+        "explain": "'available' trong ngữ cảnh lịch hẹn nghĩa là rảnh, còn trống lịch."
+      },
+      {
+        "id": "d9_q3",
+        "kind": "listen",
+        "audioText": "Could we reschedule our appointment to Thursday? Does that work for you?",
+        "audio": "audio/d09_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói muốn hủy hẳn cuộc hẹn.",
+          "Người nói xác nhận sẽ đến vào thứ Ba.",
+          "Người nói hỏi địa chỉ phòng khám.",
+          "Người nói đề nghị dời lịch hẹn sang thứ Năm."
+        ],
+        "answer": 3,
+        "explain": "'reschedule our appointment to Thursday' nghĩa là dời lịch hẹn sang thứ Năm."
+      },
+      {
+        "id": "d9_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Sáng thứ Sáu có tiện cho bạn không?'",
+        "words": ["Does", "Friday", "morning", "work", "for", "you?"],
+        "answerText": "Does Friday morning work for you?",
+        "explain": "Câu hỏi chuẩn: Does + [thời gian] + work for you?"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "phase": 1,
+    "week": 2,
+    "type": "daily",
+    "title": "Chỉ đường & phương tiện",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d10_v1",
+        "word": "go straight",
+        "ipa": "/ɡoʊ streɪt/",
+        "pos": "phr",
+        "meaning": "đi thẳng",
+        "collocation": "go straight ahead",
+        "example": "Go straight for two blocks until you see a bank.",
+        "exampleVi": "Hãy đi thẳng hai dãy nhà cho đến khi bạn thấy một ngân hàng.",
+        "audioWord": "audio/d10_v1_w.mp3",
+        "audioExample": "audio/d10_v1_e.mp3"
+      },
+      {
+        "id": "d10_v2",
+        "word": "turn left",
+        "ipa": "/tɜːrn left/",
+        "pos": "phr",
+        "meaning": "rẽ trái",
+        "collocation": "turn left at the traffic light",
+        "example": "Turn left at the corner and look for the blue sign.",
+        "exampleVi": "Rẽ trái ở góc đường và tìm tấm biển màu xanh dương.",
+        "audioWord": "audio/d10_v2_w.mp3",
+        "audioExample": "audio/d10_v2_e.mp3"
+      },
+      {
+        "id": "d10_v3",
+        "word": "across from",
+        "ipa": "/əˈkrɔːs frʌm/",
+        "pos": "prep phr",
+        "meaning": "đối diện với",
+        "collocation": "across from the post office",
+        "example": "The pharmacy is right across from the supermarket.",
+        "exampleVi": "Hiệu thuốc nằm ngay đối diện siêu thị.",
+        "audioWord": "audio/d10_v3_w.mp3",
+        "audioExample": "audio/d10_v3_e.mp3"
+      },
+      {
+        "id": "d10_v4",
+        "word": "take the bus",
+        "ipa": "/teɪk ðə bʌs/",
+        "pos": "phr",
+        "meaning": "đi xe buýt, bắt xe buýt",
+        "collocation": "take the bus downtown",
+        "example": "You can take the bus number 14 to the airport.",
+        "exampleVi": "Bạn có thể bắt xe buýt số 14 để ra sân bay.",
+        "audioWord": "audio/d10_v4_w.mp3",
+        "audioExample": "audio/d10_v4_e.mp3"
+      },
+      {
+        "id": "d10_v5",
+        "word": "walking distance",
+        "ipa": "/ˈwɔːkɪŋ ˈdɪstəns/",
+        "pos": "n phr",
+        "meaning": "khoảng cách có thể đi bộ được",
+        "collocation": "within walking distance",
+        "example": "The hotel is within walking distance of the beach.",
+        "exampleVi": "Khách sạn nằm trong khoảng cách đi bộ ra tới bãi biển.",
+        "audioWord": "audio/d10_v5_w.mp3",
+        "audioExample": "audio/d10_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Excuse me, how do I get to [địa điểm]? — [Chỉ đường], and it's [vị trí].",
+      "usage": "Dùng để hỏi đường lịch sự và nghe hiểu các chỉ dẫn cơ bản ngoài đời thực.",
+      "examples": [
+        {
+          "en": "Excuse me, how do I get to the train station? — Go straight, and it's on your right.",
+          "vi": "Xin lỗi, cho tôi hỏi đường đến ga tàu? — Bạn cứ đi thẳng, nó nằm bên tay phải.",
+          "audio": "audio/d10_p1.mp3"
+        },
+        {
+          "en": "Excuse me, how do I get to the museum? — Turn left here, and it's across from the park.",
+          "vi": "Xin lỗi, đường đến bảo tàng đi thế nào ạ? — Rẽ trái ở đây, nó nằm đối diện công viên.",
+          "audio": "audio/d10_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d10_q1",
+        "kind": "fill",
+        "prompt": "The coffee shop is ___ the bookstore, on the other side of the street.",
+        "options": ["across from", "turn left", "go straight", "on time"],
+        "answer": 0,
+        "explain": "'across from' nghĩa là đối diện (ở phía bên kia đường)."
+      },
+      {
+        "id": "d10_q2",
+        "kind": "fill",
+        "prompt": "We don't need a taxi because the restaurant is within ___.",
+        "options": ["traffic light", "walking distance", "bus stop", "free time"],
+        "answer": 1,
+        "explain": "'within walking distance' nghĩa là đủ gần để đi bộ được."
+      },
+      {
+        "id": "d10_q3",
+        "kind": "listen",
+        "audioText": "Go straight ahead and turn left at the next traffic light.",
+        "audio": "audio/d10_q3.mp3",
+        "prompt": "Nghe chỉ dẫn và chọn hướng đi đúng:",
+        "options": [
+          "Rẽ phải ngay bây giờ rồi đi thẳng.",
+          "Quay đầu xe ở ngã tư tiếp theo.",
+          "Đi thẳng rồi rẽ trái ở đèn giao thông tiếp theo.",
+          "Bắt xe buýt ở trạm bên kia đường."
+        ],
+        "answer": 2,
+        "explain": "'Go straight ahead' (đi thẳng) và 'turn left at the next traffic light' (rẽ trái ở đèn đỏ tiếp theo)."
+      },
+      {
+        "id": "d10_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Xin lỗi, tôi đi đến trạm xe buýt bằng cách nào?'",
+        "words": ["Excuse", "me,", "how", "do", "I", "get", "to", "the", "bus", "station?"],
+        "answerText": "Excuse me, how do I get to the bus station?",
+        "explain": "Mẫu câu hỏi đường lịch sự: Excuse me, how do I get to + địa điểm?"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "phase": 1,
+    "week": 2,
+    "type": "daily",
+    "title": "Thời tiết & kế hoạch",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d11_v1",
+        "word": "weather forecast",
+        "ipa": "/ˈweðər ˈfɔːrkæst/",
+        "pos": "n phr",
+        "meaning": "dự báo thời tiết",
+        "collocation": "check the weather forecast",
+        "example": "Let's check the weather forecast before our picnic.",
+        "exampleVi": "Hãy xem dự báo thời tiết trước buổi dã ngoại nhé.",
+        "audioWord": "audio/d11_v1_w.mp3",
+        "audioExample": "audio/d11_v1_e.mp3"
+      },
+      {
+        "id": "d11_v2",
+        "word": "humid",
+        "ipa": "/ˈhjuːmɪd/",
+        "pos": "adj",
+        "meaning": "ẩm ướt, oi bức",
+        "collocation": "hot and humid weather",
+        "example": "Summers in Hanoi are usually hot and humid.",
+        "exampleVi": "Mùa hè ở Hà Nội thường nóng và oi bức.",
+        "audioWord": "audio/d11_v2_w.mp3",
+        "audioExample": "audio/d11_v2_e.mp3"
+      },
+      {
+        "id": "d11_v3",
+        "word": "rain heavily",
+        "ipa": "/reɪn ˈhevɪli/",
+        "pos": "phr",
+        "meaning": "mưa to, mưa nặng hạt",
+        "collocation": "start to rain heavily",
+        "example": "Bring an umbrella because it might rain heavily tonight.",
+        "exampleVi": "Nhớ mang ô vì tối nay có thể mưa to đấy.",
+        "audioWord": "audio/d11_v3_w.mp3",
+        "audioExample": "audio/d11_v3_e.mp3"
+      },
+      {
+        "id": "d11_v4",
+        "word": "stay indoors",
+        "ipa": "/steɪ ˌɪnˈdɔːrz/",
+        "pos": "phr",
+        "meaning": "ở trong nhà",
+        "collocation": "stay indoors all afternoon",
+        "example": "It's too hot outside, so let's stay indoors.",
+        "exampleVi": "Ngoài trời nóng quá, chúng ta ở trong nhà thôi.",
+        "audioWord": "audio/d11_v4_w.mp3",
+        "audioExample": "audio/d11_v4_e.mp3"
+      },
+      {
+        "id": "d11_v5",
+        "word": "plan to",
+        "ipa": "/plæn tuː/",
+        "pos": "phr",
+        "meaning": "dự định làm gì",
+        "collocation": "plan to visit Da Lat",
+        "example": "We plan to go camping this Saturday.",
+        "exampleVi": "Chúng tôi dự định đi cắm trại vào thứ Bảy này.",
+        "audioWord": "audio/d11_v5_w.mp3",
+        "audioExample": "audio/d11_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "If it's [thời tiết], we're going to [kế hoạch].",
+      "usage": "Dùng để nói kế hoạch tương lai gần phụ thuộc vào điều kiện thời tiết.",
+      "examples": [
+        {
+          "en": "If it's sunny tomorrow, we're going to ride bikes by the river.",
+          "vi": "Nếu ngày mai trời nắng, chúng tôi sẽ đạp xe ven sông.",
+          "audio": "audio/d11_p1.mp3"
+        },
+        {
+          "en": "If it's rainy this evening, we're going to stay indoors and watch a movie.",
+          "vi": "Nếu tối nay trời mưa, chúng tôi sẽ ở trong nhà xem phim.",
+          "audio": "audio/d11_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d11_q1",
+        "kind": "fill",
+        "prompt": "According to the ___, it will be cool and breezy tomorrow.",
+        "options": ["walking distance", "weather forecast", "close friend", "good mood"],
+        "answer": 1,
+        "explain": "'weather forecast' nghĩa là bản tin dự báo thời tiết."
+      },
+      {
+        "id": "d11_q2",
+        "kind": "fill",
+        "prompt": "It's starting to ___, so let's wait inside the cafe.",
+        "options": ["go straight", "stay indoors", "rain heavily", "plan to"],
+        "answer": 2,
+        "explain": "'start to rain heavily' nghĩa là bắt đầu mưa to."
+      },
+      {
+        "id": "d11_q3",
+        "kind": "listen",
+        "audioText": "The air feels very humid today, so we plan to stay indoors.",
+        "audio": "audio/d11_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Trời rất lạnh nên họ đi mua áo ấm.",
+          "Trời nắng đẹp nên họ đi dã ngoại.",
+          "Họ quên xem dự báo thời tiết sáng nay.",
+          "Không khí rất oi ẩm nên họ dự định ở trong nhà."
+        ],
+        "answer": 3,
+        "explain": "'humid' (ẩm, oi bức) và 'plan to stay indoors' (dự định ở trong nhà)."
+      },
+      {
+        "id": "d11_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi dự định thăm Huế vào tháng tới.'",
+        "words": ["We", "plan", "to", "visit", "Hue", "next", "month."],
+        "answerText": "We plan to visit Hue next month.",
+        "explain": "Cấu trúc 'plan to + động từ nguyên mẫu' diễn tả dự định."
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "phase": 1,
+    "week": 2,
+    "type": "daily",
+    "title": "Đặt dịch vụ, hỏi thông tin",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d12_v1",
+        "word": "book a table",
+        "ipa": "/bʊk ə ˈteɪbəl/",
+        "pos": "phr",
+        "meaning": "đặt bàn (nhà hàng, quán ăn)",
+        "collocation": "book a table for four",
+        "example": "I'd like to book a table for two at 7 p.m.",
+        "exampleVi": "Tôi muốn đặt một bàn cho hai người lúc 7 giờ tối.",
+        "audioWord": "audio/d12_v1_w.mp3",
+        "audioExample": "audio/d12_v1_e.mp3"
+      },
+      {
+        "id": "d12_v2",
+        "word": "opening hours",
+        "ipa": "/ˈoʊpənɪŋ ˈaʊərz/",
+        "pos": "n phr",
+        "meaning": "giờ mở cửa",
+        "collocation": "check the opening hours",
+        "example": "What are your opening hours on weekends?",
+        "exampleVi": "Giờ mở cửa của bên bạn vào cuối tuần là mấy giờ?",
+        "audioWord": "audio/d12_v2_w.mp3",
+        "audioExample": "audio/d12_v2_e.mp3"
+      },
+      {
+        "id": "d12_v3",
+        "word": "confirm",
+        "ipa": "/kənˈfɜːrm/",
+        "pos": "v",
+        "meaning": "xác nhận",
+        "collocation": "confirm my booking",
+        "example": "I'm calling to confirm my hotel room for tonight.",
+        "exampleVi": "Tôi gọi để xác nhận phòng khách sạn cho tối nay.",
+        "audioWord": "audio/d12_v3_w.mp3",
+        "audioExample": "audio/d12_v3_e.mp3"
+      },
+      {
+        "id": "d12_v4",
+        "word": "in advance",
+        "ipa": "/ɪn ədˈvæns/",
+        "pos": "phr",
+        "meaning": "trước (về mặt thời gian)",
+        "collocation": "book tickets in advance",
+        "example": "You should buy train tickets in advance during holidays.",
+        "exampleVi": "Bạn nên mua vé tàu trước vào các dịp lễ.",
+        "audioWord": "audio/d12_v4_w.mp3",
+        "audioExample": "audio/d12_v4_e.mp3"
+      },
+      {
+        "id": "d12_v5",
+        "word": "reservation",
+        "ipa": "/ˌrezərˈveɪʃən/",
+        "pos": "n",
+        "meaning": "sự đặt chỗ trước",
+        "collocation": "have a reservation",
+        "example": "Hello, I have a reservation under the name Tuan.",
+        "exampleVi": "Xin chào, tôi có đặt chỗ trước dưới tên Tuấn.",
+        "audioWord": "audio/d12_v5_w.mp3",
+        "audioExample": "audio/d12_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I'd like to [yêu cầu đặt dịch vụ] for [số lượng/thời gian], please.",
+      "usage": "Dùng 'I'd like to...' thay cho 'I want to...' để đặt dịch vụ hoặc hỏi thông tin một cách lịch sự.",
+      "examples": [
+        {
+          "en": "I'd like to book a table for four at 6:30, please.",
+          "vi": "Làm ơn cho tôi đặt một bàn cho bốn người lúc 6 giờ 30.",
+          "audio": "audio/d12_p1.mp3"
+        },
+        {
+          "en": "I'd like to confirm my reservation for Friday night, please.",
+          "vi": "Tôi muốn xác nhận chỗ đặt trước cho tối thứ Sáu ạ.",
+          "audio": "audio/d12_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d12_q1",
+        "kind": "fill",
+        "prompt": "That restaurant is always crowded, so we should book ___.",
+        "options": ["in advance", "on time", "across from", "at home"],
+        "answer": 0,
+        "explain": "'book in advance' nghĩa là đặt chỗ trước."
+      },
+      {
+        "id": "d12_q2",
+        "kind": "fill",
+        "prompt": "Good evening, I have a ___ under the name Mai.",
+        "options": ["forecast", "colleague", "reservation", "commute"],
+        "answer": 2,
+        "explain": "'have a reservation under the name...' là mẫu câu chuẩn khi đến nhận bàn/phòng đã đặt."
+      },
+      {
+        "id": "d12_q3",
+        "kind": "listen",
+        "audioText": "Could you tell me your opening hours and confirm my table for six?",
+        "audio": "audio/d12_q3.mp3",
+        "prompt": "Nghe câu audio và chọn mục đích của người gọi:",
+        "options": [
+          "Hỏi đường đến nhà hàng và đặt món mang về.",
+          "Hỏi giờ mở cửa và xác nhận bàn cho 6 người.",
+          "Xin đổi ngày đặt phòng khách sạn.",
+          "Phàn nàn vì nhà hàng đóng cửa sớm."
+        ],
+        "answer": 1,
+        "explain": "'opening hours' (giờ mở cửa) và 'confirm my table for six' (xác nhận bàn cho 6 người)."
+      },
+      {
+        "id": "d12_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi muốn đặt một bàn cho ba người.'",
+        "words": ["I'd", "like", "to", "book", "a", "table", "for", "three."],
+        "answerText": "I'd like to book a table for three.",
+        "explain": "Mẫu câu lịch sự 'I'd like to + động từ nguyên mẫu'."
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "phase": 1,
+    "week": 2,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 2: Đặt & đổi lịch hẹn",
+    "topic": "Thời gian, Lịch hẹn & Di chuyển",
+    "estimatedMinutes": 9,
+    "reviewDays": [8, 9, 10, 11, 12],
+    "dialogue": {
+      "title": "Rescheduling a Lunch Meeting",
+      "context": "Linh gọi điện cho David để dời lịch ăn trưa và chốt lại địa điểm thuận tiện.",
+      "lines": [
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Hi David, sorry to bother you, but something came up this morning.",
+          "vi": "Chào David, xin lỗi làm phiền anh, nhưng sáng nay có việc đột xuất xảy ra.",
+          "audio": "audio/d13_l1.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "No problem, Linh. Do you need to reschedule our lunch meeting?",
+          "vi": "Không sao đâu Linh. Em cần dời lịch ăn trưa của chúng ta à?",
+          "audio": "audio/d13_l2.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Yes, please. Are you available tomorrow at a quarter past twelve?",
+          "vi": "Vâng ạ. Ngày mai lúc 12 giờ 15 anh có rảnh không?",
+          "audio": "audio/d13_l3.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Tomorrow works for me. Did you check the weather forecast?",
+          "vi": "Ngày mai tiện với anh. Em đã xem dự báo thời tiết chưa?",
+          "audio": "audio/d13_l4.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Yes, it might rain heavily, so we should stay indoors.",
+          "vi": "Rồi ạ, trời có thể mưa to nên chúng ta nên ngồi trong nhà.",
+          "audio": "audio/d13_l5.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Good idea. I'll book a table at that cafe across from your office.",
+          "vi": "Ý hay đấy. Anh sẽ đặt bàn ở quán cà phê đối diện văn phòng em.",
+          "audio": "audio/d13_l6.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Awesome, it's within walking distance. I'll be there on time!",
+          "vi": "Tuyệt quá, chỗ đó đi bộ sang được luôn. Em sẽ có mặt đúng giờ!",
+          "audio": "audio/d13_l7.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Great, I'll confirm the reservation in advance.",
+          "vi": "Tốt rồi, anh sẽ xác nhận chỗ đặt trước.",
+          "audio": "audio/d13_l8.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d13_q1",
+        "kind": "fill",
+        "prompt": "The library is open from 8 a.m. to 8 p.m. ___.",
+        "options": ["on weekdays", "across from", "in advance", "walking distance"],
+        "answer": 0,
+        "explain": "'on weekdays' nghĩa là vào các ngày trong tuần (thứ 2 đến thứ 6)."
+      },
+      {
+        "id": "d13_q2",
+        "kind": "fill",
+        "prompt": "I have to call the clinic to ___ for a health check.",
+        "options": ["book a table", "make an appointment", "take the bus", "stay indoors"],
+        "answer": 1,
+        "explain": "Với phòng khám/bác sĩ, dùng cụm 'make an appointment' (đặt lịch hẹn)."
+      },
+      {
+        "id": "d13_q3",
+        "kind": "fill",
+        "prompt": "___ at the traffic light, and you will see the bank on your left.",
+        "options": ["Confirm", "Reschedule", "Turn left", "Plan to"],
+        "answer": 2,
+        "explain": "'Turn left at the traffic light' nghĩa là rẽ trái ở đèn giao thông."
+      },
+      {
+        "id": "d13_q4",
+        "kind": "fill",
+        "prompt": "The museum is ___ the park, so just cross the street.",
+        "options": ["in advance", "on time", "available", "across from"],
+        "answer": 3,
+        "explain": "'across from' nghĩa là đối diện (chỉ cần băng qua đường là tới)."
+      },
+      {
+        "id": "d13_q5",
+        "kind": "fill",
+        "prompt": "It gets really ___ before a summer storm.",
+        "options": ["humid", "available", "twice a week", "on time"],
+        "answer": 0,
+        "explain": "'humid' là tính từ chỉ thời tiết oi bức, độ ẩm cao."
+      },
+      {
+        "id": "d13_q6",
+        "kind": "fill",
+        "prompt": "Please check the shop's ___ before you drive over there.",
+        "options": ["weather forecast", "opening hours", "walking distance", "quarter past"],
+        "answer": 1,
+        "explain": "'opening hours' nghĩa là giờ mở cửa của cửa hàng."
+      },
+      {
+        "id": "d13_q7",
+        "kind": "listen",
+        "audioText": "You can take the bus to the mall, or walk because it's within walking distance.",
+        "audio": "audio/d13_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Trung tâm thương mại rất xa, chỉ đi taxi được.",
+          "Xe buýt không chạy qua trung tâm thương mại.",
+          "Có thể đi xe buýt hoặc đi bộ vì trung tâm thương mại khá gần.",
+          "Người nói đang bị lạc đường."
+        ],
+        "answer": 2,
+        "explain": "'take the bus' (đi xe buýt) và 'within walking distance' (đủ gần để đi bộ)."
+      },
+      {
+        "id": "d13_q8",
+        "kind": "listen",
+        "audioText": "I'm calling to confirm my reservation and ask if we can reschedule to seven.",
+        "audio": "audio/d13_q8.mp3",
+        "prompt": "Nghe câu audio và chọn yêu cầu của người nói:",
+        "options": [
+          "Hủy chỗ đã đặt và xin hoàn tiền.",
+          "Đặt thêm 7 suất ăn mang về.",
+          "Hỏi xem trời có mưa lúc 7 giờ không.",
+          "Xác nhận chỗ đã đặt và hỏi xem có thể dời sang 7 giờ không."
+        ],
+        "answer": 3,
+        "explain": "'confirm my reservation' (xác nhận chỗ đặt) và 'reschedule to seven' (dời lịch sang 7 giờ)."
+      },
+      {
+        "id": "d13_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng ta có thể dời cuộc họp sang ngày mai không?'",
+        "words": ["Could", "we", "reschedule", "our", "meeting", "to", "tomorrow?"],
+        "answerText": "Could we reschedule our meeting to tomorrow?",
+        "explain": "Cấu trúc lịch sự: Could we reschedule + [cuộc hẹn] + to + [thời gian mới]?"
+      },
+      {
+        "id": "d13_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy xem dự báo thời tiết trước khi chúng ta đi.'",
+        "words": ["Let's", "check", "the", "weather", "forecast", "before", "we", "go."],
+        "answerText": "Let's check the weather forecast before we go.",
+        "explain": "Dùng 'Let's + động từ nguyên mẫu' để đưa ra lời rủ/đề nghị."
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "phase": 1,
+    "week": 2,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 2",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã đi hết 2 tuần đầu tiên với 50 cụm từ thực dụng. Hôm nay hãy ôn nhẹ các thẻ SRS để củng cố trí nhớ dài hạn nhé.",
+    "tip": "Mẹo: Hãy thử tự đặt một câu hẹn cà phê hoặc hỏi giờ mở cửa bằng tiếng Anh trong đầu ngay hôm nay.",
+    "weekDays": [8, 9, 10, 11, 12, 13]
+  }
+]

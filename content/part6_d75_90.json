@@ -1,0 +1,2468 @@
+[
+  {
+    "day": 75,
+    "phase": 3,
+    "week": 11,
+    "type": "daily",
+    "title": "Nêu quan điểm cá nhân rõ ràng, lịch sự",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d75_v1",
+        "word": "from my perspective",
+        "ipa": "/frʌm maɪ pərˈspektɪv/",
+        "pos": "phr",
+        "meaning": "theo góc nhìn của tôi",
+        "collocation": "from my perspective as a user",
+        "example": "From my perspective, flexible working hours improve team productivity.",
+        "exampleVi": "Theo góc nhìn của tôi, giờ làm việc linh hoạt giúp nâng cao năng suất nhóm.",
+        "audioWord": "audio/d75_v1_w.mp3",
+        "audioExample": "audio/d75_v1_e.mp3"
+      },
+      {
+        "id": "d75_v2",
+        "word": "in my opinion",
+        "ipa": "/ɪn maɪ əˈpɪnjən/",
+        "pos": "phr",
+        "meaning": "theo ý kiến của tôi",
+        "collocation": "in my honest opinion",
+        "example": "In my opinion, we should test the new design with real customers first.",
+        "exampleVi": "Theo ý kiến của tôi, chúng ta nên thử nghiệm thiết kế mới với khách hàng thật trước.",
+        "audioWord": "audio/d75_v2_w.mp3",
+        "audioExample": "audio/d75_v2_e.mp3"
+      },
+      {
+        "id": "d75_v3",
+        "word": "point of view",
+        "ipa": "/pɔɪnt əv vjuː/",
+        "pos": "n",
+        "meaning": "quan điểm, góc nhìn",
+        "collocation": "understand someone's point of view",
+        "example": "I appreciate your point of view, even though we have different priorities.",
+        "exampleVi": "Tôi trân trọng quan điểm của bạn, dù chúng ta có những ưu tiên khác nhau.",
+        "audioWord": "audio/d75_v3_w.mp3",
+        "audioExample": "audio/d75_v3_e.mp3"
+      },
+      {
+        "id": "d75_v4",
+        "word": "tend to",
+        "ipa": "/tend tuː/",
+        "pos": "v",
+        "meaning": "có xu hướng",
+        "collocation": "tend to prefer",
+        "example": "I tend to think that shorter meetings lead to faster decisions.",
+        "exampleVi": "Tôi có xu hướng nghĩ rằng các cuộc họp ngắn hơn dẫn đến quyết định nhanh hơn.",
+        "audioWord": "audio/d75_v4_w.mp3",
+        "audioExample": "audio/d75_v4_e.mp3"
+      },
+      {
+        "id": "d75_v5",
+        "word": "convinced",
+        "ipa": "/kənˈvɪnst/",
+        "pos": "adj",
+        "meaning": "tin chắc, bị thuyết phục",
+        "collocation": "be convinced that",
+        "example": "I am convinced that investing in staff training will pay off soon.",
+        "exampleVi": "Tôi tin chắc rằng việc đầu tư đào tạo nhân sự sẽ sớm mang lại kết quả.",
+        "audioWord": "audio/d75_v5_w.mp3",
+        "audioExample": "audio/d75_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "From my perspective, [quan điểm] because [lý do hỗ trợ].",
+      "usage": "Dùng để nêu quan điểm cá nhân một cách chuyên nghiệp, khách quan và lịch sự trong họp hoặc thảo luận.",
+      "examples": [
+        {
+          "en": "From my perspective, launching next month is safer because we need more testing.",
+          "vi": "Theo góc nhìn của tôi, ra mắt vào tháng tới an toàn hơn vì chúng ta cần kiểm thử thêm.",
+          "audio": "audio/d75_p1.mp3"
+        },
+        {
+          "en": "From my perspective, learning in short daily sessions works better because it builds a steady habit.",
+          "vi": "Theo góc nhìn của tôi, học theo phiên ngắn mỗi ngày hiệu quả hơn vì nó xây dựng thói quen bền vững.",
+          "audio": "audio/d75_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d75_q1",
+        "kind": "fill",
+        "prompt": "___ my perspective, clear documentation saves everyone a lot of time.",
+        "options": [
+          "For",
+          "At",
+          "With",
+          "From"
+        ],
+        "answer": 3,
+        "explain": "Cụm chuẩn là 'From my perspective' (Theo góc nhìn của tôi)."
+      },
+      {
+        "id": "d75_q2",
+        "kind": "fill",
+        "prompt": "Young professionals ___ prefer companies that offer remote work options.",
+        "options": [
+          "point of view",
+          "in opinion",
+          "convinced",
+          "tend to"
+        ],
+        "answer": 3,
+        "explain": "'tend to + V nguyên mẫu' dùng để diễn đạt xu hướng chung một cách mềm mại, lịch sự."
+      },
+      {
+        "id": "d75_q3",
+        "kind": "listen",
+        "audioText": "I am convinced that this new workflow will reduce daily errors.",
+        "audio": "audio/d75_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói muốn hủy bỏ quy trình làm việc hiện tại ngay lập tức.",
+          "Người nói tin chắc quy trình mới sẽ giúp giảm lỗi hằng ngày.",
+          "Người nói còn nghi ngờ về quy trình mới.",
+          "Người nói cho rằng quy trình mới tốn quá nhiều thời gian."
+        ],
+        "answer": 1,
+        "explain": "'be convinced that' nghĩa là tin chắc rằng điều gì đó sẽ xảy ra."
+      },
+      {
+        "id": "d75_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Theo ý kiến của tôi, chúng ta nên bắt đầu sớm.'",
+        "words": [
+          "In",
+          "my",
+          "opinion,",
+          "we",
+          "should",
+          "start",
+          "early."
+        ],
+        "answerText": "In my opinion, we should start early.",
+        "explain": "Cấu trúc mở đầu bằng cụm nêu quan điểm 'In my opinion,' rồi đến mệnh đề chính."
+      }
+    ]
+  },
+  {
+    "day": 76,
+    "phase": 3,
+    "week": 11,
+    "type": "daily",
+    "title": "So sánh ưu & nhược điểm (pros & cons)",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d76_v1",
+        "word": "drawback",
+        "ipa": "/ˈdrɔːbæk/",
+        "pos": "n",
+        "meaning": "nhược điểm, mặt hạn chế",
+        "collocation": "a major drawback",
+        "example": "The main drawback of this office is the long commute during rush hour.",
+        "exampleVi": "Nhược điểm chính của văn phòng này là quãng đường đi làm xa vào giờ cao điểm.",
+        "audioWord": "audio/d76_v1_w.mp3",
+        "audioExample": "audio/d76_v1_e.mp3"
+      },
+      {
+        "id": "d76_v2",
+        "word": "outweigh",
+        "ipa": "/ˌaʊtˈweɪ/",
+        "pos": "v",
+        "meaning": "vượt trội hơn, lớn hơn (về giá trị/lợi ích)",
+        "collocation": "the benefits outweigh the costs",
+        "example": "In this project, the long-term benefits clearly outweigh the initial risks.",
+        "exampleVi": "Trong dự án này, lợi ích dài hạn rõ ràng vượt trội hơn rủi ro ban đầu.",
+        "audioWord": "audio/d76_v2_w.mp3",
+        "audioExample": "audio/d76_v2_e.mp3"
+      },
+      {
+        "id": "d76_v3",
+        "word": "trade-off",
+        "ipa": "/ˈtreɪd ɔːf/",
+        "pos": "n",
+        "meaning": "sự đánh đổi",
+        "collocation": "a trade-off between speed and quality",
+        "example": "There is always a trade-off between lower prices and higher durability.",
+        "exampleVi": "Luôn có sự đánh đổi giữa giá rẻ hơn và độ bền cao hơn.",
+        "audioWord": "audio/d76_v3_w.mp3",
+        "audioExample": "audio/d76_v3_e.mp3"
+      },
+      {
+        "id": "d76_v4",
+        "word": "cost-effective",
+        "ipa": "/ˌkɔːst ɪˈfektɪv/",
+        "pos": "adj",
+        "meaning": "tiết kiệm chi phí, hiệu quả kinh tế",
+        "collocation": "a cost-effective solution",
+        "example": "Using cloud storage is much more cost-effective than buying local servers.",
+        "exampleVi": "Dùng lưu trữ đám mây tiết kiệm chi phí hơn nhiều so với mua máy chủ tại chỗ.",
+        "audioWord": "audio/d76_v4_w.mp3",
+        "audioExample": "audio/d76_v4_e.mp3"
+      },
+      {
+        "id": "d76_v5",
+        "word": "on the other hand",
+        "ipa": "/ɑːn ði ˈʌðər hænd/",
+        "pos": "phr",
+        "meaning": "mặt khác",
+        "collocation": "on the one hand ... on the other hand",
+        "example": "Freelancing gives you freedom; on the other hand, your income can be unstable.",
+        "exampleVi": "Làm tự do mang lại sự thoải mái; mặt khác, thu nhập của bạn có thể không ổn định.",
+        "audioWord": "audio/d76_v5_w.mp3",
+        "audioExample": "audio/d76_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "On the one hand, [ưu điểm]; on the other hand, [nhược điểm].",
+      "usage": "Dùng để trình bày hai mặt đối lập một cách cân bằng trước khi đưa ra lựa chọn cuối cùng.",
+      "examples": [
+        {
+          "en": "On the one hand, the new software is fast; on the other hand, it takes time to learn.",
+          "vi": "Một mặt, phần mềm mới rất nhanh; mặt khác, nó tốn thời gian để làm quen.",
+          "audio": "audio/d76_p1.mp3"
+        },
+        {
+          "en": "On the one hand, living downtown is convenient; on the other hand, rent is quite expensive.",
+          "vi": "Một mặt, sống ở trung tâm rất tiện; mặt khác, tiền thuê nhà khá đắt đỏ.",
+          "audio": "audio/d76_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d76_q1",
+        "kind": "fill",
+        "prompt": "The only ___ of this plan is that we have to work over the weekend.",
+        "options": [
+          "outweigh",
+          "cost-effective",
+          "perspective",
+          "drawback"
+        ],
+        "answer": 3,
+        "explain": "'drawback' (danh từ) nghĩa là nhược điểm, điểm hạn chế."
+      },
+      {
+        "id": "d76_q2",
+        "kind": "fill",
+        "prompt": "We chose this vendor because their package is the most ___ for our budget.",
+        "options": [
+          "convinced",
+          "trade-off",
+          "cost-effective",
+          "drawback"
+        ],
+        "answer": 2,
+        "explain": "'cost-effective' (tính từ) nghĩa là hiệu quả về chi phí, hợp túi tiền so với giá trị nhận lại."
+      },
+      {
+        "id": "d76_q3",
+        "kind": "listen",
+        "audioText": "Although the laptop is heavy, its battery life and speed outweigh the drawbacks.",
+        "audio": "audio/d76_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Tốc độ của chiếc laptop này là nhược điểm lớn nhất.",
+          "Chiếc laptop này nhẹ nhưng pin rất yếu.",
+          "Người nói quyết định không mua máy vì nó quá nặng.",
+          "Thời lượng pin và tốc độ của máy vượt trội hơn so với các nhược điểm."
+        ],
+        "answer": 3,
+        "explain": "'outweigh the drawbacks' nghĩa là các ưu điểm vượt trội hơn hẳn nhược điểm."
+      },
+      {
+        "id": "d76_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Các lợi ích vượt trội hơn chi phí.'",
+        "words": [
+          "The",
+          "benefits",
+          "clearly",
+          "outweigh",
+          "the",
+          "costs."
+        ],
+        "answerText": "The benefits clearly outweigh the costs.",
+        "explain": "Cụm quen thuộc khi cân nhắc ưu - nhược điểm: 'benefits outweigh the costs'."
+      }
+    ]
+  },
+  {
+    "day": 77,
+    "phase": 3,
+    "week": 11,
+    "type": "daily",
+    "title": "Từ nối tương phản & nhân quả (however, therefore, as a result)",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d77_v1",
+        "word": "however",
+        "ipa": "/haʊˈevər/",
+        "pos": "adv",
+        "meaning": "tuy nhiên",
+        "collocation": "however, we need to consider",
+        "example": "The campaign reached many people; however, sales did not increase as expected.",
+        "exampleVi": "Chiến dịch tiếp cận nhiều người; tuy nhiên, doanh số không tăng như kỳ vọng.",
+        "audioWord": "audio/d77_v1_w.mp3",
+        "audioExample": "audio/d77_v1_e.mp3"
+      },
+      {
+        "id": "d77_v2",
+        "word": "therefore",
+        "ipa": "/ˈðerfɔːr/",
+        "pos": "adv",
+        "meaning": "do đó, vì vậy",
+        "collocation": "therefore, we decided to",
+        "example": "Our server traffic doubled this month; therefore, we upgraded our plan.",
+        "exampleVi": "Lưu lượng máy chủ tăng gấp đôi tháng này; do đó, chúng tôi đã nâng cấp gói dịch vụ.",
+        "audioWord": "audio/d77_v2_w.mp3",
+        "audioExample": "audio/d77_v2_e.mp3"
+      },
+      {
+        "id": "d77_v3",
+        "word": "as a result",
+        "ipa": "/æz ə rɪˈzʌlt/",
+        "pos": "phr",
+        "meaning": "kết quả là",
+        "collocation": "as a result of the delay",
+        "example": "She practiced English every morning; as a result, her speaking became much smoother.",
+        "exampleVi": "Cô ấy luyện tiếng Anh mỗi sáng; kết quả là khả năng nói của cô ấy trôi chảy hơn nhiều.",
+        "audioWord": "audio/d77_v3_w.mp3",
+        "audioExample": "audio/d77_v3_e.mp3"
+      },
+      {
+        "id": "d77_v4",
+        "word": "nevertheless",
+        "ipa": "/ˌnevərðəˈles/",
+        "pos": "adv",
+        "meaning": "tuy vậy, dù vậy",
+        "collocation": "nevertheless, it is worth trying",
+        "example": "The deadline was very tight; nevertheless, the team delivered high-quality work.",
+        "exampleVi": "Hạn chót rất gấp; tuy vậy, cả nhóm vẫn bàn giao công việc chất lượng cao.",
+        "audioWord": "audio/d77_v4_w.mp3",
+        "audioExample": "audio/d77_v4_e.mp3"
+      },
+      {
+        "id": "d77_v5",
+        "word": "due to",
+        "ipa": "/duː tuː/",
+        "pos": "prep",
+        "meaning": "do, bởi vì (+ cụm danh từ)",
+        "collocation": "due to technical issues",
+        "example": "The morning flight was delayed due to heavy rain in Da Nang.",
+        "exampleVi": "Chuyến bay buổi sáng bị hoãn do mưa lớn ở Đà Nẵng.",
+        "audioWord": "audio/d77_v5_w.mp3",
+        "audioExample": "audio/d77_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "[Mệnh đề nguyên nhân/bối cảnh]. However / Therefore / As a result, [mệnh đề tương phản/kết quả].",
+      "usage": "Dùng các trạng từ nối đặt đầu câu (hoặc sau dấu chấm phẩy) kèm dấu phẩy để mạch lập luận rõ ràng, chuẩn văn phong B1.",
+      "examples": [
+        {
+          "en": "The budget was cut by 20%. Therefore, we had to focus on the most urgent features.",
+          "vi": "Ngân sách bị cắt giảm 20%. Do đó, chúng tôi phải tập trung vào các tính năng cấp thiết nhất.",
+          "audio": "audio/d77_p1.mp3"
+        },
+        {
+          "en": "We faced several bugs during testing. However, we fixed all of them before launch.",
+          "vi": "Chúng tôi gặp vài lỗi trong quá trình kiểm thử. Tuy nhiên, chúng tôi đã sửa hết trước khi ra mắt.",
+          "audio": "audio/d77_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d77_q1",
+        "kind": "fill",
+        "prompt": "The outdoor event was canceled ___ a sudden storm.",
+        "options": [
+          "nevertheless",
+          "therefore",
+          "however",
+          "due to"
+        ],
+        "answer": 3,
+        "explain": "'due to + danh từ/cụm danh từ' dùng để chỉ nguyên nhân (do cơn bão bất ngờ)."
+      },
+      {
+        "id": "d77_q2",
+        "kind": "fill",
+        "prompt": "The product looks great; ___, the price is still too high for students.",
+        "options": [
+          "therefore",
+          "as a result",
+          "however",
+          "due to"
+        ],
+        "answer": 2,
+        "explain": "Hai vế mang nghĩa tương phản (đẹp nhưng giá cao), nên chọn 'however'."
+      },
+      {
+        "id": "d77_q3",
+        "kind": "listen",
+        "audioText": "We automated our weekly reports. As a result, the team saves five hours every week.",
+        "audio": "audio/d77_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nhóm phải làm thêm năm giờ mỗi tuần để viết báo cáo.",
+          "Hệ thống báo cáo tự động đang gặp sự cố năm tiếng đồng hồ.",
+          "Nhờ tự động hóa báo cáo tuần, nhóm tiết kiệm được năm giờ mỗi tuần.",
+          "Nhóm quyết định bỏ hẳn báo cáo hằng tuần."
+        ],
+        "answer": 2,
+        "explain": "'As a result' nối nguyên nhân (tự động hóa báo cáo) với kết quả tích cực (tiết kiệm 5 giờ/tuần)."
+      },
+      {
+        "id": "d77_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Do đó, chúng tôi cần một kế hoạch tốt hơn.'",
+        "words": [
+          "Therefore,",
+          "we",
+          "need",
+          "a",
+          "better",
+          "plan."
+        ],
+        "answerText": "Therefore, we need a better plan.",
+        "explain": "'Therefore,' đứng đầu câu chỉ kết quả, theo sau là mệnh đề đầy đủ."
+      }
+    ]
+  },
+  {
+    "day": 78,
+    "phase": 3,
+    "week": 11,
+    "type": "daily",
+    "title": "Mở rộng ý với mệnh đề quan hệ ngắn (which, who, that)",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d78_v1",
+        "word": "feature",
+        "ipa": "/ˈfiːtʃər/",
+        "pos": "n",
+        "meaning": "tính năng, đặc điểm nổi bật",
+        "collocation": "a key feature",
+        "example": "Offline mode is a feature that helps commuters study anywhere.",
+        "exampleVi": "Chế độ ngoại tuyến là một tính năng giúp người đi làm học ở bất cứ đâu.",
+        "audioWord": "audio/d78_v1_w.mp3",
+        "audioExample": "audio/d78_v1_e.mp3"
+      },
+      {
+        "id": "d78_v2",
+        "word": "candidate",
+        "ipa": "/ˈkændɪdət/",
+        "pos": "n",
+        "meaning": "ứng viên",
+        "collocation": "a strong candidate",
+        "example": "We interviewed a candidate who has five years of experience in data analysis.",
+        "exampleVi": "Chúng tôi đã phỏng vấn một ứng viên có năm năm kinh nghiệm phân tích dữ liệu.",
+        "audioWord": "audio/d78_v2_w.mp3",
+        "audioExample": "audio/d78_v2_e.mp3"
+      },
+      {
+        "id": "d78_v3",
+        "word": "approach",
+        "ipa": "/əˈproʊtʃ/",
+        "pos": "n",
+        "meaning": "cách tiếp cận, phương pháp",
+        "collocation": "a practical approach",
+        "example": "She suggested a simple approach which solved the issue in minutes.",
+        "exampleVi": "Cô ấy đề xuất một cách tiếp cận đơn giản giúp giải quyết vấn đề trong vài phút.",
+        "audioWord": "audio/d78_v3_w.mp3",
+        "audioExample": "audio/d78_v3_e.mp3"
+      },
+      {
+        "id": "d78_v4",
+        "word": "reliable",
+        "ipa": "/rɪˈlaɪəbl/",
+        "pos": "adj",
+        "meaning": "đáng tin cậy",
+        "collocation": "a reliable partner",
+        "example": "We need a reliable supplier who can deliver orders on schedule.",
+        "exampleVi": "Chúng tôi cần một nhà cung cấp đáng tin cậy có thể giao hàng đúng hẹn.",
+        "audioWord": "audio/d78_v4_w.mp3",
+        "audioExample": "audio/d78_v4_e.mp3"
+      },
+      {
+        "id": "d78_v5",
+        "word": "essential",
+        "ipa": "/ɪˈsenʃl/",
+        "pos": "adj",
+        "meaning": "thiết yếu, không thể thiếu",
+        "collocation": "an essential skill",
+        "example": "Clear communication is an essential skill that every team leader needs.",
+        "exampleVi": "Giao tiếp rõ ràng là một kỹ năng thiết yếu mà mọi trưởng nhóm đều cần.",
+        "audioWord": "audio/d78_v5_w.mp3",
+        "audioExample": "audio/d78_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "[Danh từ] + who (người) / which (vật) / that (người & vật) + [động từ/mệnh đề bổ nghĩa].",
+      "usage": "Dùng để gộp hai câu ngắn thành một câu tự nhiên, giàu thông tin hơn mà không bị lặp danh từ.",
+      "examples": [
+        {
+          "en": "I work with a mentor who gives me honest feedback every week.",
+          "vi": "Tôi làm việc với một người cố vấn luôn cho tôi góp ý thẳng thắn mỗi tuần.",
+          "audio": "audio/d78_p1.mp3"
+        },
+        {
+          "en": "This is the tool which helps us track customer requests automatically.",
+          "vi": "Đây là công cụ giúp chúng tôi theo dõi yêu cầu khách hàng tự động.",
+          "audio": "audio/d78_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d78_q1",
+        "kind": "fill",
+        "prompt": "We are looking for a designer ___ understands mobile user behavior.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "what"
+        ],
+        "answer": 2,
+        "explain": "Danh từ đứng trước là 'a designer' (chỉ người), nên dùng đại từ quan hệ 'who'."
+      },
+      {
+        "id": "d78_q2",
+        "kind": "fill",
+        "prompt": "Time management is an ___ habit that improves both work and study.",
+        "options": [
+          "essential",
+          "candidate",
+          "approach",
+          "however"
+        ],
+        "answer": 0,
+        "explain": "'essential' (tính từ) nghĩa là thiết yếu, bổ nghĩa cho danh từ 'habit'."
+      },
+      {
+        "id": "d78_q3",
+        "kind": "listen",
+        "audioText": "They built a reliable platform which supports thousands of users at once.",
+        "audio": "audio/d78_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đã xây dựng một nền tảng đáng tin cậy hỗ trợ hàng nghìn người dùng cùng lúc.",
+          "Nền tảng của họ thường xuyên lỗi khi có nhiều người truy cập.",
+          "Họ chỉ phục vụ một vài khách hàng doanh nghiệp nhỏ.",
+          "Họ đang tìm mua lại một nền tảng có sẵn."
+        ],
+        "answer": 0,
+        "explain": "'a reliable platform which supports thousands of users' nghĩa là nền tảng đáng tin cậy hỗ trợ hàng nghìn người dùng."
+      },
+      {
+        "id": "d78_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đây là phương pháp giúp tiết kiệm thời gian.'",
+        "words": [
+          "This",
+          "is",
+          "the",
+          "approach",
+          "that",
+          "saves",
+          "time."
+        ],
+        "answerText": "This is the approach that saves time.",
+        "explain": "Mệnh đề quan hệ 'that saves time' bổ nghĩa trực tiếp cho danh từ 'the approach'."
+      }
+    ]
+  },
+  {
+    "day": 79,
+    "phase": 3,
+    "week": 11,
+    "type": "daily",
+    "title": "Đồng tình, phản biện nhẹ nhàng & chốt phương án",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d79_v1",
+        "word": "valid point",
+        "ipa": "/ˈvælɪd pɔɪnt/",
+        "pos": "n",
+        "meaning": "luận điểm xác đáng, ý kiến hợp lý",
+        "collocation": "make a valid point",
+        "example": "You make a valid point about security, so let's double-check the settings.",
+        "exampleVi": "Bạn nêu ra một luận điểm rất xác đáng về bảo mật, vậy hãy kiểm tra kỹ lại các thiết lập.",
+        "audioWord": "audio/d79_v1_w.mp3",
+        "audioExample": "audio/d79_v1_e.mp3"
+      },
+      {
+        "id": "d79_v2",
+        "word": "compromise",
+        "ipa": "/ˈkɑːmprəmaɪz/",
+        "pos": "n",
+        "meaning": "sự thỏa hiệp, phương án dung hòa",
+        "collocation": "reach a compromise",
+        "example": "We reached a fair compromise that works for both the sales and tech teams.",
+        "exampleVi": "Chúng tôi đã đạt được phương án dung hòa công bằng cho cả nhóm kinh doanh và kỹ thuật.",
+        "audioWord": "audio/d79_v2_w.mp3",
+        "audioExample": "audio/d79_v2_e.mp3"
+      },
+      {
+        "id": "d79_v3",
+        "word": "consensus",
+        "ipa": "/kənˈsensəs/",
+        "pos": "n",
+        "meaning": "sự đồng thuận chung",
+        "collocation": "build consensus",
+        "example": "After a brief discussion, the team reached a consensus on the launch date.",
+        "exampleVi": "Sau cuộc thảo luận ngắn, cả nhóm đã đạt được sự đồng thuận về ngày ra mắt.",
+        "audioWord": "audio/d79_v3_w.mp3",
+        "audioExample": "audio/d79_v3_e.mp3"
+      },
+      {
+        "id": "d79_v4",
+        "word": "partially",
+        "ipa": "/ˈpɑːrʃəli/",
+        "pos": "adv",
+        "meaning": "một phần",
+        "collocation": "partially agree with",
+        "example": "I partially agree with your estimate, though we should add a buffer day.",
+        "exampleVi": "Tôi đồng tình một phần với ước tính của bạn, nhưng ta nên cộng thêm một ngày dự phòng.",
+        "audioWord": "audio/d79_v4_w.mp3",
+        "audioExample": "audio/d79_v4_e.mp3"
+      },
+      {
+        "id": "d79_v5",
+        "word": "move forward with",
+        "ipa": "/muːv ˈfɔːrwərd wɪð/",
+        "pos": "phr",
+        "meaning": "tiến hành, triển khai phương án",
+        "collocation": "move forward with option B",
+        "example": "If everyone agrees, let's move forward with the pilot program next Monday.",
+        "exampleVi": "Nếu mọi người đều đồng ý, hãy triển khai chương trình thử nghiệm vào thứ Hai tới.",
+        "audioWord": "audio/d79_v5_w.mp3",
+        "audioExample": "audio/d79_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I see your point, but [ý phản biện nhẹ]. Shall we move forward with [phương án chốt]?",
+      "usage": "Công thức vàng trong thảo luận: ghi nhận ý đối phương trước để giữ hòa khí, nêu góc nhìn khác, rồi chủ động chốt hướng đi.",
+      "examples": [
+        {
+          "en": "I see your point, but hiring two people now is over budget. Shall we move forward with one senior role?",
+          "vi": "Tôi hiểu ý bạn, nhưng tuyển hai người lúc này vượt ngân sách. Chúng ta triển khai trước một vị trí cấp cao nhé?",
+          "audio": "audio/d79_p1.mp3"
+        },
+        {
+          "en": "I see your point, but waiting another month might slow us down. Shall we move forward with a small test first?",
+          "vi": "Tôi hiểu ý bạn, nhưng chờ thêm một tháng có thể làm ta chậm lại. Mình chạy một thử nghiệm nhỏ trước nhé?",
+          "audio": "audio/d79_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d79_q1",
+        "kind": "fill",
+        "prompt": "That's a ___, yet we also need to keep our monthly costs low.",
+        "options": [
+          "partially",
+          "tend to",
+          "move forward",
+          "valid point"
+        ],
+        "answer": 3,
+        "explain": "'That's a valid point' là cách công nhận ý kiến hợp lý của đối phương trước khi phản biện."
+      },
+      {
+        "id": "d79_q2",
+        "kind": "fill",
+        "prompt": "After weighing both options, we finally reached a ___ to split the task in two phases.",
+        "options": [
+          "candidate",
+          "compromise",
+          "feature",
+          "drawback"
+        ],
+        "answer": 1,
+        "explain": "'reach a compromise' nghĩa là đạt được phương án thỏa hiệp/dung hòa cho các bên."
+      },
+      {
+        "id": "d79_q3",
+        "kind": "listen",
+        "audioText": "I partially agree with your proposal, so let's adjust the timeline and move forward with it.",
+        "audio": "audio/d79_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói yêu cầu viết lại toàn bộ đề xuất từ đầu.",
+          "Người nói bác bỏ hoàn toàn đề xuất.",
+          "Người nói đồng tình một phần, muốn chỉnh lịch trình rồi tiến hành thực hiện.",
+          "Người nói đề nghị hoãn thảo luận sang tháng sau."
+        ],
+        "answer": 2,
+        "explain": "'partially agree' (đồng tình một phần) + 'adjust the timeline and move forward with it' (chỉnh lịch rồi triển khai)."
+      },
+      {
+        "id": "d79_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hãy triển khai phương án thứ hai nhé.'",
+        "words": [
+          "Let's",
+          "move",
+          "forward",
+          "with",
+          "the",
+          "second",
+          "option."
+        ],
+        "answerText": "Let's move forward with the second option.",
+        "explain": "Cụm 'Let's move forward with + phương án' dùng để chốt quyết định gọn gàng."
+      }
+    ]
+  },
+  {
+    "day": 80,
+    "phase": 3,
+    "week": 11,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 11: Tranh luận chọn phương án tối ưu",
+    "topic": "Nêu quan điểm, So sánh & Lập luận mạch lạc",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "dialogue": {
+      "title": "Choosing the Right Team Tool",
+      "context": "Minh và Linh thảo luận chọn giữa việc giữ công cụ quản lý dự án cũ hay chuyển sang nền tảng mới cho cả nhóm.",
+      "lines": [
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "From my perspective, switching to the new platform is more cost-effective in the long run.",
+          "vi": "Theo góc nhìn của mình, chuyển sang nền tảng mới sẽ tiết kiệm chi phí hơn về lâu dài.",
+          "audio": "audio/d80_l1.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "You make a valid point. However, the main drawback is the training time for new staff.",
+          "vi": "Bạn nêu ý rất xác đáng. Tuy nhiên, nhược điểm chính là thời gian đào tạo nhân sự mới.",
+          "audio": "audio/d80_l2.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "I partially agree. Nevertheless, its automation feature saves us hours every week.",
+          "vi": "Mình đồng tình một phần. Tuy vậy, tính năng tự động hóa của nó giúp ta tiết kiệm nhiều giờ mỗi tuần.",
+          "audio": "audio/d80_l3.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "True, but we need a reliable system that never crashes during client demos.",
+          "vi": "Đúng vậy, nhưng ta cần một hệ thống đáng tin cậy không bao giờ bị treo khi trình bày với khách.",
+          "audio": "audio/d80_l4.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Therefore, what if we reach a compromise and test it with one small team first?",
+          "vi": "Do đó, hay là ta dung hòa bằng cách thử nghiệm với một nhóm nhỏ trước nhé?",
+          "audio": "audio/d80_l5.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "That is a practical approach. I am convinced the benefits outweigh the risks.",
+          "vi": "Đó là cách tiếp cận thực tế đấy. Mình tin chắc lợi ích vượt trội hơn rủi ro.",
+          "audio": "audio/d80_l6.mp3"
+        },
+        {
+          "speaker": "Minh",
+          "voice": "male",
+          "en": "Great! Since we have consensus, let's move forward with the two-week trial.",
+          "vi": "Tuyệt! Vì chúng ta đã đồng thuận, hãy triển khai đợt dùng thử hai tuần nhé.",
+          "audio": "audio/d80_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d80_q1",
+        "kind": "fill",
+        "prompt": "___ my opinion, we should compare at least three proposals before deciding.",
+        "options": [
+          "At",
+          "From",
+          "In",
+          "On"
+        ],
+        "answer": 2,
+        "explain": "Cụm cố định là 'In my opinion' (theo ý kiến của tôi), còn 'perspective' mới đi với 'From'."
+      },
+      {
+        "id": "d80_q2",
+        "kind": "fill",
+        "prompt": "There is often a ___ between working faster and checking every tiny detail.",
+        "options": [
+          "trade-off",
+          "consensus",
+          "candidate",
+          "perspective"
+        ],
+        "answer": 0,
+        "explain": "'a trade-off between A and B' diễn tả sự đánh đổi giữa hai yếu tố."
+      },
+      {
+        "id": "d80_q3",
+        "kind": "fill",
+        "prompt": "The train was late ___ a signal failure; as a result, I missed the opening talk.",
+        "options": [
+          "however",
+          "therefore",
+          "due to",
+          "nevertheless"
+        ],
+        "answer": 2,
+        "explain": "'due to + cụm danh từ (a signal failure)' chỉ nguyên nhân."
+      },
+      {
+        "id": "d80_q4",
+        "kind": "fill",
+        "prompt": "She is the project manager ___ helped us finish ahead of schedule.",
+        "options": [
+          "who",
+          "where",
+          "which",
+          "what"
+        ],
+        "answer": 0,
+        "explain": "'who' dùng cho danh từ chỉ người ('the project manager')."
+      },
+      {
+        "id": "d80_q5",
+        "kind": "fill",
+        "prompt": "On the one hand, the course is affordable; ___, the schedule is quite tight.",
+        "options": [
+          "as a result",
+          "in my opinion",
+          "on the other hand",
+          "therefore"
+        ],
+        "answer": 2,
+        "explain": "Cặp cấu trúc cân đối là 'On the one hand ..., on the other hand ...'."
+      },
+      {
+        "id": "d80_q6",
+        "kind": "fill",
+        "prompt": "Although everyone had different ideas at first, we finally built ___ around Option A.",
+        "options": [
+          "consensus",
+          "drawback",
+          "tend to",
+          "feature"
+        ],
+        "answer": 0,
+        "explain": "'build consensus' nghĩa là xây dựng sự đồng thuận chung trong nhóm."
+      },
+      {
+        "id": "d80_q7",
+        "kind": "listen",
+        "audioText": "From my perspective, this solution is reliable; however, it may not be cost-effective for small teams.",
+        "audio": "audio/d80_q7.mp3",
+        "prompt": "Nghe câu audio và chọn nhận định đúng:",
+        "options": [
+          "Người nói không tin vào độ tin cậy của giải pháp.",
+          "Giải pháp này rẻ nhưng không đáng tin cậy.",
+          "Giải pháp này phù hợp nhất với các nhóm nhỏ ít ngân sách.",
+          "Giải pháp này đáng tin cậy nhưng có thể không tiết kiệm chi phí cho nhóm nhỏ."
+        ],
+        "answer": 3,
+        "explain": "'reliable' (đáng tin cậy) tương phản qua 'however' với 'not be cost-effective for small teams'."
+      },
+      {
+        "id": "d80_q8",
+        "kind": "listen",
+        "audioText": "We listened to every point of view; therefore, our final decision feels fair to everyone.",
+        "audio": "audio/d80_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nhóm bỏ qua các ý kiến trái chiều để chốt nhanh.",
+          "Chỉ trưởng nhóm được quyền đưa ra quan điểm.",
+          "Vì đã lắng nghe mọi quan điểm nên quyết định cuối cùng công bằng cho tất cả.",
+          "Cuộc họp kết thúc mà chưa có quyết định nào."
+        ],
+        "answer": 2,
+        "explain": "'listened to every point of view; therefore...' nêu quan hệ nhân quả rõ ràng."
+      },
+      {
+        "id": "d80_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đó là một tính năng thiết yếu giúp tiết kiệm chi phí.'",
+        "words": [
+          "That",
+          "is",
+          "an",
+          "essential",
+          "feature",
+          "which",
+          "saves",
+          "costs."
+        ],
+        "answerText": "That is an essential feature which saves costs.",
+        "explain": "Dùng 'which' mở rộng ý cho danh từ chỉ vật 'an essential feature'."
+      },
+      {
+        "id": "d80_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi hiểu ý bạn, nhưng hãy tìm giải pháp dung hòa.'",
+        "words": [
+          "I",
+          "see",
+          "your",
+          "point,",
+          "but",
+          "let's",
+          "find",
+          "a",
+          "compromise."
+        ],
+        "answerText": "I see your point, but let's find a compromise.",
+        "explain": "Mẫu câu phản biện nhẹ nhàng chuẩn B1: ghi nhận ý đối phương rồi đề xuất dung hòa."
+      }
+    ]
+  },
+  {
+    "day": 81,
+    "phase": 3,
+    "week": 11,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 11",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã hoàn thành Tuần 11 về lập luận và trình bày quan điểm chuẩn B1. Hôm nay hãy thư giãn, lướt nhanh vài thẻ SRS hoặc học bù bài còn lỡ để giữ vững chuỗi streak nhé.",
+    "tip": "Mẹo: Thử tự nói 2 câu tiếng Anh về một lựa chọn hằng ngày bằng cặp 'On the one hand... On the other hand...' để biến từ nối thành phản xạ tự nhiên.",
+    "weekDays": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ]
+  },
+  {
+    "day": 82,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Câu bị động cơ bản trong báo cáo & thông báo",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d82_v1",
+        "word": "implement",
+        "ipa": "/ˈɪmplɪment/",
+        "pos": "v",
+        "meaning": "triển khai, áp dụng",
+        "collocation": "implement a new policy",
+        "example": "A new security policy will be implemented across all offices next week.",
+        "exampleVi": "Một chính sách bảo mật mới sẽ được triển khai trên toàn bộ văn phòng vào tuần tới.",
+        "audioWord": "audio/d82_v1_w.mp3",
+        "audioExample": "audio/d82_v1_e.mp3"
+      },
+      {
+        "id": "d82_v2",
+        "word": "approve",
+        "ipa": "/əˈpruːv/",
+        "pos": "v",
+        "meaning": "phê duyệt, chấp thuận",
+        "collocation": "be approved by management",
+        "example": "Your travel budget has been approved by the finance department.",
+        "exampleVi": "Ngân sách công tác của bạn đã được phòng tài chính phê duyệt.",
+        "audioWord": "audio/d82_v2_w.mp3",
+        "audioExample": "audio/d82_v2_e.mp3"
+      },
+      {
+        "id": "d82_v3",
+        "word": "notify",
+        "ipa": "/ˈnoʊtɪfaɪ/",
+        "pos": "v",
+        "meaning": "thông báo chính thức",
+        "collocation": "be notified by email",
+        "example": "All users were notified about the scheduled maintenance two days ago.",
+        "exampleVi": "Tất cả người dùng đã được thông báo về lịch bảo trì cách đây hai ngày.",
+        "audioWord": "audio/d82_v3_w.mp3",
+        "audioExample": "audio/d82_v3_e.mp3"
+      },
+      {
+        "id": "d82_v4",
+        "word": "postpone",
+        "ipa": "/poʊstˈpoʊn/",
+        "pos": "v",
+        "meaning": "hoãn lại",
+        "collocation": "be postponed until further notice",
+        "example": "The client workshop has been postponed until next Thursday.",
+        "exampleVi": "Buổi hội thảo khách hàng đã bị hoãn lại sang thứ Năm tuần sau.",
+        "audioWord": "audio/d82_v4_w.mp3",
+        "audioExample": "audio/d82_v4_e.mp3"
+      },
+      {
+        "id": "d82_v5",
+        "word": "release",
+        "ipa": "/rɪˈliːs/",
+        "pos": "v",
+        "meaning": "phát hành, công bố",
+        "collocation": "release an update",
+        "example": "Version 2.0 of the mobile app was released earlier this morning.",
+        "exampleVi": "Phiên bản 2.0 của ứng dụng di động đã được phát hành sáng sớm nay.",
+        "audioWord": "audio/d82_v5_w.mp3",
+        "audioExample": "audio/d82_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "[Sự việc/Đối tượng] + is/was/has been/will be + V3/ed (+ by [bộ phận/tác nhân]).",
+      "usage": "Dùng trong email báo cáo, thông báo công ty khi muốn nhấn mạnh kết quả hoặc sự việc hơn là người thực hiện.",
+      "examples": [
+        {
+          "en": "The quarterly report has been updated and shared with the whole team.",
+          "vi": "Báo cáo quý đã được cập nhật và chia sẻ với toàn bộ nhóm.",
+          "audio": "audio/d82_p1.mp3"
+        },
+        {
+          "en": "All participants will be notified as soon as the final schedule is confirmed.",
+          "vi": "Tất cả người tham dự sẽ được thông báo ngay khi lịch trình cuối cùng được xác nhận.",
+          "audio": "audio/d82_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d82_q1",
+        "kind": "fill",
+        "prompt": "The new refund rule has been ___ by the leadership team.",
+        "options": [
+          "approves",
+          "approved",
+          "approve",
+          "approving"
+        ],
+        "answer": 1,
+        "explain": "Câu bị động hiện tại hoàn thành dùng cấu trúc 'has been + V3/ed' (approved)."
+      },
+      {
+        "id": "d82_q2",
+        "kind": "fill",
+        "prompt": "Due to bad weather, the outdoor team-building day was ___ until next month.",
+        "options": [
+          "released",
+          "postponed",
+          "implemented",
+          "notified"
+        ],
+        "answer": 1,
+        "explain": "'be postponed until...' nghĩa là bị hoãn lại cho tới thời điểm nào đó."
+      },
+      {
+        "id": "d82_q3",
+        "kind": "listen",
+        "audioText": "A major software update will be released tonight, and users will be notified by email.",
+        "audio": "audio/d82_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Bản cập nhật chỉ áp dụng cho nhân viên nội bộ.",
+          "Bản cập nhật phần mềm đã bị hủy bỏ vào tối nay.",
+          "Bản cập nhật lớn sẽ được phát hành tối nay và người dùng sẽ nhận email thông báo.",
+          "Người dùng cần tự gọi điện hỏi khi nào có bản cập nhật."
+        ],
+        "answer": 2,
+        "explain": "'will be released' (sẽ được phát hành) và 'will be notified by email' (sẽ được thông báo qua email)."
+      },
+      {
+        "id": "d82_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chính sách mới đã được triển khai hôm qua.'",
+        "words": [
+          "The",
+          "new",
+          "policy",
+          "was",
+          "implemented",
+          "yesterday."
+        ],
+        "answerText": "The new policy was implemented yesterday.",
+        "explain": "Câu bị động quá khứ đơn: Chủ ngữ + was + V3/ed (implemented) + trạng từ thời gian."
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Kể lại trải nghiệm & bài học rút ra",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d83_v1",
+        "word": "memorable",
+        "ipa": "/ˈmemərəbl/",
+        "pos": "adj",
+        "meaning": "đáng nhớ",
+        "collocation": "a memorable experience",
+        "example": "Giving my first talk in English was a truly memorable experience.",
+        "exampleVi": "Lần đầu tiên thuyết trình bằng tiếng Anh là một trải nghiệm thật sự đáng nhớ.",
+        "audioWord": "audio/d83_v1_w.mp3",
+        "audioExample": "audio/d83_v1_e.mp3"
+      },
+      {
+        "id": "d83_v2",
+        "word": "challenging",
+        "ipa": "/ˈtʃælɪndʒɪŋ/",
+        "pos": "adj",
+        "meaning": "đầy thử thách, không dễ dàng",
+        "collocation": "a challenging task",
+        "example": "Managing an international project was challenging at first, but I learned a lot.",
+        "exampleVi": "Quản lý một dự án quốc tế lúc đầu đầy thử thách, nhưng tôi đã học được rất nhiều.",
+        "audioWord": "audio/d83_v2_w.mp3",
+        "audioExample": "audio/d83_v2_e.mp3"
+      },
+      {
+        "id": "d83_v3",
+        "word": "takeaway",
+        "ipa": "/ˈteɪkəweɪ/",
+        "pos": "n",
+        "meaning": "bài học rút ra, điểm cốt lõi đọng lại",
+        "collocation": "the biggest takeaway",
+        "example": "My biggest takeaway from that trip was how helpful local people were.",
+        "exampleVi": "Điều đọng lại lớn nhất của tôi sau chuyến đi là người dân địa phương thân thiện đến nhường nào.",
+        "audioWord": "audio/d83_v3_w.mp3",
+        "audioExample": "audio/d83_v3_e.mp3"
+      },
+      {
+        "id": "d83_v4",
+        "word": "turn out",
+        "ipa": "/tɜːrn aʊt/",
+        "pos": "phr",
+        "meaning": "hóa ra, kết quả lại thành",
+        "collocation": "turn out better than expected",
+        "example": "I was nervous before the interview, yet everything turned out smoothly.",
+        "exampleVi": "Tôi đã rất hồi hộp trước buổi phỏng vấn, nhưng mọi thứ hóa ra lại diễn ra suôn sẻ.",
+        "audioWord": "audio/d83_v4_w.mp3",
+        "audioExample": "audio/d83_v4_e.mp3"
+      },
+      {
+        "id": "d83_v5",
+        "word": "reflect on",
+        "ipa": "/rɪˈflekt ɑːn/",
+        "pos": "phr",
+        "meaning": "suy ngẫm, nhìn lại",
+        "collocation": "reflect on past mistakes",
+        "example": "At the end of each month, I take ten minutes to reflect on my progress.",
+        "exampleVi": "Cuối mỗi tháng, tôi dành mười phút để nhìn lại tiến bộ của bản thân.",
+        "audioWord": "audio/d83_v5_w.mp3",
+        "audioExample": "audio/d83_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Looking back, the biggest takeaway was that [bài học rút ra].",
+      "usage": "Dùng để tổng kết trải nghiệm cá nhân hoặc dự án đã qua một cách sâu sắc, tự nhiên khi phỏng vấn hay trò chuyện.",
+      "examples": [
+        {
+          "en": "Looking back, the biggest takeaway was that asking for help early saves weeks of stress.",
+          "vi": "Nhìn lại thì bài học lớn nhất là hỏi nhờ hỗ trợ sớm giúp tiết kiệm nhiều tuần căng thẳng.",
+          "audio": "audio/d83_p1.mp3"
+        },
+        {
+          "en": "Looking back, the biggest takeaway was that small daily efforts really add up.",
+          "vi": "Nhìn lại thì bài học lớn nhất là những nỗ lực nhỏ mỗi ngày thực sự tích lũy rất lớn.",
+          "audio": "audio/d83_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d83_q1",
+        "kind": "fill",
+        "prompt": "Although the pitch felt stressful, it ___ to be a huge success.",
+        "options": [
+          "reflected on",
+          "approved",
+          "postponed",
+          "turned out"
+        ],
+        "answer": 3,
+        "explain": "'turn out to be...' nghĩa là hóa ra lại trở thành (thành công lớn)."
+      },
+      {
+        "id": "d83_q2",
+        "kind": "fill",
+        "prompt": "Taking time to ___ what went well helps you grow faster in your career.",
+        "options": [
+          "challenging",
+          "reflect on",
+          "memorable",
+          "takeaway"
+        ],
+        "answer": 1,
+        "explain": "'reflect on + sự việc' nghĩa là suy ngẫm, đánh giá lại những gì đã trải qua."
+      },
+      {
+        "id": "d83_q3",
+        "kind": "listen",
+        "audioText": "Leading a remote workshop was challenging, but my main takeaway was the value of clear preparation.",
+        "audio": "audio/d83_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Buổi hội thảo từ xa rất dễ và không cần chuẩn bị gì.",
+          "Dù buổi hội thảo đầy thử thách, bài học chính rút ra là giá trị của sự chuẩn bị kỹ.",
+          "Buổi hội thảo bị hủy vì thiếu sự chuẩn bị.",
+          "Người nói không muốn dẫn dắt bất kỳ buổi hội thảo nào nữa."
+        ],
+        "answer": 1,
+        "explain": "'challenging' (đầy thử thách) + 'main takeaway was the value of clear preparation' (bài học chính là chuẩn bị rõ ràng)."
+      },
+      {
+        "id": "d83_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đó là một trải nghiệm thật sự đáng nhớ.'",
+        "words": [
+          "It",
+          "was",
+          "a",
+          "truly",
+          "memorable",
+          "experience."
+        ],
+        "answerText": "It was a truly memorable experience.",
+        "explain": "Trật tự cụm danh từ chuẩn: a + trạng từ (truly) + tính từ (memorable) + danh từ (experience)."
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Thuyết trình ngắn: mở bài, chuyển ý, kết luận",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d84_v1",
+        "word": "outline",
+        "ipa": "/ˈaʊtlaɪn/",
+        "pos": "v",
+        "meaning": "phác thảo, nêu khái quát",
+        "collocation": "outline the main points",
+        "example": "First, let me briefly outline the three goals of today's presentation.",
+        "exampleVi": "Đầu tiên, cho phép tôi nêu khái quát ba mục tiêu của bài thuyết trình hôm nay.",
+        "audioWord": "audio/d84_v1_w.mp3",
+        "audioExample": "audio/d84_v1_e.mp3"
+      },
+      {
+        "id": "d84_v2",
+        "word": "highlight",
+        "ipa": "/ˈhaɪlaɪt/",
+        "pos": "v",
+        "meaning": "nhấn mạnh, làm nổi bật",
+        "collocation": "highlight a key result",
+        "example": "I would like to highlight a 30% drop in customer waiting time.",
+        "exampleVi": "Tôi muốn nhấn mạnh mức giảm 30% thời gian chờ đợi của khách hàng.",
+        "audioWord": "audio/d84_v2_w.mp3",
+        "audioExample": "audio/d84_v2_e.mp3"
+      },
+      {
+        "id": "d84_v3",
+        "word": "move on to",
+        "ipa": "/muːv ɑːn tuː/",
+        "pos": "phr",
+        "meaning": "chuyển sang (phần/chủ đề tiếp theo)",
+        "collocation": "move on to the next slide",
+        "example": "Now let's move on to our action plan for the fourth quarter.",
+        "exampleVi": "Bây giờ hãy cùng chuyển sang kế hoạch hành động cho quý bốn.",
+        "audioWord": "audio/d84_v3_w.mp3",
+        "audioExample": "audio/d84_v3_e.mp3"
+      },
+      {
+        "id": "d84_v4",
+        "word": "summarize",
+        "ipa": "/ˈsʌməraɪz/",
+        "pos": "v",
+        "meaning": "tóm tắt lại",
+        "collocation": "summarize the findings",
+        "example": "Before taking questions, I will quickly summarize our key recommendations.",
+        "exampleVi": "Trước khi nhận câu hỏi, tôi sẽ tóm tắt nhanh các đề xuất cốt lõi của chúng tôi.",
+        "audioWord": "audio/d84_v4_w.mp3",
+        "audioExample": "audio/d84_v4_e.mp3"
+      },
+      {
+        "id": "d84_v5",
+        "word": "in conclusion",
+        "ipa": "/ɪn kənˈkluːʒn/",
+        "pos": "phr",
+        "meaning": "kết luận lại, tóm lại",
+        "collocation": "in conclusion, we believe that",
+        "example": "In conclusion, investing in user onboarding will boost retention significantly.",
+        "exampleVi": "Kết luận lại, đầu tư vào hướng dẫn người dùng mới sẽ tăng tỷ lệ giữ chân đáng kể.",
+        "audioWord": "audio/d84_v5_w.mp3",
+        "audioExample": "audio/d84_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "First, I'll outline [ý mở đầu]. Next, let's move on to [ý tiếp theo]. In conclusion, [thông điệp chốt].",
+      "usage": "Khung thuyết trình 3 bước ngắn gọn giúp người nghe dễ theo dõi dòng chảy thông tin trong họp hoặc báo cáo.",
+      "examples": [
+        {
+          "en": "First, I'll outline our Q3 numbers. Next, let's move on to the marketing plan.",
+          "vi": "Đầu tiên, tôi sẽ phác thảo số liệu quý 3. Tiếp theo, hãy chuyển sang kế hoạch tiếp thị.",
+          "audio": "audio/d84_p1.mp3"
+        },
+        {
+          "en": "In conclusion, our team is ready to launch, and I'd be happy to take your questions.",
+          "vi": "Tóm lại, nhóm chúng tôi đã sẵn sàng ra mắt, và tôi rất vui được trả lời câu hỏi của mọi người.",
+          "audio": "audio/d84_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d84_q1",
+        "kind": "fill",
+        "prompt": "Now that we've covered the background, let's ___ the budget breakdown.",
+        "options": [
+          "reflect on",
+          "in conclusion",
+          "move on to",
+          "turn out"
+        ],
+        "answer": 2,
+        "explain": "'move on to + chủ đề mới' là cụm chuyển ý cực kỳ tự nhiên khi thuyết trình."
+      },
+      {
+        "id": "d84_q2",
+        "kind": "fill",
+        "prompt": "In this chart, I want to ___ how quickly mobile traffic grew last year.",
+        "options": [
+          "highlight",
+          "postpone",
+          "notify",
+          "compromise"
+        ],
+        "answer": 0,
+        "explain": "'highlight' nghĩa là làm nổi bật, nhấn mạnh một con số hay kết quả quan trọng."
+      },
+      {
+        "id": "d84_q3",
+        "kind": "listen",
+        "audioText": "To wrap up, let me summarize our three steps and invite your feedback.",
+        "audio": "audio/d84_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói quên mất nội dung slide tiếp theo.",
+          "Người nói sắp tóm tắt lại ba bước và mời mọi người góp ý.",
+          "Người nói yêu cầu kết thúc cuộc họp ngay mà không cần góp ý.",
+          "Người nói đang bắt đầu phần giới thiệu bản thân."
+        ],
+        "answer": 1,
+        "explain": "'summarize our three steps and invite your feedback' nghĩa là tóm tắt ba bước và mời góp ý."
+      },
+      {
+        "id": "d84_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Kết luận lại, phương án này tiết kiệm cả thời gian lẫn tiền bạc.'",
+        "words": [
+          "In",
+          "conclusion,",
+          "this",
+          "plan",
+          "saves",
+          "both",
+          "time",
+          "and",
+          "money."
+        ],
+        "answerText": "In conclusion, this plan saves both time and money.",
+        "explain": "Mở đầu bằng 'In conclusion,' kèm dấu phẩy rồi đến câu chốt thông điệp."
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Giao lưu xã giao (small talk) tự nhiên",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d85_v1",
+        "word": "hit it off",
+        "ipa": "/hɪt ɪt ɔːf/",
+        "pos": "phr",
+        "meaning": "hợp cạ ngay từ lần đầu gặp gỡ",
+        "collocation": "hit it off right away",
+        "example": "We met at the tech meetup and hit it off right away.",
+        "exampleVi": "Chúng tôi gặp nhau ở buổi giao lưu công nghệ và hợp cạ ngay lập tức.",
+        "audioWord": "audio/d85_v1_w.mp3",
+        "audioExample": "audio/d85_v1_e.mp3"
+      },
+      {
+        "id": "d85_v2",
+        "word": "in common",
+        "ipa": "/ɪn ˈkɑːmən/",
+        "pos": "phr",
+        "meaning": "có điểm chung",
+        "collocation": "have a lot in common",
+        "example": "We chatted for ten minutes and realized we have a lot in common.",
+        "exampleVi": "Chúng tôi trò chuyện mười phút và nhận ra hai đứa có rất nhiều điểm chung.",
+        "audioWord": "audio/d85_v2_w.mp3",
+        "audioExample": "audio/d85_v2_e.mp3"
+      },
+      {
+        "id": "d85_v3",
+        "word": "atmosphere",
+        "ipa": "/ˈætməsfɪr/",
+        "pos": "n",
+        "meaning": "bầu không khí",
+        "collocation": "a welcoming atmosphere",
+        "example": "This coffee shop has a cozy atmosphere that is great for catching up.",
+        "exampleVi": "Quán cà phê này có bầu không khí ấm cúng, rất hợp để ngồi trò chuyện hàn huyên.",
+        "audioWord": "audio/d85_v3_w.mp3",
+        "audioExample": "audio/d85_v3_e.mp3"
+      },
+      {
+        "id": "d85_v4",
+        "word": "hospitality",
+        "ipa": "/ˌhɑːspɪˈtæləti/",
+        "pos": "n",
+        "meaning": "sự hiếu khách, tiếp đón chu đáo",
+        "collocation": "thank someone for their hospitality",
+        "example": "Thank you so much for your warm hospitality during our visit to Ho Chi Minh City.",
+        "exampleVi": "Cảm ơn rất nhiều vì sự đón tiếp nồng hậu của bạn trong chuyến ghé thăm TP.HCM của chúng tôi.",
+        "audioWord": "audio/d85_v4_w.mp3",
+        "audioExample": "audio/d85_v4_e.mp3"
+      },
+      {
+        "id": "d85_v5",
+        "word": "keep in touch",
+        "ipa": "/kiːp ɪn tʌtʃ/",
+        "pos": "phr",
+        "meaning": "giữ liên lạc",
+        "collocation": "keep in touch on LinkedIn",
+        "example": "It was wonderful meeting you today; let's definitely keep in touch!",
+        "exampleVi": "Hôm nay gặp bạn thật tuyệt; nhất định chúng ta hãy giữ liên lạc nhé!",
+        "audioWord": "audio/d85_v5_w.mp3",
+        "audioExample": "audio/d85_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "How are you finding [sự kiện/thành phố]? It's great that we have [sở thích/công việc] in common!",
+      "usage": "Mở lời xã giao tự nhiên với đối tác, đồng nghiệp nước ngoài và tạo kết nối thân thiện qua điểm chung.",
+      "examples": [
+        {
+          "en": "How are you finding the conference so far? The atmosphere here is really energetic.",
+          "vi": "Bạn thấy hội nghị tới giờ thế nào? Bầu không khí ở đây thật sự rất sôi nổi.",
+          "audio": "audio/d85_p1.mp3"
+        },
+        {
+          "en": "It's great that we both enjoy trail running—we already have something in common!",
+          "vi": "Thật tuyệt khi cả hai chúng ta đều thích chạy địa hình—vậy là đã có điểm chung rồi!",
+          "audio": "audio/d85_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d85_q1",
+        "kind": "fill",
+        "prompt": "Even though we work in different fields, we have a lot ___.",
+        "options": [
+          "in touch",
+          "in common",
+          "in opinion",
+          "in conclusion"
+        ],
+        "answer": 1,
+        "explain": "'have a lot in common' nghĩa là có nhiều điểm chung."
+      },
+      {
+        "id": "d85_q2",
+        "kind": "fill",
+        "prompt": "Here is my contact card—please ___ whenever you are back in Hanoi.",
+        "options": [
+          "keep in touch",
+          "move on to",
+          "turn out",
+          "hit it off"
+        ],
+        "answer": 0,
+        "explain": "'keep in touch' nghĩa là giữ liên lạc, rất hay dùng khi kết thúc cuộc trò chuyện xã giao."
+      },
+      {
+        "id": "d85_q3",
+        "kind": "listen",
+        "audioText": "Thank you for your hospitality today. I really loved the friendly atmosphere of your office.",
+        "audio": "audio/d85_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói xin lỗi vì đến trễ buổi hẹn.",
+          "Người nói phàn nàn rằng văn phòng quá ồn ào.",
+          "Người nói cảm ơn sự tiếp đón chu đáo và khen bầu không khí thân thiện của văn phòng.",
+          "Người nói muốn chuyển sang một văn phòng khác."
+        ],
+        "answer": 2,
+        "explain": "'hospitality' (sự hiếu khách/tiếp đón) và 'friendly atmosphere' (bầu không khí thân thiện)."
+      },
+      {
+        "id": "d85_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi hợp cạ ngay từ đầu tại sự kiện.'",
+        "words": [
+          "We",
+          "hit",
+          "it",
+          "off",
+          "right",
+          "away",
+          "at",
+          "the",
+          "event."
+        ],
+        "answerText": "We hit it off right away at the event.",
+        "explain": "Cụm 'hit it off right away' diễn tả hai người nói chuyện hợp nhau ngay từ lần đầu gặp."
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Đặt mục tiêu dài hạn & duy trì tự học",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d86_v1",
+        "word": "consistency",
+        "ipa": "/kənˈsɪstənsi/",
+        "pos": "n",
+        "meaning": "sự đều đặn, tính kiên trì",
+        "collocation": "consistency is the key",
+        "example": "When learning a language, daily consistency matters more than talent.",
+        "exampleVi": "Khi học một ngôn ngữ, sự đều đặn hằng ngày quan trọng hơn năng khiếu.",
+        "audioWord": "audio/d86_v1_w.mp3",
+        "audioExample": "audio/d86_v1_e.mp3"
+      },
+      {
+        "id": "d86_v2",
+        "word": "long-term goal",
+        "ipa": "/ˌlɔːŋ tɜːrm ɡoʊl/",
+        "pos": "n",
+        "meaning": "mục tiêu dài hạn",
+        "collocation": "set a long-term goal",
+        "example": "Speaking English confidently at work is my main long-term goal.",
+        "exampleVi": "Nói tiếng Anh tự tin trong công việc là mục tiêu dài hạn chính của tôi.",
+        "audioWord": "audio/d86_v2_w.mp3",
+        "audioExample": "audio/d86_v2_e.mp3"
+      },
+      {
+        "id": "d86_v3",
+        "word": "achievable",
+        "ipa": "/əˈtʃiːvəbl/",
+        "pos": "adj",
+        "meaning": "khả thi, có thể đạt được",
+        "collocation": "set achievable goals",
+        "example": "Setting small, achievable targets keeps you motivated every week.",
+        "exampleVi": "Đặt những mục tiêu nhỏ và khả thi giúp bạn giữ động lực mỗi tuần.",
+        "audioWord": "audio/d86_v3_w.mp3",
+        "audioExample": "audio/d86_v3_e.mp3"
+      },
+      {
+        "id": "d86_v4",
+        "word": "commit to",
+        "ipa": "/kəˈmɪt tuː/",
+        "pos": "phr",
+        "meaning": "cam kết gắn bó với",
+        "collocation": "commit to practicing daily",
+        "example": "I commit to reading one short English article during my morning coffee.",
+        "exampleVi": "Tôi cam kết đọc một bài báo tiếng Anh ngắn trong lúc uống cà phê sáng.",
+        "audioWord": "audio/d86_v4_w.mp3",
+        "audioExample": "audio/d86_v4_e.mp3"
+      },
+      {
+        "id": "d86_v5",
+        "word": "keep track of",
+        "ipa": "/kiːp træk əv/",
+        "pos": "phr",
+        "meaning": "theo dõi, ghi nhận tiến độ",
+        "collocation": "keep track of your progress",
+        "example": "Using a simple habit app helps me keep track of my study streak.",
+        "exampleVi": "Dùng một ứng dụng thói quen đơn giản giúp tôi theo dõi chuỗi ngày học của mình.",
+        "audioWord": "audio/d86_v5_w.mp3",
+        "audioExample": "audio/d86_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "My long-term goal is to [mục tiêu dài hạn], so I commit to [thói quen + V-ing].",
+      "usage": "Dùng để nêu mục tiêu dài hạn gắn liền với cam kết hành động cụ thể, rất hữu ích trong phỏng vấn hoặc lập kế hoạch cá nhân.",
+      "examples": [
+        {
+          "en": "My long-term goal is to lead international meetings, so I commit to speaking English for 15 minutes a day.",
+          "vi": "Mục tiêu dài hạn của tôi là dẫn dắt các cuộc họp quốc tế, nên tôi cam kết nói tiếng Anh 15 phút mỗi ngày.",
+          "audio": "audio/d86_p1.mp3"
+        },
+        {
+          "en": "My long-term goal is to read tech books smoothly, so I commit to learning five new phrases every morning.",
+          "vi": "Mục tiêu dài hạn của tôi là đọc mượt sách công nghệ, nên tôi cam kết học năm cụm từ mới mỗi sáng.",
+          "audio": "audio/d86_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d86_q1",
+        "kind": "fill",
+        "prompt": "Instead of cramming for hours on Sunday, focus on daily ___.",
+        "options": [
+          "atmosphere",
+          "hospitality",
+          "drawback",
+          "consistency"
+        ],
+        "answer": 3,
+        "explain": "'consistency' nghĩa là sự đều đặn, bền bỉ mỗi ngày thay vì học dồn."
+      },
+      {
+        "id": "d86_q2",
+        "kind": "fill",
+        "prompt": "She uses a spreadsheet to ___ her monthly savings and study hours.",
+        "options": [
+          "get along with",
+          "keep track of",
+          "move on to",
+          "keep in touch"
+        ],
+        "answer": 1,
+        "explain": "'keep track of' nghĩa là theo dõi, ghi chép lại tiến độ hay số liệu."
+      },
+      {
+        "id": "d86_q3",
+        "kind": "listen",
+        "audioText": "If you set an achievable long-term goal, you will stay confident and commit to your plan.",
+        "audio": "audio/d86_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nếu đặt mục tiêu dài hạn khả thi, bạn sẽ tự tin và gắn bó với kế hoạch.",
+          "Bạn nên bỏ kế hoạch nếu chưa đạt kết quả sau một tuần.",
+          "Đặt cột mốc quá cao sẽ giúp bạn không cần lên kế hoạch.",
+          "Các cột mốc không ảnh hưởng đến động lực tự học."
+        ],
+        "answer": 0,
+        "explain": "'achievable long-term goal' (mục tiêu dài hạn khả thi) + 'commit to your plan' (gắn bó với kế hoạch)."
+      },
+      {
+        "id": "d86_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi cam kết luyện nghe mỗi sáng.'",
+        "words": [
+          "I",
+          "commit",
+          "to",
+          "practicing",
+          "listening",
+          "every",
+          "morning."
+        ],
+        "answerText": "I commit to practicing listening every morning.",
+        "explain": "Lưu ý: 'commit to' đi với V-ing (practicing), không phải động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "phase": 3,
+    "week": 12,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 12: Chia sẻ hành trình học & công việc",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "dialogue": {
+      "title": "Sharing Progress at a Networking Coffee",
+      "context": "Nam trò chuyện cùng Sarah — một đồng nghiệp nước ngoài — sau buổi thuyết trình dự án thành công tại văn phòng.",
+      "lines": [
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "Great job on your presentation, Nam! You outlined the plan clearly and highlighted the best results.",
+          "vi": "Bài thuyết trình tuyệt lắm, Nam! Bạn đã phác thảo kế hoạch rõ ràng và nhấn mạnh đúng kết quả tốt nhất.",
+          "audio": "audio/d87_l1.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Thanks, Sarah! Honestly, speaking in English was challenging at first, yet it turned out well.",
+          "vi": "Cảm ơn Sarah! Thật lòng mà nói, lúc đầu nói tiếng Anh rất thử thách, nhưng hóa ra lại ổn.",
+          "audio": "audio/d87_l2.mp3"
+        },
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "I also heard your proposal was approved and will be implemented next month.",
+          "vi": "Mình cũng nghe nói đề xuất của bạn đã được duyệt và sẽ được triển khai vào tháng tới.",
+          "audio": "audio/d87_l3.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Yes, everyone was notified this morning. Looking back, my biggest takeaway is daily consistency.",
+          "vi": "Đúng rồi, sáng nay mọi người đã được thông báo. Nhìn lại thì bài học lớn nhất của mình là sự đều đặn mỗi ngày.",
+          "audio": "audio/d87_l4.mp3"
+        },
+        {
+          "speaker": "Sarah",
+          "voice": "female",
+          "en": "We have that in common! I commit to studying Vietnamese ten minutes a day.",
+          "vi": "Chúng ta có điểm chung đấy! Mình cam kết học tiếng Việt mười phút mỗi ngày.",
+          "audio": "audio/d87_l5.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "That is an achievable milestone! Let's keep in touch and practice together over coffee.",
+          "vi": "Đó là một cột mốc rất khả thi! Hãy giữ liên lạc và cùng nhau luyện tập bên ly cà phê nhé.",
+          "audio": "audio/d87_l6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d87_q1",
+        "kind": "fill",
+        "prompt": "The updated mobile feature was ___ to all customers this morning.",
+        "options": [
+          "released",
+          "release",
+          "releasing",
+          "releases"
+        ],
+        "answer": 0,
+        "explain": "Câu bị động thì quá khứ đơn: 'was + V3/ed' (released)."
+      },
+      {
+        "id": "d87_q2",
+        "kind": "fill",
+        "prompt": "Looking back, my biggest ___ from the internship was learning how to manage priorities.",
+        "options": [
+          "takeaway",
+          "hospitality",
+          "atmosphere",
+          "consensus"
+        ],
+        "answer": 0,
+        "explain": "'biggest takeaway' nghĩa là bài học/điểm đọng lại giá trị nhất."
+      },
+      {
+        "id": "d87_q3",
+        "kind": "fill",
+        "prompt": "Before finishing the talk, let me ___ our main points in thirty seconds.",
+        "options": [
+          "notify",
+          "summarize",
+          "get along",
+          "postpone"
+        ],
+        "answer": 1,
+        "explain": "'summarize our main points' nghĩa là tóm tắt các ý chính trước khi kết bài."
+      },
+      {
+        "id": "d87_q4",
+        "kind": "fill",
+        "prompt": "The new team has a supportive ___ where everyone feels safe sharing ideas.",
+        "options": [
+          "milestone",
+          "takeaway",
+          "atmosphere",
+          "drawback"
+        ],
+        "answer": 2,
+        "explain": "'a supportive atmosphere' nghĩa là bầu không khí tích cực, hỗ trợ lẫn nhau."
+      },
+      {
+        "id": "d87_q5",
+        "kind": "fill",
+        "prompt": "To stay motivated, break big dreams into smaller, ___ milestones.",
+        "options": [
+          "achievable",
+          "convinced",
+          "memorable",
+          "partially"
+        ],
+        "answer": 0,
+        "explain": "'achievable milestones' là những cột mốc khả thi, trong tầm với."
+      },
+      {
+        "id": "d87_q6",
+        "kind": "fill",
+        "prompt": "I ___ to reviewing my vocabulary flashcards before breakfast every day.",
+        "options": [
+          "outline",
+          "commit",
+          "reflect",
+          "approve"
+        ],
+        "answer": 1,
+        "explain": "'commit to + V-ing' nghĩa là cam kết duy trì thói quen nào đó."
+      },
+      {
+        "id": "d87_q7",
+        "kind": "listen",
+        "audioText": "The workshop has been postponed to Friday, and all guests have been notified.",
+        "audio": "audio/d87_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Buổi hội thảo sẽ diễn ra sớm hơn vào thứ Hai.",
+          "Buổi hội thảo đã bị hủy hoàn toàn.",
+          "Buổi hội thảo đã hoãn sang thứ Sáu và toàn bộ khách mời đã được thông báo.",
+          "Khách mời chưa biết lịch hội thảo mới."
+        ],
+        "answer": 2,
+        "explain": "Hai mệnh đề bị động: 'has been postponed to Friday' và 'have been notified'."
+      },
+      {
+        "id": "d87_q8",
+        "kind": "listen",
+        "audioText": "First, I will outline our goals; then, we will move on to the customer feedback.",
+        "audio": "audio/d87_q8.mp3",
+        "prompt": "Nghe câu audio và chọn thứ tự trình bày đúng:",
+        "options": [
+          "Nêu khái quát mục tiêu trước, sau đó chuyển sang phần phản hồi khách hàng.",
+          "Đọc phản hồi khách hàng trước, rồi mới nêu mục tiêu.",
+          "Chỉ nói về phản hồi khách hàng và bỏ qua mục tiêu.",
+          "Kết luận ngay từ đầu rồi hỏi đáp."
+        ],
+        "answer": 0,
+        "explain": "'First, outline our goals' (nêu mục tiêu trước) → 'move on to customer feedback' (chuyển sang phản hồi)."
+      },
+      {
+        "id": "d87_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Thật tuyệt khi giữ liên lạc với bạn.'",
+        "words": [
+          "It",
+          "is",
+          "great",
+          "to",
+          "keep",
+          "in",
+          "touch",
+          "with",
+          "you."
+        ],
+        "answerText": "It is great to keep in touch with you.",
+        "explain": "Cấu trúc 'It is great to + V' kết hợp cụm xã giao 'keep in touch with someone'."
+      },
+      {
+        "id": "d87_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Ứng dụng này giúp tôi theo dõi tiến độ của mình.'",
+        "words": [
+          "This",
+          "app",
+          "helps",
+          "me",
+          "keep",
+          "track",
+          "of",
+          "my",
+          "progress."
+        ],
+        "answerText": "This app helps me keep track of my progress.",
+        "explain": "Cấu trúc 'help + O + V (keep track of + danh từ)'."
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "phase": 3,
+    "week": 12,
+    "type": "rest",
+    "title": "Ngày nghỉ & Chuẩn bị tốt nghiệp 90 ngày",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Chỉ còn 2 ngày nữa là bạn chính thức hoàn thành hành trình 90 ngày! Hôm nay hãy nghỉ ngơi nhẹ nhàng, ôn lại các thẻ SRS đến hạn và xem lại những điểm ngữ pháp Chặng 3 bạn muốn củng cố trước ngày tốt nghiệp.",
+    "tip": "Mẹo: Trước bài kiểm tra tốt nghiệp Ngày 90, hãy nghe lại 1–2 đoạn hội thoại Tuần 11 và Tuần 12 ở tốc độ chuẩn 1.0x để tai bắt nhịp mượt mà.",
+    "weekDays": [
+      82,
+      83,
+      84,
+      85,
+      86,
+      87
+    ]
+  },
+  {
+    "day": 89,
+    "phase": 3,
+    "week": 12,
+    "type": "daily",
+    "title": "Tổng hợp từ nối, phrasal verbs & diễn đạt B1 cốt lõi",
+    "topic": "Nâng cấp diễn đạt B1 & Tốt nghiệp 90 ngày",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d89_v1",
+        "word": "furthermore",
+        "ipa": "/ˌfɜːrðərˈmɔːr/",
+        "pos": "adv",
+        "meaning": "hơn nữa, thêm vào đó",
+        "collocation": "furthermore, it helps reduce",
+        "example": "The app is free to use; furthermore, it works smoothly even without internet.",
+        "exampleVi": "Ứng dụng này miễn phí sử dụng; hơn nữa, nó chạy mượt ngay cả khi không có mạng.",
+        "audioWord": "audio/d89_v1_w.mp3",
+        "audioExample": "audio/d89_v1_e.mp3"
+      },
+      {
+        "id": "d89_v2",
+        "word": "come up with",
+        "ipa": "/kʌm ʌp wɪð/",
+        "pos": "phr",
+        "meaning": "nảy ra, nghĩ ra (ý tưởng/giải pháp)",
+        "collocation": "come up with a practical solution",
+        "example": "Our team came up with a clever way to shorten customer onboarding.",
+        "exampleVi": "Nhóm chúng tôi đã nghĩ ra một cách thông minh để rút ngắn quy trình hướng dẫn khách mới.",
+        "audioWord": "audio/d89_v2_w.mp3",
+        "audioExample": "audio/d89_v2_e.mp3"
+      },
+      {
+        "id": "d89_v3",
+        "word": "deal with",
+        "ipa": "/diːl wɪð/",
+        "pos": "phr",
+        "meaning": "xử lý, giải quyết",
+        "collocation": "deal with urgent requests",
+        "example": "She stays calm and knows how to deal with unexpected changes at work.",
+        "exampleVi": "Cô ấy luôn giữ bình tĩnh và biết cách xử lý những thay đổi bất ngờ trong công việc.",
+        "audioWord": "audio/d89_v3_w.mp3",
+        "audioExample": "audio/d89_v3_e.mp3"
+      },
+      {
+        "id": "d89_v4",
+        "word": "in the long run",
+        "ipa": "/ɪn ðə lɔːŋ rʌn/",
+        "pos": "phr",
+        "meaning": "về lâu dài",
+        "collocation": "pay off in the long run",
+        "example": "Building strong English habits will open many doors in the long run.",
+        "exampleVi": "Xây dựng thói quen học tiếng Anh vững chắc sẽ mở ra nhiều cơ hội về lâu dài.",
+        "audioWord": "audio/d89_v4_w.mp3",
+        "audioExample": "audio/d89_v4_e.mp3"
+      },
+      {
+        "id": "d89_v5",
+        "word": "overall",
+        "ipa": "/ˌoʊvərˈɔːl/",
+        "pos": "adv",
+        "meaning": "nhìn chung, tổng thể mà nói",
+        "collocation": "overall, the results are positive",
+        "example": "Overall, I feel much more confident reading articles and joining calls in English.",
+        "exampleVi": "Nhìn chung, tôi cảm thấy tự tin hơn nhiều khi đọc bài viết và tham gia cuộc gọi bằng tiếng Anh.",
+        "audioWord": "audio/d89_v5_w.mp3",
+        "audioExample": "audio/d89_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Overall, [nhận định tổng quát]; furthermore, it helps us [lợi ích] in the long run.",
+      "usage": "Mẫu câu tổng hợp cực kỳ tự nhiên để tóm gọn ý kiến, bổ sung lập luận và chốt giá trị dài hạn ở trình độ B1.",
+      "examples": [
+        {
+          "en": "Overall, the new workflow is reliable; furthermore, it helps us deal with requests faster in the long run.",
+          "vi": "Nhìn chung, quy trình mới rất đáng tin cậy; hơn nữa, nó giúp ta xử lý yêu cầu nhanh hơn về lâu dài.",
+          "audio": "audio/d89_p1.mp3"
+        },
+        {
+          "en": "Overall, studying ten minutes a day feels light; furthermore, it builds lasting fluency in the long run.",
+          "vi": "Nhìn chung, học mười phút mỗi ngày rất nhẹ nhàng; hơn nữa, nó tạo sự trôi chảy bền vững về lâu dài.",
+          "audio": "audio/d89_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d89_q1",
+        "kind": "fill",
+        "prompt": "We brainstormed for an hour and finally ___ a cost-effective marketing idea.",
+        "options": [
+          "kept track of",
+          "moved on to",
+          "dealt with",
+          "came up with"
+        ],
+        "answer": 3,
+        "explain": "'come up with an idea' (quá khứ: came up with) nghĩa là nghĩ ra, nảy ra một ý tưởng."
+      },
+      {
+        "id": "d89_q2",
+        "kind": "fill",
+        "prompt": "This tool saves two hours a week; ___, it prevents common human mistakes.",
+        "options": [
+          "due to",
+          "however",
+          "on the other hand",
+          "furthermore"
+        ],
+        "answer": 3,
+        "explain": "Vế sau bổ sung thêm một lợi ích cùng chiều, nên chọn từ nối 'furthermore' (hơn nữa)."
+      },
+      {
+        "id": "d89_q3",
+        "kind": "listen",
+        "audioText": "Overall, learning how to deal with tough feedback will make you a stronger professional in the long run.",
+        "audio": "audio/d89_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Nhìn chung, đồng nghiệp không nên góp ý cho nhau.",
+          "Góp ý khó nghe chỉ có ích trong ngắn hạn.",
+          "Bạn nên tránh mọi góp ý khắt khe trong công việc.",
+          "Nhìn chung, biết cách xử lý góp ý khó nghe sẽ giúp bạn chuyên nghiệp hơn về lâu dài."
+        ],
+        "answer": 3,
+        "explain": "'Overall' (nhìn chung), 'deal with tough feedback' (xử lý góp ý khắt khe), 'in the long run' (về lâu dài)."
+      },
+      {
+        "id": "d89_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Nhìn chung, thói quen tốt mang lại kết quả về lâu dài.'",
+        "words": [
+          "Overall,",
+          "good",
+          "habits",
+          "pay",
+          "off",
+          "in",
+          "the",
+          "long",
+          "run."
+        ],
+        "answerText": "Overall, good habits pay off in the long run.",
+        "explain": "'Overall,' mở đầu câu tổng kết, kết hợp 'pay off in the long run' (đem lại trái ngọt về lâu dài)."
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "phase": 3,
+    "week": 12,
+    "type": "milestone",
+    "title": "Tốt nghiệp 90 ngày: Chinh phục tiếng Anh B1 thực chiến",
+    "topic": "Kiểm tra tốt nghiệp 90 ngày",
+    "estimatedMinutes": 15,
+    "passScore": 70,
+    "badge": {
+      "id": "badge_p3",
+      "name": "Chinh phục B1 90 ngày",
+      "icon": "🏆",
+      "desc": "Hoàn thành xuất sắc toàn bộ hành trình 90 ngày tiếng Anh thực chiến."
+    },
+    "readings": [
+      {
+        "id": "m3_r1",
+        "title": "Why Small Daily Habits Beat Intense Study Marathons",
+        "text": "Many busy adults want to improve their English; however, they often quit after two weeks because their study plan is too heavy. From an educational perspective, ten focused minutes a day works much better than a three-hour marathon once a month. When new phrases are reviewed at spaced intervals, your brain builds stronger connections. As a result, vocabulary that once felt difficult becomes natural in real conversations. Furthermore, short lessons are easy to fit into a morning coffee break or evening commute. Although progress may seem slow during the first month, daily consistency creates a huge advantage in the long run. Learners who track small milestones stay motivated, deal with mistakes calmly, and eventually communicate with clear B1 confidence.",
+        "viSummary": "Bài đọc giải thích vì sao học tiếng Anh 10 phút đều đặn mỗi ngày kết hợp ôn tập ngắt quãng hiệu quả hơn nhiều so với việc học dồn hàng giờ rồi bỏ cuộc, giúp người bận rộn đạt tự tin B1 bền vững về lâu dài.",
+        "audio": "audio/d90_r1.mp3",
+        "questions": [
+          {
+            "id": "m3_r1_q1",
+            "prompt": "Why do many busy adults quit studying English after two weeks?",
+            "options": [
+              "Because their initial study plan is too heavy.",
+              "Because they cannot find coffee shops to study in.",
+              "Because English grammar has no clear rules.",
+              "Because they already reached B1 level."
+            ],
+            "answer": 0,
+            "explain": "Đoạn đọc nêu rõ: 'they often quit after two weeks because their study plan is too heavy'."
+          },
+          {
+            "id": "m3_r1_q2",
+            "prompt": "What happens when new phrases are reviewed at spaced intervals?",
+            "options": [
+              "Learners forget old vocabulary faster.",
+              "The brain builds stronger connections and phrases feel natural.",
+              "Lessons take more than three hours.",
+              "Learners stop needing real conversations."
+            ],
+            "answer": 1,
+            "explain": "Bài viết nêu: 'your brain builds stronger connections. As a result, vocabulary... becomes natural in real conversations'."
+          },
+          {
+            "id": "m3_r1_q3",
+            "prompt": "According to the passage, what helps learners stay motivated in the long run?",
+            "options": [
+              "Avoiding all mistakes during speaking.",
+              "Tracking small milestones with daily consistency.",
+              "Memorizing long dictionary lists overnight.",
+              "Studying only once a month for three hours."
+            ],
+            "answer": 1,
+            "explain": "Câu cuối nhấn mạnh: 'Learners who track small milestones stay motivated' kết hợp cùng 'daily consistency'."
+          }
+        ]
+      },
+      {
+        "id": "m3_r2",
+        "title": "Balancing Pros and Cons of Hybrid Work",
+        "text": "Over the past few years, hybrid work has been adopted by companies around the world. On the one hand, employees save commuting time and enjoy a quieter environment for deep focus. Therefore, many workers report higher job satisfaction and better work-life balance. On the other hand, there are clear drawbacks that managers must deal with carefully. Informal small talk happens less often, which can make new hires feel disconnected from their colleagues. To solve this trade-off, successful teams come up with simple guidelines. Important updates are shared in writing so nobody misses key decisions, while weekly meetings are reserved for brainstorming and building consensus. Overall, when clear communication is implemented, the benefits of hybrid work easily outweigh its challenges.",
+        "viSummary": "Bài đọc phân tích ưu nhược điểm của mô hình làm việc kết hợp (hybrid work) và cách các nhóm hiệu quả dùng nguyên tắc giao tiếp rõ ràng để phát huy lợi ích vượt trội hơn thách thức.",
+        "audio": "audio/d90_r2.mp3",
+        "questions": [
+          {
+            "id": "m3_r2_q1",
+            "prompt": "What is one advantage of hybrid work mentioned in the article?",
+            "options": [
+              "Workers save commuting time and get quieter focus time.",
+              "Companies no longer need written updates.",
+              "Employees never have to attend any meetings.",
+              "New hires receive higher salaries automatically."
+            ],
+            "answer": 0,
+            "explain": "Bài viết nêu: 'employees save commuting time and enjoy a quieter environment for deep focus'."
+          },
+          {
+            "id": "m3_r2_q2",
+            "prompt": "What drawback can affect new hires in a hybrid team?",
+            "options": [
+              "Less informal small talk, making them feel disconnected.",
+              "Too many written guidelines.",
+              "No access to company laptops.",
+              "Too much daily commuting."
+            ],
+            "answer": 0,
+            "explain": "Đoạn văn chỉ ra: 'Informal small talk happens less often, which can make new hires feel disconnected'."
+          },
+          {
+            "id": "m3_r2_q3",
+            "prompt": "How do successful hybrid teams use their weekly meetings?",
+            "options": [
+              "For canceling written announcements.",
+              "For reading long emails out loud.",
+              "For checking commuting schedules.",
+              "For brainstorming and building consensus."
+            ],
+            "answer": 3,
+            "explain": "Bài đọc ghi rõ: 'weekly meetings are reserved for brainstorming and building consensus'."
+          }
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "d90_q1",
+        "kind": "fill",
+        "prompt": "___ my perspective, clear feedback helps everyone grow faster.",
+        "options": [
+          "In",
+          "From",
+          "On",
+          "At"
+        ],
+        "answer": 1,
+        "explain": "Cụm chuẩn nêu quan điểm là 'From my perspective' (còn 'In my opinion')."
+      },
+      {
+        "id": "d90_q2",
+        "kind": "fill",
+        "prompt": "The initial setup takes effort; ___, the long-term savings are worth it.",
+        "options": [
+          "as a result",
+          "therefore",
+          "due to",
+          "however"
+        ],
+        "answer": 3,
+        "explain": "Hai vế tương phản (tốn công ban đầu vs. tiết kiệm dài hạn) nên dùng 'however'."
+      },
+      {
+        "id": "d90_q3",
+        "kind": "fill",
+        "prompt": "The client launch was delayed ___ an unexpected payment gateway error.",
+        "options": [
+          "furthermore",
+          "nevertheless",
+          "due to",
+          "therefore"
+        ],
+        "answer": 2,
+        "explain": "'due to + cụm danh từ' dùng để diễn tả nguyên nhân."
+      },
+      {
+        "id": "d90_q4",
+        "kind": "fill",
+        "prompt": "We hired a specialist ___ has ten years of experience in cybersecurity.",
+        "options": [
+          "who",
+          "what",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "explain": "Đại từ quan hệ 'who' bổ nghĩa cho danh từ chỉ người 'a specialist'."
+      },
+      {
+        "id": "d90_q5",
+        "kind": "fill",
+        "prompt": "All quarterly reports have been ___ and uploaded to the shared folder.",
+        "options": [
+          "approves",
+          "approving",
+          "approved",
+          "approve"
+        ],
+        "answer": 2,
+        "explain": "Cấu trúc bị động hiện tại hoàn thành: 'have been + V3/ed (approved)'."
+      },
+      {
+        "id": "d90_q6",
+        "kind": "fill",
+        "prompt": "If we ___ the testing phase today, we will be ready to release by Friday.",
+        "options": [
+          "will finish",
+          "finishing",
+          "finished",
+          "finish"
+        ],
+        "answer": 3,
+        "explain": "Câu điều kiện loại 1 (tình huống có thật ở tương lai): If + hiện tại đơn, will + V."
+      },
+      {
+        "id": "d90_q7",
+        "kind": "fill",
+        "prompt": "Our team ___ three new client onboarding guides since January.",
+        "options": [
+          "create",
+          "has created",
+          "will creating",
+          "is creating"
+        ],
+        "answer": 1,
+        "explain": "Có dấu hiệu 'since January' nên dùng thì Hiện tại hoàn thành ('has created')."
+      },
+      {
+        "id": "d90_q8",
+        "kind": "fill",
+        "prompt": "Before moving to the next topic, let me ___ the biggest drawback of Option A.",
+        "options": [
+          "notify",
+          "compromise",
+          "postpone",
+          "highlight"
+        ],
+        "answer": 3,
+        "explain": "'highlight' nghĩa là nhấn mạnh, làm nổi bật một ý quan trọng trong thuyết trình."
+      },
+      {
+        "id": "d90_q9",
+        "kind": "fill",
+        "prompt": "Even though we disagreed at first, we managed to ___ a fair compromise.",
+        "options": [
+          "reach",
+          "turn out",
+          "commit",
+          "outline"
+        ],
+        "answer": 0,
+        "explain": "Cụm kết hợp chuẩn là 'reach a compromise' (đạt được thỏa hiệp)."
+      },
+      {
+        "id": "d90_q10",
+        "kind": "fill",
+        "prompt": "The design team finally ___ a simple solution that fits our tight budget.",
+        "options": [
+          "got along with",
+          "moved on to",
+          "came up with",
+          "kept in touch"
+        ],
+        "answer": 2,
+        "explain": "'come up with a solution' nghĩa là nghĩ ra, đề xuất ra một giải pháp."
+      },
+      {
+        "id": "d90_q11",
+        "kind": "fill",
+        "prompt": "The tool is easy to learn; ___, its customer support responds within minutes.",
+        "options": [
+          "on the other hand",
+          "however",
+          "due to",
+          "furthermore"
+        ],
+        "answer": 3,
+        "explain": "'furthermore' (hơn nữa) dùng để bổ sung thêm một ưu điểm cùng chiều."
+      },
+      {
+        "id": "d90_q12",
+        "kind": "fill",
+        "prompt": "Looking back on these 90 days, I realize daily ___ beats perfection every time.",
+        "options": [
+          "candidate",
+          "consistency",
+          "drawback",
+          "hospitality"
+        ],
+        "answer": 1,
+        "explain": "'daily consistency' nghĩa là sự đều đặn hằng ngày — chìa khóa của tự học bền vững."
+      },
+      {
+        "id": "d90_q13",
+        "kind": "listen",
+        "audioText": "On the one hand, this software is cost-effective; on the other hand, it lacks a few essential features.",
+        "audio": "audio/d90_q13.mp3",
+        "prompt": "Nghe câu audio và chọn nhận xét đúng nhất về phần mềm:",
+        "options": [
+          "Phần mềm sắp ngừng hoạt động vào cuối tháng.",
+          "Phần mềm tiết kiệm chi phí nhưng còn thiếu vài tính năng thiết yếu.",
+          "Phần mềm vừa rẻ vừa có đầy đủ mọi tính năng thiết yếu.",
+          "Phần mềm quá đắt và không ai muốn dùng."
+        ],
+        "answer": 1,
+        "explain": "'cost-effective' (tiết kiệm chi phí) đối lập với 'lacks a few essential features' (thiếu vài tính năng thiết yếu)."
+      },
+      {
+        "id": "d90_q14",
+        "kind": "listen",
+        "audioText": "A new remote work policy will be implemented next Monday, and all staff have already been notified.",
+        "audio": "audio/d90_q14.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Chính sách làm việc từ xa mới sẽ áp dụng thứ Hai tới và nhân viên đều đã được thông báo.",
+          "Nhân viên sẽ chỉ được thông báo sau khi chính sách áp dụng.",
+          "Công ty không cho phép làm việc từ xa nữa.",
+          "Chính sách làm việc từ xa đã bị hủy bỏ vào thứ Hai vừa rồi."
+        ],
+        "answer": 0,
+        "explain": "Hai cấu trúc bị động: 'will be implemented next Monday' và 'have already been notified'."
+      },
+      {
+        "id": "d90_q15",
+        "kind": "listen",
+        "audioText": "Now let's move on to our biggest takeaway: small daily efforts turn out to create lasting fluency.",
+        "audio": "audio/d90_q15.mp3",
+        "prompt": "Nghe câu audio và chọn thông điệp chính:",
+        "options": [
+          "Chỉ học khi sắp thi mới tạo ra sự trôi chảy.",
+          "Sự trôi chảy không liên quan đến thói quen hằng ngày.",
+          "Bài học lớn nhất là những nỗ lực nhỏ mỗi ngày hóa ra lại tạo nên sự trôi chảy bền vững.",
+          "Người nói đang mở đầu phần giới thiệu khách mời."
+        ],
+        "answer": 2,
+        "explain": "'biggest takeaway' (bài học lớn nhất) + 'small daily efforts turn out to create lasting fluency'."
+      },
+      {
+        "id": "d90_q16",
+        "kind": "listen",
+        "audioText": "Thank you for your warm hospitality. Let's keep in touch and catch up again next time you visit.",
+        "audio": "audio/d90_q16.mp3",
+        "prompt": "Nghe câu audio và chọn ngữ cảnh phù hợp nhất:",
+        "options": [
+          "Báo cáo sự cố kỹ thuật cho bộ phận IT.",
+          "Cảm ơn sự đón tiếp chu đáo và hẹn giữ liên lạc gặp lại lần sau.",
+          "Phàn nàn dịch vụ tại quầy lễ tân khách sạn.",
+          "Từ chối một lời mời hợp tác kinh doanh."
+        ],
+        "answer": 1,
+        "explain": "'warm hospitality' (sự tiếp đón nồng hậu) và 'keep in touch' (giữ liên lạc)."
+      },
+      {
+        "id": "d90_q17",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Các lợi ích vượt trội hơn nhược điểm về lâu dài.'",
+        "words": [
+          "The",
+          "benefits",
+          "outweigh",
+          "the",
+          "drawbacks",
+          "in",
+          "the",
+          "long",
+          "run."
+        ],
+        "answerText": "The benefits outweigh the drawbacks in the long run.",
+        "explain": "Kết hợp cấu trúc so sánh 'benefits outweigh the drawbacks' với cụm 'in the long run'."
+      },
+      {
+        "id": "d90_q18",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Đề xuất của bạn đã được phê duyệt sáng nay.'",
+        "words": [
+          "Your",
+          "proposal",
+          "was",
+          "approved",
+          "this",
+          "morning."
+        ],
+        "answerText": "Your proposal was approved this morning.",
+        "explain": "Câu bị động quá khứ đơn chuẩn: Chủ ngữ + was + V3/ed (approved) + thời gian."
+      },
+      {
+        "id": "d90_q19",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi đã nghĩ ra một giải pháp đáng tin cậy.'",
+        "words": [
+          "We",
+          "came",
+          "up",
+          "with",
+          "a",
+          "reliable",
+          "solution."
+        ],
+        "answerText": "We came up with a reliable solution.",
+        "explain": "Cụm động từ 'come up with' chia quá khứ thành 'came up with'."
+      },
+      {
+        "id": "d90_q20",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Nhìn chung, tôi tự tin tiến bước tới mục tiêu tiếp theo.'",
+        "words": [
+          "Overall,",
+          "I",
+          "feel",
+          "confident",
+          "moving",
+          "forward",
+          "to",
+          "my",
+          "next",
+          "goal."
+        ],
+        "answerText": "Overall, I feel confident moving forward to my next goal.",
+        "explain": "Câu tổng kết tự nhiên mở đầu bằng 'Overall,' để khép lại hành trình 90 ngày."
+      }
+    ]
+  }
+]

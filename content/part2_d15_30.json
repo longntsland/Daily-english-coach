@@ -1,0 +1,2054 @@
+[
+  {
+    "day": 15,
+    "phase": 1,
+    "week": 3,
+    "type": "daily",
+    "title": "Gọi món, vị giác",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d15_v1",
+        "word": "order",
+        "ipa": "/ˈɔːrdər/",
+        "pos": "v",
+        "meaning": "gọi món, đặt món",
+        "collocation": "order iced coffee",
+        "example": "I usually order iced coffee before work.",
+        "exampleVi": "Tôi thường gọi cà phê đá trước khi đi làm.",
+        "audioWord": "audio/d15_v1_w.mp3",
+        "audioExample": "audio/d15_v1_e.mp3"
+      },
+      {
+        "id": "d15_v2",
+        "word": "spicy",
+        "ipa": "/ˈspaɪsi/",
+        "pos": "adj",
+        "meaning": "cay",
+        "collocation": "a little spicy",
+        "example": "This beef noodle soup is a little spicy, but it tastes great.",
+        "exampleVi": "Bát phở bò này hơi cay một chút, nhưng ăn rất ngon.",
+        "audioWord": "audio/d15_v2_w.mp3",
+        "audioExample": "audio/d15_v2_e.mp3"
+      },
+      {
+        "id": "d15_v3",
+        "word": "less sugar",
+        "ipa": "/les ˈʃʊɡər/",
+        "pos": "phr",
+        "meaning": "ít đường",
+        "collocation": "milk tea with less sugar",
+        "example": "Can I get a green tea with less sugar, please?",
+        "exampleVi": "Cho tôi một ly trà xanh ít đường nhé?",
+        "audioWord": "audio/d15_v3_w.mp3",
+        "audioExample": "audio/d15_v3_e.mp3"
+      },
+      {
+        "id": "d15_v4",
+        "word": "to go",
+        "ipa": "/tuː ɡoʊ/",
+        "pos": "phr",
+        "meaning": "mang đi (đồ ăn/uống)",
+        "collocation": "order coffee to go",
+        "example": "I don't have much time, so I'll get my lunch to go.",
+        "exampleVi": "Tôi không có nhiều thời gian nên sẽ mua bữa trưa mang đi.",
+        "audioWord": "audio/d15_v4_w.mp3",
+        "audioExample": "audio/d15_v4_e.mp3"
+      },
+      {
+        "id": "d15_v5",
+        "word": "suggest",
+        "ipa": "/səɡˈdʒest/",
+        "pos": "v",
+        "meaning": "gợi ý, đề xuất (món ngon)",
+        "collocation": "suggest a dish",
+        "example": "What dish do you suggest for someone who doesn't eat spicy food?",
+        "exampleVi": "Bạn gợi ý món nào cho người không ăn được đồ cay?",
+        "audioWord": "audio/d15_v5_w.mp3",
+        "audioExample": "audio/d15_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Could I have [món ăn/đồ uống] with [yêu cầu thêm], please?",
+      "usage": "Dùng để gọi món và tùy chỉnh khẩu vị (ít đường, ít đá, không cay) một cách lịch sự và tự nhiên.",
+      "examples": [
+        {
+          "en": "Could I have a milk tea with less sugar and less ice, please?",
+          "vi": "Cho tôi một ly trà sữa ít đường và ít đá nhé?",
+          "audio": "audio/d15_p1.mp3"
+        },
+        {
+          "en": "Could I have the grilled chicken with no spicy sauce, please?",
+          "vi": "Cho tôi món gà nướng không sốt cay nhé?",
+          "audio": "audio/d15_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d15_q1",
+        "kind": "fill",
+        "prompt": "I can't eat chili because my stomach doesn't like ___ food.",
+        "options": ["spicy", "to go", "order", "suggest"],
+        "answer": 0,
+        "explain": "'spicy food' nghĩa là đồ ăn cay, khớp với ngữ cảnh không ăn được ớt (chili)."
+      },
+      {
+        "id": "d15_q2",
+        "kind": "fill",
+        "prompt": "We are in a hurry, so let's order two sandwiches ___.",
+        "options": ["less sugar", "to go", "suggest", "spicy"],
+        "answer": 1,
+        "explain": "'order ... to go' nghĩa là gọi đồ mang đi thay vì ăn tại quán."
+      },
+      {
+        "id": "d15_q3",
+        "kind": "listen",
+        "audioText": "Could I have a peach tea with less sugar, please? I'll take it to go.",
+        "audio": "audio/d15_q3.mp3",
+        "prompt": "Nghe câu audio và chọn yêu cầu đúng của khách hàng:",
+        "options": [
+          "Khách gọi trà đào ít đường và mang đi.",
+          "Khách gọi cà phê đen và uống tại quán.",
+          "Khách nhờ nhân viên gợi ý món cay.",
+          "Khách muốn thêm đường vào trà."
+        ],
+        "answer": 0,
+        "explain": "Khách nói 'peach tea with less sugar' (trà đào ít đường) và 'take it to go' (mang đi)."
+      },
+      {
+        "id": "d15_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn gợi ý món nào ở đây?'",
+        "words": ["What", "dish", "do", "you", "suggest", "here?"],
+        "answerText": "What dish do you suggest here?",
+        "explain": "Cấu trúc câu hỏi: What + danh từ + do you suggest + nơi chốn?"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "phase": 1,
+    "week": 3,
+    "type": "daily",
+    "title": "Hỏi giá, thanh toán",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d16_v1",
+        "word": "price tag",
+        "ipa": "/ˈpraɪs tæɡ/",
+        "pos": "n",
+        "meaning": "nhãn giá, mác giá",
+        "collocation": "check the price tag",
+        "example": "There is no price tag on this backpack.",
+        "exampleVi": "Chiếc ba lô này không có nhãn giá.",
+        "audioWord": "audio/d16_v1_w.mp3",
+        "audioExample": "audio/d16_v1_e.mp3"
+      },
+      {
+        "id": "d16_v2",
+        "word": "discount",
+        "ipa": "/ˈdɪskaʊnt/",
+        "pos": "n",
+        "meaning": "giảm giá, chiết khấu",
+        "collocation": "get a 20% discount",
+        "example": "Students can get a 10% discount at this bookstore.",
+        "exampleVi": "Sinh viên có thể được giảm giá 10% tại hiệu sách này.",
+        "audioWord": "audio/d16_v2_w.mp3",
+        "audioExample": "audio/d16_v2_e.mp3"
+      },
+      {
+        "id": "d16_v3",
+        "word": "receipt",
+        "ipa": "/rɪˈsiːt/",
+        "pos": "n",
+        "meaning": "hóa đơn, biên lai",
+        "collocation": "keep the receipt",
+        "example": "Please keep your receipt in case you want to return the item.",
+        "exampleVi": "Vui lòng giữ lại hóa đơn phòng khi bạn muốn trả hàng.",
+        "audioWord": "audio/d16_v3_w.mp3",
+        "audioExample": "audio/d16_v3_e.mp3"
+      },
+      {
+        "id": "d16_v4",
+        "word": "pay by card",
+        "ipa": "/peɪ baɪ kɑːrd/",
+        "pos": "phr",
+        "meaning": "thanh toán bằng thẻ",
+        "collocation": "pay by card or cash",
+        "example": "I don't have enough cash, so I'll pay by card.",
+        "exampleVi": "Tôi không có đủ tiền mặt nên sẽ thanh toán bằng thẻ.",
+        "audioWord": "audio/d16_v4_w.mp3",
+        "audioExample": "audio/d16_v4_e.mp3"
+      },
+      {
+        "id": "d16_v5",
+        "word": "change",
+        "ipa": "/tʃeɪndʒ/",
+        "pos": "n",
+        "meaning": "tiền thừa, tiền thối lại",
+        "collocation": "here is your change",
+        "example": "Here is your receipt and two dollars in change.",
+        "exampleVi": "Đây là hóa đơn và hai đô la tiền thừa của bạn.",
+        "audioWord": "audio/d16_v5_w.mp3",
+        "audioExample": "audio/d16_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "How much is [món đồ]? Can I pay by [phương thức]?",
+      "usage": "Cặp câu hỏi cơ bản nhất khi mua sắm để hỏi giá tiền và xác nhận cách thanh toán (thẻ, tiền mặt, mã QR).",
+      "examples": [
+        {
+          "en": "How much is this T-shirt? Can I pay by card?",
+          "vi": "Chiếc áo thun này bao nhiêu tiền? Tôi có thể trả bằng thẻ không?",
+          "audio": "audio/d16_p1.mp3"
+        },
+        {
+          "en": "How much is the total after the discount? Can I pay by bank transfer?",
+          "vi": "Tổng tiền sau khi giảm giá là bao nhiêu? Tôi có thể chuyển khoản không?",
+          "audio": "audio/d16_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d16_q1",
+        "kind": "fill",
+        "prompt": "Excuse me, could you give me a ___ for my company expense?",
+        "options": ["change", "receipt", "discount", "price tag"],
+        "answer": 1,
+        "explain": "'receipt' nghĩa là hóa đơn/biên lai, dùng khi cần thanh toán chi phí công ty."
+      },
+      {
+        "id": "d16_q2",
+        "kind": "fill",
+        "prompt": "This jacket is on sale today with a 15% ___.",
+        "options": ["price tag", "change", "discount", "receipt"],
+        "answer": 2,
+        "explain": "'a 15% discount' nghĩa là giảm giá 15%."
+      },
+      {
+        "id": "d16_q3",
+        "kind": "listen",
+        "audioText": "Your total is twenty-five dollars. Do you want to pay by card or cash?",
+        "audio": "audio/d16_q3.mp3",
+        "prompt": "Nghe câu audio và chọn thông tin đúng:",
+        "options": [
+          "Tổng hóa đơn là 25 đô và cửa hàng nhận cả thẻ lẫn tiền mặt.",
+          "Tổng hóa đơn là 52 đô và chỉ nhận tiền mặt.",
+          "Cửa hàng đang giảm giá 25% cho khách trả thẻ.",
+          "Nhân viên đang trả lại 25 đô tiền thừa."
+        ],
+        "answer": 0,
+        "explain": "Nhân viên báo tổng tiền 'twenty-five dollars' (25 đô) và hỏi khách muốn trả bằng thẻ hay tiền mặt."
+      },
+      {
+        "id": "d16_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi có thể thanh toán bằng thẻ ở đây không?'",
+        "words": ["Can", "I", "pay", "by", "card", "here?"],
+        "answerText": "Can I pay by card here?",
+        "explain": "Câu hỏi xin phép/khả năng: Can I + pay by card + here?"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "phase": 1,
+    "week": 3,
+    "type": "daily",
+    "title": "Mua hàng online & giao nhận",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d17_v1",
+        "word": "in stock",
+        "ipa": "/ɪn stɑːk/",
+        "pos": "phr",
+        "meaning": "còn hàng trong kho",
+        "collocation": "back in stock",
+        "example": "Good news! The black sneakers are finally back in stock.",
+        "exampleVi": "Tin vui đây! Đôi giày thể thao màu đen cuối cùng đã có hàng lại.",
+        "audioWord": "audio/d17_v1_w.mp3",
+        "audioExample": "audio/d17_v1_e.mp3"
+      },
+      {
+        "id": "d17_v2",
+        "word": "shipping fee",
+        "ipa": "/ˈʃɪpɪŋ fiː/",
+        "pos": "n",
+        "meaning": "phí vận chuyển, phí ship",
+        "collocation": "free shipping fee",
+        "example": "If you spend over $30, there is no shipping fee.",
+        "exampleVi": "Nếu bạn mua trên 30 đô la thì sẽ không mất phí vận chuyển.",
+        "audioWord": "audio/d17_v2_w.mp3",
+        "audioExample": "audio/d17_v2_e.mp3"
+      },
+      {
+        "id": "d17_v3",
+        "word": "track",
+        "ipa": "/træk/",
+        "pos": "v",
+        "meaning": "theo dõi (hành trình đơn hàng)",
+        "collocation": "track my order",
+        "example": "You can track your order online using this code.",
+        "exampleVi": "Bạn có thể theo dõi đơn hàng trực tuyến bằng mã này.",
+        "audioWord": "audio/d17_v3_w.mp3",
+        "audioExample": "audio/d17_v3_e.mp3"
+      },
+      {
+        "id": "d17_v4",
+        "word": "deliver",
+        "ipa": "/dɪˈlɪvər/",
+        "pos": "v",
+        "meaning": "giao hàng",
+        "collocation": "deliver to my office",
+        "example": "Could you deliver the parcel to my office before 5 p.m.?",
+        "exampleVi": "Bạn có thể giao kiện hàng đến văn phòng tôi trước 5 giờ chiều không?",
+        "audioWord": "audio/d17_v4_w.mp3",
+        "audioExample": "audio/d17_v4_e.mp3"
+      },
+      {
+        "id": "d17_v5",
+        "word": "package",
+        "ipa": "/ˈpækɪdʒ/",
+        "pos": "n",
+        "meaning": "kiện hàng, gói hàng",
+        "collocation": "leave the package at reception",
+        "example": "Please leave the package at the front desk if I'm in a meeting.",
+        "exampleVi": "Nếu tôi đang họp thì hãy để gói hàng ở quầy lễ tân nhé.",
+        "audioWord": "audio/d17_v5_w.mp3",
+        "audioExample": "audio/d17_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Could you deliver [kiện hàng] to [địa chỉ] before [thời gian]?",
+      "usage": "Dùng để dặn người giao hàng hoặc nhắn shop về địa chỉ và khung giờ nhận hàng mong muốn.",
+      "examples": [
+        {
+          "en": "Could you deliver the package to my apartment before 7 p.m.?",
+          "vi": "Bạn có thể giao kiện hàng đến căn hộ của tôi trước 7 giờ tối không?",
+          "audio": "audio/d17_p1.mp3"
+        },
+        {
+          "en": "Could you deliver my order to the office lobby before noon?",
+          "vi": "Bạn có thể giao đơn hàng của tôi đến sảnh văn phòng trước buổi trưa không?",
+          "audio": "audio/d17_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d17_q1",
+        "kind": "fill",
+        "prompt": "I checked the app to ___ my delivery, and it is arriving today.",
+        "options": ["deliver", "track", "package", "in stock"],
+        "answer": 1,
+        "explain": "'track my delivery/order' nghĩa là theo dõi hành trình đơn hàng."
+      },
+      {
+        "id": "d17_q2",
+        "kind": "fill",
+        "prompt": "Is the wireless mouse still ___? I want to buy two of them.",
+        "options": ["shipping fee", "package", "in stock", "track"],
+        "answer": 2,
+        "explain": "'still in stock' nghĩa là vẫn còn hàng trong kho."
+      },
+      {
+        "id": "d17_q3",
+        "kind": "listen",
+        "audioText": "Hello, I have a package for you. Can I leave it with the security guard?",
+        "audio": "audio/d17_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Shipper báo có kiện hàng và hỏi để lại chỗ bảo vệ được không.",
+          "Shipper báo đơn hàng bị hết hàng trong kho.",
+          "Shipper hỏi khách muốn trả phí vận chuyển bằng thẻ không.",
+          "Shipper hẹn giao kiện hàng vào sáng mai."
+        ],
+        "answer": 0,
+        "explain": "'have a package for you' (có kiện hàng cho bạn) và 'leave it with the security guard' (để lại chỗ bảo vệ)."
+      },
+      {
+        "id": "d17_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Phí vận chuyển đến nhà tôi là bao nhiêu?'",
+        "words": ["How", "much", "is", "the", "shipping", "fee?"],
+        "answerText": "How much is the shipping fee?",
+        "explain": "Cấu trúc hỏi giá/phí: How much is + the shipping fee?"
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "phase": 1,
+    "week": 3,
+    "type": "daily",
+    "title": "So sánh chất lượng, lựa chọn",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d18_v1",
+        "word": "affordable",
+        "ipa": "/əˈfɔːrdəbl/",
+        "pos": "adj",
+        "meaning": "giá cả phải chăng, hợp túi tiền",
+        "collocation": "an affordable option",
+        "example": "This brand makes affordable laptops for students.",
+        "exampleVi": "Hãng này sản xuất các dòng máy tính xách tay giá phải chăng cho sinh viên.",
+        "audioWord": "audio/d18_v1_w.mp3",
+        "audioExample": "audio/d18_v1_e.mp3"
+      },
+      {
+        "id": "d18_v2",
+        "word": "durable",
+        "ipa": "/ˈdʊrəbl/",
+        "pos": "adj",
+        "meaning": "bền, dùng được lâu",
+        "collocation": "durable material",
+        "example": "I want a durable backpack that lasts for years.",
+        "exampleVi": "Tôi muốn một chiếc ba lô bền, dùng được nhiều năm.",
+        "audioWord": "audio/d18_v2_w.mp3",
+        "audioExample": "audio/d18_v2_e.mp3"
+      },
+      {
+        "id": "d18_v3",
+        "word": "worth it",
+        "ipa": "/wɜːrθ ɪt/",
+        "pos": "phr",
+        "meaning": "đáng tiền, xứng đáng",
+        "collocation": "totally worth it",
+        "example": "The headphones are a bit expensive, but the sound quality is worth it.",
+        "exampleVi": "Chiếc tai nghe hơi đắt một chút, nhưng chất lượng âm thanh rất đáng tiền.",
+        "audioWord": "audio/d18_v3_w.mp3",
+        "audioExample": "audio/d18_v3_e.mp3"
+      },
+      {
+        "id": "d18_v4",
+        "word": "compare",
+        "ipa": "/kəmˈper/",
+        "pos": "v",
+        "meaning": "so sánh",
+        "collocation": "compare two models",
+        "example": "Always compare reviews before buying electronics online.",
+        "exampleVi": "Hãy luôn so sánh các đánh giá trước khi mua đồ điện tử trực tuyến.",
+        "audioWord": "audio/d18_v4_w.mp3",
+        "audioExample": "audio/d18_v4_e.mp3"
+      },
+      {
+        "id": "d18_v5",
+        "word": "prefer",
+        "ipa": "/prɪˈfɜːr/",
+        "pos": "v",
+        "meaning": "thích hơn, ưu tiên hơn",
+        "collocation": "prefer A to B",
+        "example": "I prefer cotton shirts to polyester ones in hot weather.",
+        "exampleVi": "Tôi thích áo cotton hơn áo polyester vào mùa nóng.",
+        "audioWord": "audio/d18_v5_w.mp3",
+        "audioExample": "audio/d18_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "[Món A] is [tính từ so sánh hơn] than [Món B], so I prefer [lựa chọn].",
+      "usage": "Dùng để so sánh hai sản phẩm về giá hoặc chất lượng rồi chốt lựa chọn của mình thật rõ ràng.",
+      "examples": [
+        {
+          "en": "This leather bag is more durable than the plastic one, so I prefer it.",
+          "vi": "Chiếc túi da này bền hơn chiếc túi nhựa nên tôi chọn nó.",
+          "audio": "audio/d18_p1.mp3"
+        },
+        {
+          "en": "The second phone is more affordable than the newest model, so I prefer the second one.",
+          "vi": "Chiếc điện thoại thứ hai có giá phải chăng hơn mẫu mới nhất nên tôi ưu tiên chiếc thứ hai.",
+          "audio": "audio/d18_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d18_q1",
+        "kind": "fill",
+        "prompt": "This jacket costs a little more, but it's very ___ and keeps you warm.",
+        "options": ["compare", "durable", "prefer", "worth it"],
+        "answer": 1,
+        "explain": "'durable' là tính từ đứng sau 'very', nghĩa là bền bỉ."
+      },
+      {
+        "id": "d18_q2",
+        "kind": "fill",
+        "prompt": "The hotel was slightly pricey, yet the view made it totally ___.",
+        "options": ["worth it", "compare", "prefer", "durable"],
+        "answer": 0,
+        "explain": "'totally worth it' nghĩa là hoàn toàn đáng tiền / xứng đáng."
+      },
+      {
+        "id": "d18_q3",
+        "kind": "listen",
+        "audioText": "I compared both chairs, and I prefer the gray one because it's more affordable.",
+        "audio": "audio/d18_q3.mp3",
+        "prompt": "Nghe câu audio và chọn lý do người nói chọn chiếc ghế màu xám:",
+        "options": [
+          "Vì nó có giá cả phải chăng hơn.",
+          "Vì nó có nhiều màu sắc đẹp hơn.",
+          "Vì cửa hàng đang miễn phí vận chuyển.",
+          "Vì chiếc kia đã hết hàng."
+        ],
+        "answer": 0,
+        "explain": "'more affordable' nghĩa là giá cả phải chăng hơn."
+      },
+      {
+        "id": "d18_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi thích mua sắm ở các cửa hàng địa phương hơn.'",
+        "words": ["I", "prefer", "shopping", "at", "local", "stores."],
+        "answerText": "I prefer shopping at local stores.",
+        "explain": "Cấu trúc: Subject + prefer + V-ing + cụm giới từ."
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "phase": 1,
+    "week": 3,
+    "type": "daily",
+    "title": "Đổi trả & góp ý lịch sự",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d19_v1",
+        "word": "refund",
+        "ipa": "/ˈriːfʌnd/",
+        "pos": "n",
+        "meaning": "tiền hoàn lại",
+        "collocation": "get a full refund",
+        "example": "Since the item is out of stock, I'd like to ask for a full refund.",
+        "exampleVi": "Vì sản phẩm đã hết hàng nên tôi muốn yêu cầu hoàn tiền đầy đủ.",
+        "audioWord": "audio/d19_v1_w.mp3",
+        "audioExample": "audio/d19_v1_e.mp3"
+      },
+      {
+        "id": "d19_v2",
+        "word": "exchange",
+        "ipa": "/ɪksˈtʃeɪndʒ/",
+        "pos": "v",
+        "meaning": "đổi (sang sản phẩm/cỡ khác)",
+        "collocation": "exchange for a larger size",
+        "example": "Can I exchange these shoes for a bigger size?",
+        "exampleVi": "Tôi có thể đổi đôi giày này sang cỡ lớn hơn được không?",
+        "audioWord": "audio/d19_v2_w.mp3",
+        "audioExample": "audio/d19_v2_e.mp3"
+      },
+      {
+        "id": "d19_v3",
+        "word": "damaged",
+        "ipa": "/ˈdæmɪdʒd/",
+        "pos": "adj",
+        "meaning": "bị hỏng, bị hư hại",
+        "collocation": "arrive damaged",
+        "example": "The glass mug arrived damaged in the box.",
+        "exampleVi": "Chiếc cốc thủy tinh bị vỡ hỏng khi giao tới trong hộp.",
+        "audioWord": "audio/d19_v3_w.mp3",
+        "audioExample": "audio/d19_v3_e.mp3"
+      },
+      {
+        "id": "d19_v4",
+        "word": "wrong size",
+        "ipa": "/rɔːŋ saɪz/",
+        "pos": "phr",
+        "meaning": "sai kích cỡ",
+        "collocation": "send the wrong size",
+        "example": "I ordered medium, but the shop sent me the wrong size.",
+        "exampleVi": "Tôi đặt cỡ M nhưng cửa hàng gửi nhầm kích cỡ cho tôi.",
+        "audioWord": "audio/d19_v4_w.mp3",
+        "audioExample": "audio/d19_v4_e.mp3"
+      },
+      {
+        "id": "d19_v5",
+        "word": "politely",
+        "ipa": "/pəˈlaɪtli/",
+        "pos": "adv",
+        "meaning": "một cách lịch sự",
+        "collocation": "explain politely",
+        "example": "When there is a problem, it helps to explain it politely.",
+        "exampleVi": "Khi có vấn đề xảy ra, giải thích một cách lịch sự sẽ giúp xử lý dễ hơn.",
+        "audioWord": "audio/d19_v5_w.mp3",
+        "audioExample": "audio/d19_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Excuse me, I'd like to [exchange/return] this [món đồ] because [lý do].",
+      "usage": "Mẫu câu chuẩn mực, lịch sự khi cần đổi trả hàng tại quầy hoặc nhắn tin cho bộ phận chăm sóc khách hàng.",
+      "examples": [
+        {
+          "en": "Excuse me, I'd like to exchange this shirt because it's the wrong size.",
+          "vi": "Xin lỗi, tôi muốn đổi chiếc áo này vì bị nhầm kích cỡ.",
+          "audio": "audio/d19_p1.mp3"
+        },
+        {
+          "en": "Excuse me, I'd like to return this lamp because the box arrived damaged.",
+          "vi": "Xin lỗi, tôi muốn trả chiếc đèn này vì hộp bị hư hại khi giao tới.",
+          "audio": "audio/d19_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d19_q1",
+        "kind": "fill",
+        "prompt": "The screen was cracked when I opened the box, so the tablet was ___.",
+        "options": ["politely", "damaged", "exchange", "refund"],
+        "answer": 1,
+        "explain": "'damaged' là tính từ nghĩa là bị hỏng / hư hại."
+      },
+      {
+        "id": "d19_q2",
+        "kind": "fill",
+        "prompt": "If the jacket doesn't fit, you can ___ it within seven days.",
+        "options": ["exchange", "damaged", "wrong size", "politely"],
+        "answer": 0,
+        "explain": "Sau 'can' cần động từ nguyên mẫu: 'exchange it' (đổi nó)."
+      },
+      {
+        "id": "d19_q3",
+        "kind": "listen",
+        "audioText": "I'm sorry about that. Please show me your receipt, and I'll process a full refund.",
+        "audio": "audio/d19_q3.mp3",
+        "prompt": "Nghe câu audio và chọn hướng xử lý của nhân viên:",
+        "options": [
+          "Nhân viên xin xem hóa đơn để hoàn lại toàn bộ tiền.",
+          "Nhân viên từ chối đổi trả vì đã quá hạn.",
+          "Nhân viên đề nghị đổi sang kích cỡ lớn hơn.",
+          "Nhân viên yêu cầu khách trả thêm phí vận chuyển."
+        ],
+        "answer": 0,
+        "explain": "'show me your receipt' (cho xem hóa đơn) và 'process a full refund' (xử lý hoàn tiền đầy đủ)."
+      },
+      {
+        "id": "d19_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi muốn yêu cầu hoàn tiền.'",
+        "words": ["I'd", "like", "to", "ask", "for", "a", "refund."],
+        "answerText": "I'd like to ask for a refund.",
+        "explain": "Cụm cố định: I'd like to + ask for a refund (yêu cầu hoàn tiền)."
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "phase": 1,
+    "week": 3,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 3: Mua hàng & xử lý đơn",
+    "topic": "Ăn uống, Mua sắm & Chi tiêu",
+    "estimatedMinutes": 9,
+    "reviewDays": [15, 16, 17, 18, 19],
+    "dialogue": {
+      "title": "Exchanging an Online Order",
+      "context": "Linh mang đơn hàng mua online ra cửa hàng để đổi kích cỡ và hỏi thêm thông tin thanh toán.",
+      "lines": [
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Excuse me, I ordered these shoes online, but the package had the wrong size.",
+          "vi": "Xin lỗi, tôi đặt đôi giày này online nhưng kiện hàng lại gửi nhầm cỡ.",
+          "audio": "audio/d20_l1.mp3"
+        },
+        {
+          "speaker": "Staff",
+          "voice": "male",
+          "en": "I'm sorry about that. Do you have your receipt with you?",
+          "vi": "Tôi rất xin lỗi về việc này. Bạn có mang theo hóa đơn không?",
+          "audio": "audio/d20_l2.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Yes, here it is. Can I exchange them for size 38?",
+          "vi": "Có, đây ạ. Tôi có thể đổi sang cỡ 38 được không?",
+          "audio": "audio/d20_l3.mp3"
+        },
+        {
+          "speaker": "Staff",
+          "voice": "male",
+          "en": "Let me check. Yes, size 38 is in stock right now.",
+          "vi": "Để tôi kiểm tra nhé. Có ạ, cỡ 38 hiện đang còn hàng.",
+          "audio": "audio/d20_l4.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Great! Is the leather pair more durable than this one?",
+          "vi": "Tuyệt quá! Đôi da có bền hơn đôi này không?",
+          "audio": "audio/d20_l5.mp3"
+        },
+        {
+          "speaker": "Staff",
+          "voice": "male",
+          "en": "Yes, it's ten dollars more, but totally worth it.",
+          "vi": "Đúng rồi, nó đắt hơn 10 đô nhưng hoàn toàn đáng tiền.",
+          "audio": "audio/d20_l6.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "I'll take the leather pair. Can I pay the difference by card?",
+          "vi": "Tôi sẽ lấy đôi da. Tôi có thể trả phần chênh lệch bằng thẻ không?",
+          "audio": "audio/d20_l7.mp3"
+        },
+        {
+          "speaker": "Staff",
+          "voice": "male",
+          "en": "Sure, and there is no extra shipping fee today.",
+          "vi": "Được chứ ạ, và hôm nay không mất thêm phí vận chuyển đâu.",
+          "audio": "audio/d20_l8.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d20_q1",
+        "kind": "fill",
+        "prompt": "Could I have an iced latte with ___, please? I don't like sweet drinks.",
+        "options": ["less sugar", "spicy", "price tag", "in stock"],
+        "answer": 0,
+        "explain": "Không thích đồ uống ngọt nên chọn 'less sugar' (ít đường)."
+      },
+      {
+        "id": "d20_q2",
+        "kind": "fill",
+        "prompt": "You can ___ your order on our website after we ship it.",
+        "options": ["recommend", "track", "refund", "prefer"],
+        "answer": 1,
+        "explain": "'track your order' nghĩa là theo dõi hành trình đơn hàng."
+      },
+      {
+        "id": "d20_q3",
+        "kind": "fill",
+        "prompt": "Always check the ___ before you bring an item to the counter.",
+        "options": ["takeaway", "price tag", "change", "shipping fee"],
+        "answer": 1,
+        "explain": "'check the price tag' nghĩa là kiểm tra nhãn giá."
+      },
+      {
+        "id": "d20_q4",
+        "kind": "fill",
+        "prompt": "This brand is very ___, so even students can buy it easily.",
+        "options": ["damaged", "spicy", "affordable", "politely"],
+        "answer": 2,
+        "explain": "'affordable' nghĩa là giá cả phải chăng, phù hợp với sinh viên."
+      },
+      {
+        "id": "d20_q5",
+        "kind": "fill",
+        "prompt": "The ceramic bowl arrived ___, so the seller sent me a new one.",
+        "options": ["damaged", "durable", "in stock", "worth it"],
+        "answer": 0,
+        "explain": "'arrived damaged' nghĩa là bị vỡ/hư hại khi giao tới."
+      },
+      {
+        "id": "d20_q6",
+        "kind": "fill",
+        "prompt": "I ___ ordering lunch to go when I have a lot of work at the office.",
+        "options": ["compare", "prefer", "exchange", "deliver"],
+        "answer": 1,
+        "explain": "'prefer + V-ing' dùng để nói thích làm việc gì hơn."
+      },
+      {
+        "id": "d20_q7",
+        "kind": "listen",
+        "audioText": "If you buy two shirts today, you'll get a twenty percent discount and free shipping.",
+        "audio": "audio/d20_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ưu đãi khách nhận được khi mua 2 áo:",
+        "options": [
+          "Giảm giá 20% và miễn phí vận chuyển.",
+          "Tặng thêm 1 áo và hoàn tiền 20%.",
+          "Giảm giá 12% nếu thanh toán bằng thẻ.",
+          "Được đổi cỡ miễn phí trong 20 ngày."
+        ],
+        "answer": 0,
+        "explain": "'a twenty percent discount' (giảm giá 20%) và 'free shipping' (miễn phí vận chuyển)."
+      },
+      {
+        "id": "d20_q8",
+        "kind": "listen",
+        "audioText": "Excuse me, could you suggest a dish that isn't too spicy?",
+        "audio": "audio/d20_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Khách nhờ gợi ý một món không quá cay.",
+          "Khách muốn đổi sang món cay hơn.",
+          "Khách hỏi hóa đơn cho bữa trưa mang đi.",
+          "Khách phàn nàn đồ ăn bị giao muộn."
+        ],
+        "answer": 0,
+        "explain": "'suggest a dish that isn't too spicy' nghĩa là gợi ý món không quá cay."
+      },
+      {
+        "id": "d20_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn có thể giao kiện hàng trước 5 giờ chiều không?'",
+        "words": ["Could", "you", "deliver", "the", "package", "before", "5", "p.m.?"],
+        "answerText": "Could you deliver the package before 5 p.m.?",
+        "explain": "Cấu trúc yêu cầu lịch sự: Could you deliver + kiện hàng + before + giờ?"
+      },
+      {
+        "id": "d20_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chiếc túi này bền hơn chiếc kia.'",
+        "words": ["This", "bag", "is", "more", "durable", "than", "that", "one."],
+        "answerText": "This bag is more durable than that one.",
+        "explain": "So sánh hơn với tính từ dài: more + durable + than."
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "phase": 1,
+    "week": 3,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 3",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã chinh phục xong Tuần 3 với các tình huống ăn uống, mua sắm và đổi trả cực thực tế. Hôm nay hãy ôn nhanh vài thẻ SRS hoặc học bù bài còn thiếu để giữ vững chuỗi học nhé.",
+    "tip": "Mẹo: Lần tới khi gọi đồ uống hoặc đặt hàng online, hãy thử nhẩm lại câu yêu cầu bằng tiếng Anh (như 'with less sugar' hay 'track my order') để phản xạ tự nhiên hơn.",
+    "weekDays": [15, 16, 17, 18, 19, 20]
+  },
+  {
+    "day": 22,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Mô tả đầu việc hằng ngày",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d22_v1",
+        "word": "handle",
+        "ipa": "/ˈhændl/",
+        "pos": "v",
+        "meaning": "xử lý, đảm nhận",
+        "collocation": "handle customer requests",
+        "example": "I handle customer emails every morning at 9 a.m.",
+        "exampleVi": "Tôi xử lý email của khách hàng mỗi sáng lúc 9 giờ.",
+        "audioWord": "audio/d22_v1_w.mp3",
+        "audioExample": "audio/d22_v1_e.mp3"
+      },
+      {
+        "id": "d22_v2",
+        "word": "daily task",
+        "ipa": "/ˈdeɪli tæsk/",
+        "pos": "n",
+        "meaning": "đầu việc hằng ngày",
+        "collocation": "list my daily tasks",
+        "example": "I write down my daily tasks before opening my laptop.",
+        "exampleVi": "Tôi viết ra các đầu việc hằng ngày trước khi mở máy tính.",
+        "audioWord": "audio/d22_v2_w.mp3",
+        "audioExample": "audio/d22_v2_e.mp3"
+      },
+      {
+        "id": "d22_v3",
+        "word": "check emails",
+        "ipa": "/tʃek ˈiːmeɪlz/",
+        "pos": "phr",
+        "meaning": "kiểm tra email",
+        "collocation": "check emails first thing",
+        "example": "I check emails first thing in the morning to see urgent messages.",
+        "exampleVi": "Tôi kiểm tra email ngay đầu giờ sáng để xem các tin nhắn gấp.",
+        "audioWord": "audio/d22_v3_w.mp3",
+        "audioExample": "audio/d22_v3_e.mp3"
+      },
+      {
+        "id": "d22_v4",
+        "word": "attend",
+        "ipa": "/əˈtend/",
+        "pos": "v",
+        "meaning": "tham dự (cuộc họp, sự kiện)",
+        "collocation": "attend a team meeting",
+        "example": "Our team attends a short meeting every Monday.",
+        "exampleVi": "Nhóm chúng tôi tham dự một cuộc họp ngắn vào mỗi thứ Hai.",
+        "audioWord": "audio/d22_v4_w.mp3",
+        "audioExample": "audio/d22_v4_e.mp3"
+      },
+      {
+        "id": "d22_v5",
+        "word": "prepare",
+        "ipa": "/prɪˈper/",
+        "pos": "v",
+        "meaning": "chuẩn bị",
+        "collocation": "prepare a weekly report",
+        "example": "On Fridays, I prepare a short report for my manager.",
+        "exampleVi": "Vào các ngày thứ Sáu, tôi chuẩn bị một báo cáo ngắn cho quản lý.",
+        "audioWord": "audio/d22_v5_w.mp3",
+        "audioExample": "audio/d22_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "My main job is to [động từ nguyên mẫu + đầu việc].",
+      "usage": "Dùng để mô tả ngắn gọn, rõ ràng nhiệm vụ chính của bạn nơi công sở khi trao đổi với đồng nghiệp mới hoặc khách hàng.",
+      "examples": [
+        {
+          "en": "My main job is to handle client questions and update the schedule.",
+          "vi": "Công việc chính của tôi là xử lý câu hỏi của khách hàng và cập nhật lịch trình.",
+          "audio": "audio/d22_p1.mp3"
+        },
+        {
+          "en": "My main job is to prepare weekly reports for the sales team.",
+          "vi": "Công việc chính của tôi là chuẩn bị báo cáo tuần cho đội kinh doanh.",
+          "audio": "audio/d22_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d22_q1",
+        "kind": "fill",
+        "prompt": "Every Tuesday at 10 a.m., I ___ an online meeting with our clients.",
+        "options": ["prepare", "attend", "daily task", "check emails"],
+        "answer": 1,
+        "explain": "'attend a meeting' là cụm từ chuẩn mang nghĩa tham dự cuộc họp."
+      },
+      {
+        "id": "d22_q2",
+        "kind": "fill",
+        "prompt": "Can you ___ the presentation slides before tomorrow afternoon?",
+        "options": ["prepare", "attend", "daily task", "check emails"],
+        "answer": 0,
+        "explain": "'prepare the slides' nghĩa là chuẩn bị bài trình chiếu."
+      },
+      {
+        "id": "d22_q3",
+        "kind": "listen",
+        "audioText": "My main job is to handle support tickets and prepare a daily summary.",
+        "audio": "audio/d22_q3.mp3",
+        "prompt": "Nghe câu audio và chọn công việc chính của người nói:",
+        "options": [
+          "Xử lý yêu cầu hỗ trợ và chuẩn bị bản tóm tắt hằng ngày.",
+          "Tham dự họp với khách hàng cả ngày.",
+          "Kiểm tra hóa đơn và giao kiện hàng.",
+          "Tuyển dụng nhân sự mới cho công ty."
+        ],
+        "answer": 0,
+        "explain": "'handle support tickets' (xử lý yêu cầu hỗ trợ) và 'prepare a daily summary' (chuẩn bị bản tóm tắt hằng ngày)."
+      },
+      {
+        "id": "d22_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Công việc chính của tôi là xử lý đơn hàng của khách.'",
+        "words": ["My", "main", "job", "is", "to", "handle", "client", "orders."],
+        "answerText": "My main job is to handle client orders.",
+        "explain": "Cấu trúc chuẩn: My main job is to + động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Nhờ hỗ trợ & phản hồi",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d23_v1",
+        "word": "give someone a hand",
+        "ipa": "/ɡɪv ˈsʌmwʌn ə hænd/",
+        "pos": "phr",
+        "meaning": "giúp ai đó một tay",
+        "collocation": "give me a hand with",
+        "example": "Could you give me a hand with this spreadsheet?",
+        "exampleVi": "Bạn có thể giúp tôi một tay với bảng tính này không?",
+        "audioWord": "audio/d23_v1_w.mp3",
+        "audioExample": "audio/d23_v1_e.mp3"
+      },
+      {
+        "id": "d23_v2",
+        "word": "support",
+        "ipa": "/səˈpɔːrt/",
+        "pos": "n",
+        "meaning": "sự hỗ trợ, trợ giúp",
+        "collocation": "quick support",
+        "example": "Thank you so much for your quick support with the client file.",
+        "exampleVi": "Cảm ơn bạn rất nhiều vì sự hỗ trợ nhanh chóng với tệp khách hàng.",
+        "audioWord": "audio/d23_v2_w.mp3",
+        "audioExample": "audio/d23_v2_e.mp3"
+      },
+      {
+        "id": "d23_v3",
+        "word": "sure thing",
+        "ipa": "/ʃʊr θɪŋ/",
+        "pos": "phr",
+        "meaning": "chắc chắn rồi, được thôi (cách đáp thân thiện)",
+        "collocation": "Sure thing, happy to help!",
+        "example": "Sure thing! Send me the file and I'll look at it now.",
+        "exampleVi": "Chắc chắn rồi! Gửi tệp cho tôi đi, tôi xem ngay đây.",
+        "audioWord": "audio/d23_v3_w.mp3",
+        "audioExample": "audio/d23_v3_e.mp3"
+      },
+      {
+        "id": "d23_v4",
+        "word": "favor",
+        "ipa": "/ˈfeɪvər/",
+        "pos": "n",
+        "meaning": "sự giúp đỡ, việc nhờ vả",
+        "collocation": "ask a quick favor",
+        "example": "Hey Lan, could I ask you a quick favor?",
+        "exampleVi": "Lan ơi, mình nhờ bạn một việc nhỏ được không?",
+        "audioWord": "audio/d23_v4_w.mp3",
+        "audioExample": "audio/d23_v4_e.mp3"
+      },
+      {
+        "id": "d23_v5",
+        "word": "helpful",
+        "ipa": "/ˈhelpfl/",
+        "pos": "adj",
+        "meaning": "hữu ích, nhiệt tình giúp đỡ",
+        "collocation": "really helpful",
+        "example": "Your feedback on my slides was really helpful.",
+        "exampleVi": "Góp ý của bạn về bài trình chiếu của tôi thực sự rất hữu ích.",
+        "audioWord": "audio/d23_v5_w.mp3",
+        "audioExample": "audio/d23_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Could you give me a hand with [đầu việc] when you're free?",
+      "usage": "Cách nhờ đồng nghiệp hỗ trợ rất lịch sự, tôn trọng thời gian của đối phương mà không tạo cảm giác ép buộc.",
+      "examples": [
+        {
+          "en": "Could you give me a hand with the monthly report when you're free?",
+          "vi": "Khi nào rảnh bạn giúp tôi một tay với báo cáo tháng được không?",
+          "audio": "audio/d23_p1.mp3"
+        },
+        {
+          "en": "Could you give me a hand with setting up the projector when you're free?",
+          "vi": "Khi nào rảnh bạn giúp tôi lắp máy chiếu một tay nhé?",
+          "audio": "audio/d23_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d23_q1",
+        "kind": "fill",
+        "prompt": "Thank you for your quick ___ on this urgent task!",
+        "options": ["helpful", "support", "sure thing", "give someone a hand"],
+        "answer": 1,
+        "explain": "Sau tính từ 'quick' cần danh từ: 'quick support' (sự hỗ trợ nhanh chóng)."
+      },
+      {
+        "id": "d23_q2",
+        "kind": "fill",
+        "prompt": "Thanks for checking my slides. Your notes were really ___!",
+        "options": ["support", "favor", "helpful", "sure thing"],
+        "answer": 2,
+        "explain": "Sau 'were really' cần tính từ: 'really helpful' (thực sự hữu ích)."
+      },
+      {
+        "id": "d23_q3",
+        "kind": "listen",
+        "audioText": "Sure thing! I'm free right now, so let's look at the file together.",
+        "audio": "audio/d23_q3.mp3",
+        "prompt": "Nghe câu audio và chọn phản hồi đúng của đồng nghiệp:",
+        "options": [
+          "Đồng nghiệp đồng ý giúp ngay vì hiện đang rảnh.",
+          "Đồng nghiệp bận họp nên hẹn sang ngày mai.",
+          "Đồng nghiệp chưa nhận được tệp tin.",
+          "Đồng nghiệp nhờ người khác làm thay."
+        ],
+        "answer": 0,
+        "explain": "'Sure thing' (chắc chắn rồi) và 'free right now' (hiện đang rảnh)."
+      },
+      {
+        "id": "d23_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi có thể nhờ bạn một việc nhỏ không?'",
+        "words": ["Could", "I", "ask", "you", "a", "quick", "favor?"],
+        "answerText": "Could I ask you a quick favor?",
+        "explain": "Cụm giao tiếp rất tự nhiên: Could I ask you a quick favor?"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Hỏi rõ yêu cầu, xác nhận lại",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d24_v1",
+        "word": "double-check",
+        "ipa": "/ˌdʌbl ˈtʃek/",
+        "pos": "v",
+        "meaning": "kiểm tra lại lần nữa cho chắc",
+        "collocation": "double-check the numbers",
+        "example": "Let me double-check the final numbers before sending the email.",
+        "exampleVi": "Để tôi kiểm tra lại số liệu cuối cùng trước khi gửi email nhé.",
+        "audioWord": "audio/d24_v1_w.mp3",
+        "audioExample": "audio/d24_v1_e.mp3"
+      },
+      {
+        "id": "d24_v2",
+        "word": "instruction",
+        "ipa": "/ɪnˈstrʌkʃn/",
+        "pos": "n",
+        "meaning": "hướng dẫn, yêu cầu công việc",
+        "collocation": "clear instructions",
+        "example": "Thanks for the clear instructions; I know what to do now.",
+        "exampleVi": "Cảm ơn hướng dẫn rõ ràng của bạn; giờ tôi biết phải làm gì rồi.",
+        "audioWord": "audio/d24_v2_w.mp3",
+        "audioExample": "audio/d24_v2_e.mp3"
+      },
+      {
+        "id": "d24_v3",
+        "word": "due date",
+        "ipa": "/ˈduː deɪt/",
+        "pos": "n",
+        "meaning": "ngày đến hạn, hạn nộp",
+        "collocation": "check the due date",
+        "example": "When is the exact due date for this design task?",
+        "exampleVi": "Ngày đến hạn chính xác cho đầu việc thiết kế này là khi nào?",
+        "audioWord": "audio/d24_v3_w.mp3",
+        "audioExample": "audio/d24_v3_e.mp3"
+      },
+      {
+        "id": "d24_v4",
+        "word": "make sure",
+        "ipa": "/meɪk ʃʊr/",
+        "pos": "phr",
+        "meaning": "đảm bảo, kiểm tra chắc chắn",
+        "collocation": "make sure I understood",
+        "example": "I want to make sure I understood all your notes.",
+        "exampleVi": "Tôi muốn đảm bảo rằng mình đã hiểu hết các ghi chú của bạn.",
+        "audioWord": "audio/d24_v4_w.mp3",
+        "audioExample": "audio/d24_v4_e.mp3"
+      },
+      {
+        "id": "d24_v5",
+        "word": "detail",
+        "ipa": "/ˈdiːteɪl/",
+        "pos": "n",
+        "meaning": "chi tiết",
+        "collocation": "check every detail",
+        "example": "Let's check every detail carefully before printing the file.",
+        "exampleVi": "Hãy kiểm tra kỹ từng chi tiết trước khi in tệp nhé.",
+        "audioWord": "audio/d24_v5_w.mp3",
+        "audioExample": "audio/d24_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Just to double-check, do you want me to [hành động] by [thời hạn]?",
+      "usage": "Câu vàng giúp bạn xác nhận lại yêu cầu và hạn nộp trước khi bắt tay vào làm, tránh hiểu nhầm tốn công sức.",
+      "examples": [
+        {
+          "en": "Just to double-check, do you want me to send the draft by 4 p.m. today?",
+          "vi": "Kiểm tra lại chút nhé, bạn muốn tôi gửi bản nháp trước 4 giờ chiều hôm nay đúng không?",
+          "audio": "audio/d24_p1.mp3"
+        },
+        {
+          "en": "Just to double-check, do you want me to include last month's numbers by Friday?",
+          "vi": "Kiểm tra lại nhé, bạn muốn tôi đưa thêm số liệu tháng trước xong trước thứ Sáu phải không?",
+          "audio": "audio/d24_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d24_q1",
+        "kind": "fill",
+        "prompt": "Before we send the file, could you ___ the client's email address?",
+        "options": ["due date", "double-check", "detail", "instruction"],
+        "answer": 1,
+        "explain": "Sau 'could you' cần động từ nguyên mẫu: 'double-check' (kiểm tra lại lần nữa)."
+      },
+      {
+        "id": "d24_q2",
+        "kind": "fill",
+        "prompt": "We have to finish the slides by Thursday because that's the ___.",
+        "options": ["instruction", "double-check", "due date", "make sure"],
+        "answer": 2,
+        "explain": "'due date' nghĩa là ngày đến hạn / hạn nộp."
+      },
+      {
+        "id": "d24_q3",
+        "kind": "listen",
+        "audioText": "Just to make sure, should I email the final version to the whole team or just you?",
+        "audio": "audio/d24_q3.mp3",
+        "prompt": "Nghe câu audio và chọn điều người nói đang hỏi xác nhận:",
+        "options": [
+          "Nên gửi bản cuối cho cả nhóm hay chỉ gửi riêng cho người nghe.",
+          "Hạn nộp của bản cuối là thứ Năm hay thứ Sáu.",
+          "Có cần họp trực tuyến để xem hướng dẫn không.",
+          "Có cần chuẩn bị thêm bản thuyết trình tiếng Anh không."
+        ],
+        "answer": 0,
+        "explain": "'email the final version to the whole team or just you' (gửi bản cuối cho cả nhóm hay chỉ mình bạn)."
+      },
+      {
+        "id": "d24_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Kiểm tra lại nhé, ngày đến hạn là thứ Sáu đúng không?'",
+        "words": ["Just", "to", "double-check,", "is", "the", "due", "date", "on", "Friday?"],
+        "answerText": "Just to double-check, is the due date on Friday?",
+        "explain": "Mở đầu bằng 'Just to double-check,' rồi đặt câu hỏi xác nhận với 'is'."
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Báo cáo tiến độ ngắn",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d25_v1",
+        "word": "progress",
+        "ipa": "/ˈprɑːɡres/",
+        "pos": "n",
+        "meaning": "tiến độ, sự tiến triển",
+        "collocation": "make good progress",
+        "example": "We are making good progress on the new landing page.",
+        "exampleVi": "Chúng tôi đang có tiến độ tốt với trang đích mới.",
+        "audioWord": "audio/d25_v1_w.mp3",
+        "audioExample": "audio/d25_v1_e.mp3"
+      },
+      {
+        "id": "d25_v2",
+        "word": "on track",
+        "ipa": "/ɑːn træk/",
+        "pos": "phr",
+        "meaning": "đúng tiến độ, theo đúng kế hoạch",
+        "collocation": "stay on track",
+        "example": "Everything is on track for Monday's launch.",
+        "exampleVi": "Mọi thứ đều đang đúng tiến độ cho buổi ra mắt vào thứ Hai.",
+        "audioWord": "audio/d25_v2_w.mp3",
+        "audioExample": "audio/d25_v2_e.mp3"
+      },
+      {
+        "id": "d25_v3",
+        "word": "almost done",
+        "ipa": "/ˈɔːlmoʊst dʌn/",
+        "pos": "phr",
+        "meaning": "gần xong rồi",
+        "collocation": "almost done with",
+        "example": "I'm almost done with the budget table; I just need ten more minutes.",
+        "exampleVi": "Tôi gần xong bảng ngân sách rồi, chỉ cần thêm 10 phút nữa thôi.",
+        "audioWord": "audio/d25_v3_w.mp3",
+        "audioExample": "audio/d25_v3_e.mp3"
+      },
+      {
+        "id": "d25_v4",
+        "word": "update",
+        "ipa": "/ˈʌpdeɪt/",
+        "pos": "n",
+        "meaning": "bản cập nhật, thông tin mới",
+        "collocation": "a quick update",
+        "example": "Let me give you a quick update on our project.",
+        "exampleVi": "Để tôi báo cho bạn một bản cập nhật nhanh về dự án của chúng ta.",
+        "audioWord": "audio/d25_v4_w.mp3",
+        "audioExample": "audio/d25_v4_e.mp3"
+      },
+      {
+        "id": "d25_v5",
+        "word": "complete",
+        "ipa": "/kəmˈpliːt/",
+        "pos": "v",
+        "meaning": "hoàn thành",
+        "collocation": "complete the first draft",
+        "example": "I will complete the first draft before leaving the office.",
+        "exampleVi": "Tôi sẽ hoàn thành bản nháp đầu tiên trước khi rời văn phòng.",
+        "audioWord": "audio/d25_v5_w.mp3",
+        "audioExample": "audio/d25_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Quick update: [đầu việc] is [trạng thái], and I'll complete it by [thời gian].",
+      "usage": "Mẫu nhắn tin báo cáo tiến độ siêu gọn trên Slack/Telegram hoặc đầu buổi họp đứng (daily standup).",
+      "examples": [
+        {
+          "en": "Quick update: the client deck is almost done, and I'll complete it by 3 p.m.",
+          "vi": "Cập nhật nhanh: bộ slide cho khách gần xong rồi, tôi sẽ hoàn thành trước 3 giờ chiều.",
+          "audio": "audio/d25_p1.mp3"
+        },
+        {
+          "en": "Quick update: the testing phase is on track, and I'll complete it by tomorrow morning.",
+          "vi": "Cập nhật nhanh: giai đoạn kiểm thử đang đúng tiến độ, tôi sẽ hoàn thành trước sáng mai.",
+          "audio": "audio/d25_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d25_q1",
+        "kind": "fill",
+        "prompt": "Good news! Our website update is ___ for Friday.",
+        "options": ["complete", "on track", "update", "progress"],
+        "answer": 1,
+        "explain": "'be on track for + thời gian' nghĩa là đang đúng tiến độ cho mốc thời gian đó."
+      },
+      {
+        "id": "d25_q2",
+        "kind": "fill",
+        "prompt": "We made great ___ today and finished half of the tasks.",
+        "options": ["almost done", "on track", "progress", "complete"],
+        "answer": 2,
+        "explain": "'make great progress' nghĩa là đạt tiến độ rất tốt."
+      },
+      {
+        "id": "d25_q3",
+        "kind": "listen",
+        "audioText": "Quick update: I'm almost done with the report, and I'll send it before 5 p.m.",
+        "audio": "audio/d25_q3.mp3",
+        "prompt": "Nghe câu audio và chọn trạng thái công việc đúng:",
+        "options": [
+          "Báo cáo gần xong và sẽ được gửi trước 5 giờ chiều.",
+          "Báo cáo chưa bắt đầu làm vì thiếu số liệu.",
+          "Báo cáo bị trễ hạn sang sáng ngày mai.",
+          "Người nói nhờ đồng nghiệp viết nốt báo cáo."
+        ],
+        "answer": 0,
+        "explain": "'almost done with the report' (gần xong báo cáo) và 'send it before 5 p.m.' (gửi trước 5 giờ chiều)."
+      },
+      {
+        "id": "d25_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Mọi thứ đều đang đúng tiến độ cho tuần này.'",
+        "words": ["Everything", "is", "on", "track", "for", "this", "week."],
+        "answerText": "Everything is on track for this week.",
+        "explain": "Cấu trúc: Everything is on track for + mốc thời gian."
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Xin lỗi & xử lý chậm trễ",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d26_v1",
+        "word": "apologize",
+        "ipa": "/əˈpɑːlədʒaɪz/",
+        "pos": "v",
+        "meaning": "xin lỗi (lịch sự, trang trọng hơn sorry)",
+        "collocation": "apologize for the delay",
+        "example": "I apologize for the late reply to your email.",
+        "exampleVi": "Tôi xin lỗi vì đã phản hồi email của bạn muộn.",
+        "audioWord": "audio/d26_v1_w.mp3",
+        "audioExample": "audio/d26_v1_e.mp3"
+      },
+      {
+        "id": "d26_v2",
+        "word": "delay",
+        "ipa": "/dɪˈleɪ/",
+        "pos": "n",
+        "meaning": "sự chậm trễ, trì hoãn",
+        "collocation": "a slight delay",
+        "example": "There is a slight delay because we are waiting for client data.",
+        "exampleVi": "Có một chút chậm trễ vì chúng tôi đang chờ dữ liệu từ khách hàng.",
+        "audioWord": "audio/d26_v2_w.mp3",
+        "audioExample": "audio/d26_v2_e.mp3"
+      },
+      {
+        "id": "d26_v3",
+        "word": "behind schedule",
+        "ipa": "/bɪˈhaɪnd ˈskedʒuːl/",
+        "pos": "phr",
+        "meaning": "trễ tiến độ, chậm hơn lịch trình",
+        "collocation": "fall behind schedule",
+        "example": "We are slightly behind schedule, so I'll work an extra hour today.",
+        "exampleVi": "Chúng tôi hơi chậm tiến độ một chút nên hôm nay tôi sẽ làm thêm một tiếng.",
+        "audioWord": "audio/d26_v3_w.mp3",
+        "audioExample": "audio/d26_v3_e.mp3"
+      },
+      {
+        "id": "d26_v4",
+        "word": "fix",
+        "ipa": "/fɪks/",
+        "pos": "v",
+        "meaning": "sửa chữa, khắc phục (lỗi/sự cố)",
+        "collocation": "fix the issue",
+        "example": "Our team is working hard to fix the issue right now.",
+        "exampleVi": "Nhóm của chúng tôi đang nỗ lực khắc phục sự cố ngay lúc này.",
+        "audioWord": "audio/d26_v4_w.mp3",
+        "audioExample": "audio/d26_v4_e.mp3"
+      },
+      {
+        "id": "d26_v5",
+        "word": "as soon as possible",
+        "ipa": "/æz suːn æz ˈpɑːsəbl/",
+        "pos": "phr",
+        "meaning": "càng sớm càng tốt",
+        "collocation": "send it as soon as possible",
+        "example": "I will send you the updated file as soon as possible.",
+        "exampleVi": "Tôi sẽ gửi cho bạn tệp đã cập nhật càng sớm càng tốt.",
+        "audioWord": "audio/d26_v5_w.mp3",
+        "audioExample": "audio/d26_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Sorry for the delay in [V-ing/danh từ]. I'll [hành động khắc phục] by [thời hạn].",
+      "usage": "Công thức chuyên nghiệp khi bị chậm việc: nhận lỗi ngắn gọn rồi đưa ngay phương án và mốc thời gian cụ thể.",
+      "examples": [
+        {
+          "en": "Sorry for the delay in replying. I'll send the final numbers by 2 p.m.",
+          "vi": "Xin lỗi vì phản hồi muộn. Tôi sẽ gửi số liệu cuối cùng trước 2 giờ chiều.",
+          "audio": "audio/d26_p1.mp3"
+        },
+        {
+          "en": "Sorry for the delay in fixing the bug. I'll share an update by noon.",
+          "vi": "Xin lỗi vì xử lý lỗi hơi chậm. Tôi sẽ gửi cập nhật trước buổi trưa.",
+          "audio": "audio/d26_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d26_q1",
+        "kind": "fill",
+        "prompt": "I ___ for the delay. My internet went down this morning.",
+        "options": ["fix", "apologize", "delay", "behind schedule"],
+        "answer": 1,
+        "explain": "'apologize for + danh từ' nghĩa là xin lỗi về việc gì."
+      },
+      {
+        "id": "d26_q2",
+        "kind": "fill",
+        "prompt": "The printing shop had a problem, so we are one day ___.",
+        "options": ["behind schedule", "as soon as possible", "apologize", "fix"],
+        "answer": 0,
+        "explain": "'one day behind schedule' nghĩa là chậm tiến độ một ngày."
+      },
+      {
+        "id": "d26_q3",
+        "kind": "listen",
+        "audioText": "Sorry for the slight delay. We're fixing the file now and will send it as soon as possible.",
+        "audio": "audio/d26_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói xin lỗi vì chậm một chút, đang sửa tệp và sẽ gửi sớm nhất có thể.",
+          "Người nói báo tệp đã gửi từ sáng nay.",
+          "Người nói muốn hủy cuộc họp vì bận.",
+          "Người nói báo dự án hoàn thành sớm hơn dự kiến."
+        ],
+        "answer": 0,
+        "explain": "'slight delay' (chậm một chút), 'fixing the file' (đang sửa tệp), và 'as soon as possible' (càng sớm càng tốt)."
+      },
+      {
+        "id": "d26_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Xin lỗi vì sự chậm trễ trong việc gửi báo cáo.'",
+        "words": ["Sorry", "for", "the", "delay", "in", "sending", "the", "report."],
+        "answerText": "Sorry for the delay in sending the report.",
+        "explain": "Sau giới từ 'in' dùng động từ thêm '-ing': delay in sending."
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "phase": 1,
+    "week": 4,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 4: Giao tiếp nơi làm việc",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 9,
+    "reviewDays": [22, 23, 24, 25, 26],
+    "dialogue": {
+      "title": "Friday Progress Check",
+      "context": "Nam nhắn tin trao đổi nhanh với đồng nghiệp Mai về tiến độ báo cáo tuần và nhờ hỗ trợ một phần việc.",
+      "lines": [
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Hi Mai, do you have a minute for a quick update on the weekly report?",
+          "vi": "Chào Mai, bạn có một phút để cập nhật nhanh về báo cáo tuần không?",
+          "audio": "audio/d27_l1.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "Sure thing! I just finished attending the client meeting. How is our progress?",
+          "vi": "Chắc chắn rồi! Tôi vừa họp xong với khách hàng. Tiến độ của chúng ta thế nào?",
+          "audio": "audio/d27_l2.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Most daily tasks are on track, but the sales chart is slightly behind schedule.",
+          "vi": "Phần lớn đầu việc hằng ngày đều đúng tiến độ, nhưng biểu đồ doanh số hơi chậm một chút.",
+          "audio": "audio/d27_l3.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "No worries. Do you need me to give you a hand double-checking the details?",
+          "vi": "Đừng lo. Bạn có cần tôi giúp một tay kiểm tra lại các chi tiết không?",
+          "audio": "audio/d27_l4.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Yes, please! Your support is always helpful. Is the due date still 5 p.m.?",
+          "vi": "Có nhé! Sự hỗ trợ của bạn luôn rất hữu ích. Hạn nộp vẫn là 5 giờ chiều đúng không?",
+          "audio": "audio/d27_l5.mp3"
+        },
+        {
+          "speaker": "Mai",
+          "voice": "female",
+          "en": "Yes. Send me the file as soon as possible, and we'll complete it together.",
+          "vi": "Đúng rồi. Gửi tệp cho tôi càng sớm càng tốt nhé, chúng ta sẽ cùng hoàn thành nó.",
+          "audio": "audio/d27_l6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d27_q1",
+        "kind": "fill",
+        "prompt": "My main job is to ___ customer inquiries and solve small issues.",
+        "options": ["attend", "handle", "double-check", "apologize"],
+        "answer": 1,
+        "explain": "'handle customer inquiries' nghĩa là xử lý các câu hỏi/yêu cầu của khách hàng."
+      },
+      {
+        "id": "d27_q2",
+        "kind": "fill",
+        "prompt": "Could you ___ me a hand with moving these boxes to the meeting room?",
+        "options": ["make", "give", "fix", "prepare"],
+        "answer": 1,
+        "explain": "Cụm cố định: 'give someone a hand' (giúp ai đó một tay)."
+      },
+      {
+        "id": "d27_q3",
+        "kind": "fill",
+        "prompt": "Let's double-check every ___ of the contract before we sign it.",
+        "options": ["detail", "delay", "favor", "update"],
+        "answer": 0,
+        "explain": "'double-check every detail' nghĩa là kiểm tra lại mọi chi tiết."
+      },
+      {
+        "id": "d27_q4",
+        "kind": "fill",
+        "prompt": "I'm ___ with the presentation; I only need to fix one chart.",
+        "options": ["behind schedule", "almost done", "helpful", "sure thing"],
+        "answer": 1,
+        "explain": "'almost done' (gần xong) khớp với ý chỉ cần sửa thêm 1 biểu đồ."
+      },
+      {
+        "id": "d27_q5",
+        "kind": "fill",
+        "prompt": "We ___ for the delay and will deliver the updated file by 4 p.m.",
+        "options": ["double-check", "support", "apologize", "complete"],
+        "answer": 2,
+        "explain": "'apologize for the delay' nghĩa là xin lỗi vì sự chậm trễ."
+      },
+      {
+        "id": "d27_q6",
+        "kind": "fill",
+        "prompt": "Please ___ that everyone received the clear instructions.",
+        "options": ["make sure", "on track", "check emails", "daily task"],
+        "answer": 0,
+        "explain": "'make sure that...' nghĩa là đảm bảo rằng..."
+      },
+      {
+        "id": "d27_q7",
+        "kind": "listen",
+        "audioText": "Just to double-check, do we need to complete both sections before Friday's due date?",
+        "audio": "audio/d27_q7.mp3",
+        "prompt": "Nghe câu audio và chọn câu hỏi của người nói:",
+        "options": [
+          "Hỏi kiểm tra lại xem có cần hoàn thành cả hai phần trước hạn nộp thứ Sáu không.",
+          "Hỏi xin gia hạn thêm thời gian đến thứ Hai tuần sau.",
+          "Thông báo đã hoàn thành xong cả hai phần báo cáo.",
+          "Nhờ đồng nghiệp tham dự cuộc họp vào thứ Sáu."
+        ],
+        "answer": 0,
+        "explain": "'Just to double-check' (để kiểm tra lại) và 'complete both sections before Friday's due date' (hoàn thành cả 2 phần trước hạn nộp thứ Sáu)."
+      },
+      {
+        "id": "d27_q8",
+        "kind": "listen",
+        "audioText": "Thanks for the quick update! I'm glad the project is still on track.",
+        "audio": "audio/d27_q8.mp3",
+        "prompt": "Nghe câu audio và chọn cảm nhận của người nói:",
+        "options": [
+          "Người nói vui vì nhận được cập nhật nhanh và dự án vẫn đúng tiến độ.",
+          "Người nói lo lắng vì dự án bị trễ tiến độ.",
+          "Người nói muốn yêu cầu sửa lại toàn bộ bản nháp.",
+          "Người nói không rảnh để xem bản cập nhật."
+        ],
+        "answer": 0,
+        "explain": "'glad' (vui mừng) và 'still on track' (vẫn đúng tiến độ)."
+      },
+      {
+        "id": "d27_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi sẽ gửi tệp đó càng sớm càng tốt.'",
+        "words": ["I", "will", "send", "that", "file", "as", "soon", "as", "possible."],
+        "answerText": "I will send that file as soon as possible.",
+        "explain": "Cấu trúc: I will + send + tân ngữ + as soon as possible."
+      },
+      {
+        "id": "d27_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Cảm ơn vì sự hỗ trợ hữu ích của bạn.'",
+        "words": ["Thank", "you", "for", "your", "helpful", "support."],
+        "answerText": "Thank you for your helpful support.",
+        "explain": "Cụm cảm ơn lịch sự: Thank you for your helpful support."
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "phase": 1,
+    "week": 4,
+    "type": "rest",
+    "title": "Ngày nghỉ & Chuẩn bị kiểm tra Chặng 1",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Bạn đã đi qua trọn vẹn 4 tuần đầu tiên! Hôm nay hãy nghỉ ngơi nhẹ nhàng, lướt lại các thẻ SRS hay quên và học bù bài còn thiếu để sẵn sàng cho Ngày 29 (luyện âm cuối) và Bài kiểm tra Chặng 1 ở Ngày 30.",
+    "tip": "Mẹo chuẩn bị Milestone 1: Mở mục Ôn SRS, đọc to từng cụm từ và chú ý bật rõ các âm cuối như /t/, /d/, /s/, /k/ để vừa nghe tốt hơn vừa nói rõ hơn.",
+    "weekDays": [22, 23, 24, 25, 26, 27]
+  },
+  {
+    "day": 29,
+    "phase": 1,
+    "week": 4,
+    "type": "daily",
+    "title": "Ôn tập tổng hợp & Sửa lỗi âm cuối (ending sounds)",
+    "topic": "Giao tiếp cơ bản nơi làm việc",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d29_v1",
+        "word": "finished",
+        "ipa": "/ˈfɪnɪʃt/",
+        "pos": "v",
+        "meaning": "đã hoàn thành (lưu ý đuôi -ed đọc là /t/)",
+        "collocation": "finished the report",
+        "example": "I finished the weekly report before lunch.",
+        "exampleVi": "Tôi đã hoàn thành báo cáo tuần trước giờ ăn trưa.",
+        "audioWord": "audio/d29_v1_w.mp3",
+        "audioExample": "audio/d29_v1_e.mp3"
+      },
+      {
+        "id": "d29_v2",
+        "word": "saved",
+        "ipa": "/seɪvd/",
+        "pos": "v",
+        "meaning": "đã lưu / đã tiết kiệm (lưu ý đuôi -ed đọc là /d/)",
+        "collocation": "saved a lot of time",
+        "example": "This new checklist saved us a lot of time.",
+        "exampleVi": "Danh sách kiểm tra mới này đã giúp chúng tôi tiết kiệm rất nhiều thời gian.",
+        "audioWord": "audio/d29_v2_w.mp3",
+        "audioExample": "audio/d29_v2_e.mp3"
+      },
+      {
+        "id": "d29_v3",
+        "word": "decided",
+        "ipa": "/dɪˈsaɪdɪd/",
+        "pos": "v",
+        "meaning": "đã quyết định (lưu ý đuôi -ed đọc là /ɪd/)",
+        "collocation": "decided to buy",
+        "example": "We decided to order the more durable model.",
+        "exampleVi": "Chúng tôi đã quyết định đặt mua mẫu bền hơn.",
+        "audioWord": "audio/d29_v3_w.mp3",
+        "audioExample": "audio/d29_v3_e.mp3"
+      },
+      {
+        "id": "d29_v4",
+        "word": "matches",
+        "ipa": "/ˈmætʃɪz/",
+        "pos": "v",
+        "meaning": "khớp với, phù hợp với (lưu ý đuôi -es đọc là /ɪz/)",
+        "collocation": "matches the description",
+        "example": "The delivered product matches the description online.",
+        "exampleVi": "Sản phẩm được giao khớp với mô tả trên mạng.",
+        "audioWord": "audio/d29_v4_w.mp3",
+        "audioExample": "audio/d29_v4_e.mp3"
+      },
+      {
+        "id": "d29_v5",
+        "word": "strict",
+        "ipa": "/strɪkt/",
+        "pos": "adj",
+        "meaning": "nghiêm ngặt, chặt chẽ (giữ rõ cụm âm cuối /kt/)",
+        "collocation": "a strict deadline",
+        "example": "We have a strict deadline, so please check every detail.",
+        "exampleVi": "Chúng ta có hạn chót rất nghiêm ngặt nên hãy kiểm tra kỹ từng chi tiết.",
+        "audioWord": "audio/d29_v5_w.mp3",
+        "audioExample": "audio/d29_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I [V-ed: finished/saved/decided] [việc gì] because [lý do].",
+      "usage": "Dùng để kể lại quyết định hoặc việc đã làm trong quá khứ, đồng thời luyện bật rõ 3 âm cuối -ed (/t/, /d/, /ɪd/) tránh bị hiểu nhầm thì.",
+      "examples": [
+        {
+          "en": "I finished my tasks early because we had a strict deadline.",
+          "vi": "Tôi đã hoàn thành công việc sớm vì chúng tôi có hạn chót nghiêm ngặt.",
+          "audio": "audio/d29_p1.mp3"
+        },
+        {
+          "en": "I decided to pay by card because it saved me time at the counter.",
+          "vi": "Tôi đã quyết định trả bằng thẻ vì cách đó giúp tôi tiết kiệm thời gian ở quầy.",
+          "audio": "audio/d29_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d29_q1",
+        "kind": "fill",
+        "prompt": "After comparing three shops, she ___ to buy the affordable backpack.",
+        "options": ["decided", "matches", "strict", "saved"],
+        "answer": 0,
+        "explain": "'decided to + V' nghĩa là đã quyết định làm gì (đuôi -ed đọc rõ /ɪd/)."
+      },
+      {
+        "id": "d29_q2",
+        "kind": "fill",
+        "prompt": "Please check if the total on the screen ___ the price tag.",
+        "options": ["finished", "saved", "matches", "strict"],
+        "answer": 2,
+        "explain": "'matches the price tag' nghĩa là khớp với nhãn giá (chủ ngữ số ít 'the total' đi với động từ thêm -es)."
+      },
+      {
+        "id": "d29_q3",
+        "kind": "listen",
+        "audioText": "I finished the slides yesterday and saved the final version in our shared folder.",
+        "audio": "audio/d29_q3.mp3",
+        "prompt": "Nghe câu audio và chọn thông tin đúng nhất:",
+        "options": [
+          "Người nói đã làm xong slide hôm qua và lưu bản cuối vào thư mục chung.",
+          "Người nói sẽ bắt đầu làm slide vào ngày mai.",
+          "Người nói bị mất tệp slide vì quên lưu.",
+          "Người nói quyết định xóa thư mục chung."
+        ],
+        "answer": 0,
+        "explain": "Hai động từ quá khứ 'finished' (/ˈfɪnɪʃt/) và 'saved' (/seɪvd/) cho biết cả hai việc đều đã hoàn tất."
+      },
+      {
+        "id": "d29_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi có một hạn chót nghiêm ngặt trong tuần này.'",
+        "words": ["We", "have", "a", "strict", "deadline", "this", "week."],
+        "answerText": "We have a strict deadline this week.",
+        "explain": "Cụm danh từ chuẩn: a strict deadline (hạn chót nghiêm ngặt)."
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "phase": 1,
+    "week": 4,
+    "type": "milestone",
+    "title": "Tổng kết Chặng 1: Phá băng & Phản xạ đời sống",
+    "topic": "Kiểm tra cột mốc Tháng 1",
+    "estimatedMinutes": 15,
+    "passScore": 70,
+    "badge": {
+      "id": "badge_p1",
+      "name": "Phá băng đời sống",
+      "icon": "🌱",
+      "desc": "Hoàn thành 30 ngày đầu tiên và làm chủ phản xạ giao tiếp đời sống."
+    },
+    "readings": [
+      {
+        "id": "m1_r1",
+        "title": "A Smart Weekend Shopping Trip",
+        "text": "Last Saturday, Linh went to a local store to buy a new backpack for work. First, she compared two options. The black bag looked nice, but the gray one was made of more durable material. She checked the price tag and saw a 15% weekend discount, which made it very affordable. At the counter, Linh decided to pay by card and asked for a receipt. On her way home, she stopped by a cafe and ordered an iced tea with less sugar to go. It was a simple and relaxing afternoon.",
+        "viSummary": "Thứ Bảy tuần trước, Linh đi mua ba lô mới cho công việc. Sau khi so sánh, cô chọn chiếc màu xám bền hơn và được giảm giá 15%. Cô trả thẻ, lấy hóa đơn, rồi ghé quán mua một ly trà đá ít đường mang đi trên đường về.",
+        "audio": "audio/d30_r1.mp3",
+        "questions": [
+          {
+            "id": "m1_r1_q1",
+            "prompt": "Why did Linh choose the gray backpack?",
+            "options": [
+              "Because it had more durable material and a 15% discount.",
+              "Because the black backpack was out of stock.",
+              "Because the gray one came with free delivery.",
+              "Because her friend recommended the black one."
+            ],
+            "answer": 0,
+            "explain": "Đoạn văn nêu chiếc ba lô xám có chất liệu bền hơn ('more durable material') và được giảm giá 15% ('15% weekend discount')."
+          },
+          {
+            "id": "m1_r1_q2",
+            "prompt": "How did Linh pay for the backpack?",
+            "options": [
+              "She paid in cash and kept the change.",
+              "She paid by card and asked for a receipt.",
+              "She ordered it online with a shipping fee.",
+              "She exchanged an old backpack for it."
+            ],
+            "answer": 1,
+            "explain": "Câu trong bài: 'Linh decided to pay by card and asked for a receipt.'"
+          },
+          {
+            "id": "m1_r1_q3",
+            "prompt": "What did Linh order at the cafe?",
+            "options": [
+              "A hot coffee to drink at the cafe.",
+              "A spicy noodle soup for dinner.",
+              "An iced tea with less sugar to go.",
+              "A milk tea with extra sugar."
+            ],
+            "answer": 2,
+            "explain": "Câu trong bài: 'ordered an iced tea with less sugar to go'."
+          }
+        ]
+      },
+      {
+        "id": "m1_r2",
+        "title": "A Busy Friday at the Office",
+        "text": "Every morning, Nam checks his emails first thing and lists his daily tasks. This Friday, his team had a strict 4 p.m. deadline for a client report. After attending a short morning meeting, Nam realized one data table was slightly behind schedule. He politely asked his teammate, Mai, if she was available to give him a hand. Mai said sure thing and helped him check every detail. By 3 p.m., they finished the report and saved the final file. Nam sent a quick update to his manager, who really appreciated their teamwork.",
+        "viSummary": "Mỗi sáng Nam kiểm tra email và lập danh sách đầu việc. Thứ Sáu tuần này nhóm có hạn chót 4 giờ chiều cho báo cáo khách hàng. Khi thấy bảng số liệu hơi chậm tiến độ, Nam nhờ Mai giúp một tay. Hai người hoàn thành lúc 3 giờ và gửi cập nhật nhanh cho quản lý.",
+        "audio": "audio/d30_r2.mp3",
+        "questions": [
+          {
+            "id": "m1_r2_q1",
+            "prompt": "What problem did Nam notice after the morning meeting?",
+            "options": [
+              "He missed the meeting with the client.",
+              "One data table was slightly behind schedule.",
+              "His laptop stopped working before lunch.",
+              "The manager moved the deadline to Monday."
+            ],
+            "answer": 1,
+            "explain": "Đoạn văn viết: 'Nam realized one data table was slightly behind schedule.'"
+          },
+          {
+            "id": "m1_r2_q2",
+            "prompt": "How did Mai help Nam?",
+            "options": [
+              "She wrote an apology email to the client.",
+              "She attended another meeting for him.",
+              "She helped him check every detail of the report.",
+              "She bought lunch for the whole team."
+            ],
+            "answer": 2,
+            "explain": "Đoạn văn nêu: 'Mai said sure thing and helped him check every detail.'"
+          },
+          {
+            "id": "m1_r2_q3",
+            "prompt": "When did Nam and Mai finish the report?",
+            "options": [
+              "At 4 p.m., right on the deadline.",
+              "By 3 p.m., one hour before the deadline.",
+              "After 5 p.m., slightly late.",
+              "On Saturday morning."
+            ],
+            "answer": 1,
+            "explain": "Hạn chót là 4 p.m., và họ hoàn thành lúc 3 p.m. ('By 3 p.m., they finished the report')."
+          }
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "d30_q1",
+        "kind": "fill",
+        "prompt": "Hi everyone! I work ___ a product designer at a software company.",
+        "options": ["as", "on", "to", "by"],
+        "answer": 0,
+        "explain": "Cụm giới thiệu nghề nghiệp chuẩn ở Tuần 1: 'work as + nghề nghiệp'."
+      },
+      {
+        "id": "d30_q2",
+        "kind": "fill",
+        "prompt": "I usually wake up at 6:30 a.m. and ___ the bus to the office.",
+        "options": ["make", "take", "do", "give"],
+        "answer": 1,
+        "explain": "Cụm phương tiện giao thông Tuần 2: 'take the bus' (đi xe buýt)."
+      },
+      {
+        "id": "d30_q3",
+        "kind": "fill",
+        "prompt": "Could we ___ our appointment to Thursday afternoon? Something urgent came up.",
+        "options": ["compare", "reschedule", "recommend", "deliver"],
+        "answer": 1,
+        "explain": "'reschedule an appointment' nghĩa là dời/đổi lịch hẹn."
+      },
+      {
+        "id": "d30_q4",
+        "kind": "fill",
+        "prompt": "Could I have a mango smoothie with ___, please? I'm cutting down on sweets.",
+        "options": ["less sugar", "wrong size", "price tag", "on track"],
+        "answer": 0,
+        "explain": "'with less sugar' nghĩa là ít đường."
+      },
+      {
+        "id": "d30_q5",
+        "kind": "fill",
+        "prompt": "Please keep your ___ if you want to exchange the item later.",
+        "options": ["change", "receipt", "detail", "delay"],
+        "answer": 1,
+        "explain": "'keep your receipt' nghĩa là giữ lại hóa đơn để đổi trả nếu cần."
+      },
+      {
+        "id": "d30_q6",
+        "kind": "fill",
+        "prompt": "Good news! The headphones you wanted are finally back ___.",
+        "options": ["in stock", "on track", "behind schedule", "to go"],
+        "answer": 0,
+        "explain": "'back in stock' nghĩa là đã có hàng trở lại."
+      },
+      {
+        "id": "d30_q7",
+        "kind": "fill",
+        "prompt": "The ceramic cup arrived ___, so I politely asked for a refund.",
+        "options": ["durable", "affordable", "damaged", "available"],
+        "answer": 2,
+        "explain": "'arrived damaged' nghĩa là bị hư hại/vỡ khi giao đến."
+      },
+      {
+        "id": "d30_q8",
+        "kind": "fill",
+        "prompt": "Every Monday morning, I ___ a quick meeting with my team.",
+        "options": ["attend", "fix", "prefer", "track"],
+        "answer": 0,
+        "explain": "'attend a meeting' nghĩa là tham dự cuộc họp."
+      },
+      {
+        "id": "d30_q9",
+        "kind": "fill",
+        "prompt": "Could you give me a ___ with this report when you're free?",
+        "options": ["favor", "hand", "detail", "progress"],
+        "answer": 1,
+        "explain": "'give someone a hand with...' nghĩa là giúp ai đó một tay."
+      },
+      {
+        "id": "d30_q10",
+        "kind": "fill",
+        "prompt": "Just to ___, do you want me to send the draft before 5 p.m.?",
+        "options": ["double-check", "apologize", "order", "exchange"],
+        "answer": 0,
+        "explain": "'Just to double-check' dùng để kiểm tra/xác nhận lại yêu cầu trước khi làm."
+      },
+      {
+        "id": "d30_q11",
+        "kind": "fill",
+        "prompt": "We ___ for the slight delay and will fix the issue right away.",
+        "options": ["appreciate", "apologize", "prepare", "recommend"],
+        "answer": 1,
+        "explain": "'apologize for the delay' nghĩa là xin lỗi về sự chậm trễ."
+      },
+      {
+        "id": "d30_q12",
+        "kind": "fill",
+        "prompt": "Yesterday I ___ all my tasks early and saved the file on the drive.",
+        "options": ["finished", "matches", "strict", "available"],
+        "answer": 0,
+        "explain": "Có trạng từ quá khứ 'Yesterday' nên dùng động từ quá khứ 'finished' (/ˈfɪnɪʃt/)."
+      },
+      {
+        "id": "d30_q13",
+        "kind": "listen",
+        "audioText": "Excuse me, I'd like to exchange this jacket because it's the wrong size.",
+        "audio": "audio/d30_q13.mp3",
+        "prompt": "Nghe câu audio và chọn mục đích của khách hàng:",
+        "options": [
+          "Khách muốn đổi chiếc áo khoác vì bị nhầm kích cỡ.",
+          "Khách muốn trả áo để lấy lại tiền mặt.",
+          "Khách hỏi chiếc áo khoác có giảm giá không.",
+          "Khách nhờ giao áo khoác đến văn phòng."
+        ],
+        "answer": 0,
+        "explain": "'exchange this jacket' (đổi áo khoác) và 'wrong size' (nhầm kích cỡ)."
+      },
+      {
+        "id": "d30_q14",
+        "kind": "listen",
+        "audioText": "Quick update: the design is almost done, and everything is on track for Friday.",
+        "audio": "audio/d30_q14.mp3",
+        "prompt": "Nghe câu audio và chọn tình hình dự án đúng:",
+        "options": [
+          "Thiết kế gần xong và mọi thứ vẫn đúng tiến độ cho thứ Sáu.",
+          "Thiết kế đang bị chậm tiến độ hai ngày.",
+          "Người nói cần thêm người hỗ trợ phần thiết kế.",
+          "Hạn chót đã đổi từ thứ Sáu sang thứ Hai."
+        ],
+        "answer": 0,
+        "explain": "'almost done' (gần xong) và 'on track for Friday' (đúng tiến độ cho thứ Sáu)."
+      },
+      {
+        "id": "d30_q15",
+        "kind": "listen",
+        "audioText": "Could you deliver the package to the front desk before noon? There's no shipping fee, right?",
+        "audio": "audio/d30_q15.mp3",
+        "prompt": "Nghe câu audio và chọn thông tin đúng nhất:",
+        "options": [
+          "Khách nhờ giao gói hàng ở quầy lễ tân trước trưa và hỏi lại việc miễn phí ship.",
+          "Khách muốn hủy gói hàng vì phí vận chuyển quá cao.",
+          "Khách hẹn ra nhận hàng sau 5 giờ chiều.",
+          "Khách báo gói hàng bị hỏng khi giao tới."
+        ],
+        "answer": 0,
+        "explain": "'deliver the package to the front desk before noon' và 'no shipping fee, right?'."
+      },
+      {
+        "id": "d30_q16",
+        "kind": "listen",
+        "audioText": "Sorry for the delay in replying. I'm available at 2 p.m. to clarify the details.",
+        "audio": "audio/d30_q16.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói xin lỗi vì trả lời muộn và rảnh lúc 2 giờ chiều để làm rõ chi tiết.",
+          "Người nói bận cả chiều nay nên không thể họp.",
+          "Người nói đã hoàn thành xong toàn bộ báo cáo lúc 2 giờ.",
+          "Người nói nhờ đồng nghiệp gửi lại hóa đơn."
+        ],
+        "answer": 0,
+        "explain": "'delay in replying' (trả lời muộn), 'available at 2 p.m.' (rảnh lúc 2 giờ chiều), 'clarify the details' (làm rõ chi tiết)."
+      },
+      {
+        "id": "d30_q17",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Cho tôi một ly cà phê đá ít đường nhé?'",
+        "words": ["Could", "I", "have", "an", "iced", "coffee", "with", "less", "sugar,", "please?"],
+        "answerText": "Could I have an iced coffee with less sugar, please?",
+        "explain": "Mẫu câu gọi món lịch sự: Could I have + món + with + yêu cầu, please?"
+      },
+      {
+        "id": "d30_q18",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chiếc đồng hồ này có giá phải chăng hơn chiếc kia.'",
+        "words": ["This", "watch", "is", "more", "affordable", "than", "that", "one."],
+        "answerText": "This watch is more affordable than that one.",
+        "explain": "So sánh hơn với tính từ dài: more + affordable + than."
+      },
+      {
+        "id": "d30_q19",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn có thể giúp tôi một tay với báo cáo khi rảnh không?'",
+        "words": ["Could", "you", "give", "me", "a", "hand", "with", "the", "report", "when", "you're", "free?"],
+        "answerText": "Could you give me a hand with the report when you're free?",
+        "explain": "Cấu trúc nhờ hỗ trợ lịch sự Tuần 4: Could you give me a hand with... when you're free?"
+      },
+      {
+        "id": "d30_q20",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi đã quyết định thanh toán bằng thẻ.'",
+        "words": ["I", "decided", "to", "pay", "by", "card."],
+        "answerText": "I decided to pay by card.",
+        "explain": "Cấu trúc quá khứ đơn: Subject + decided to + động từ nguyên mẫu."
+      }
+    ]
+  }
+]

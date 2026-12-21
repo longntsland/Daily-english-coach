@@ -1,0 +1,2473 @@
+[
+  {
+    "day": 45,
+    "phase": 2,
+    "week": 7,
+    "type": "daily",
+    "title": "Mô tả sự cố & giải thích nguyên nhân rõ ràng",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d45_v1",
+        "word": "issue",
+        "ipa": "/ˈɪʃuː/",
+        "pos": "n",
+        "meaning": "sự cố, vấn đề phát sinh",
+        "collocation": "run into an issue",
+        "example": "We ran into a minor payment issue this morning.",
+        "exampleVi": "Chúng tôi gặp một sự cố thanh toán nhỏ vào sáng nay.",
+        "audioWord": "audio/d45_v1_w.mp3",
+        "audioExample": "audio/d45_v1_e.mp3"
+      },
+      {
+        "id": "d45_v2",
+        "word": "root cause",
+        "ipa": "/ˌruːt ˈkɔːz/",
+        "pos": "n",
+        "meaning": "nguyên nhân gốc rễ",
+        "collocation": "identify the root cause",
+        "example": "Our engineers are trying to identify the root cause of the crash.",
+        "exampleVi": "Các kỹ sư của chúng tôi đang cố gắng tìm ra nguyên nhân gốc rễ của lỗi sập hệ thống.",
+        "audioWord": "audio/d45_v2_w.mp3",
+        "audioExample": "audio/d45_v2_e.mp3"
+      },
+      {
+        "id": "d45_v3",
+        "word": "glitch",
+        "ipa": "/ɡlɪtʃ/",
+        "pos": "n",
+        "meaning": "lỗi trục trặc nhỏ (phần mềm/hệ thống)",
+        "collocation": "a technical glitch",
+        "example": "A minor technical glitch caused the payment screen to close.",
+        "exampleVi": "Một lỗi trục trặc kỹ thuật nhỏ đã khiến màn hình thanh toán bị đóng.",
+        "audioWord": "audio/d45_v3_w.mp3",
+        "audioExample": "audio/d45_v3_e.mp3"
+      },
+      {
+        "id": "d45_v4",
+        "word": "unexpected",
+        "ipa": "/ˌʌnɪkˈspektɪd/",
+        "pos": "adj",
+        "meaning": "bất ngờ, ngoài dự kiến",
+        "collocation": "an unexpected outage",
+        "example": "There was an unexpected power outage in our office.",
+        "exampleVi": "Đã xảy ra một sự cố mất điện bất ngờ ở văn phòng chúng tôi.",
+        "audioWord": "audio/d45_v4_w.mp3",
+        "audioExample": "audio/d45_v4_e.mp3"
+      },
+      {
+        "id": "d45_v5",
+        "word": "temporary",
+        "ipa": "/ˈtempəreri/",
+        "pos": "adj",
+        "meaning": "tạm thời",
+        "collocation": "a temporary fix",
+        "example": "We applied a temporary fix while testing the permanent update.",
+        "exampleVi": "Chúng tôi đã áp dụng một bản sửa tạm thời trong lúc kiểm thử bản cập nhật lâu dài.",
+        "audioWord": "audio/d45_v5_w.mp3",
+        "audioExample": "audio/d45_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "The issue happened due to [nguyên nhân], so we are [hành động xử lý].",
+      "usage": "Dùng khi báo cáo sự cố cho sếp hoặc khách hàng: nêu thẳng nguyên nhân ngắn gọn và đi kèm ngay bước xử lý để tạo sự tin tưởng.",
+      "examples": [
+        {
+          "en": "The issue happened due to a sync error, so we are restoring the missing files now.",
+          "vi": "Sự cố xảy ra do lỗi đồng bộ, vì vậy hiện chúng tôi đang khôi phục các tệp bị thiếu.",
+          "audio": "audio/d45_p1.mp3"
+        },
+        {
+          "en": "The delay happened due to an unexpected traffic spike, so we are adding more servers.",
+          "vi": "Sự chậm trễ xảy ra do lượng truy cập tăng đột biến ngoài dự kiến, nên chúng tôi đang bổ sung thêm máy chủ.",
+          "audio": "audio/d45_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d45_q1",
+        "kind": "fill",
+        "prompt": "The checkout page failed ___ a sudden technical glitch.",
+        "options": [
+          "because",
+          "due to",
+          "although",
+          "instead of"
+        ],
+        "answer": 1,
+        "explain": "Sau 'due to' là cụm danh từ ('a sudden technical glitch'), còn 'because' phải đi với một mệnh đề có chủ ngữ và động từ."
+      },
+      {
+        "id": "d45_q2",
+        "kind": "fill",
+        "prompt": "Before changing the whole system, let's find the ___ of the bug.",
+        "options": [
+          "temporary",
+          "unexpected",
+          "root cause",
+          "minor"
+        ],
+        "answer": 2,
+        "explain": "'root cause' (nguyên nhân gốc rễ) là cụm danh từ phù hợp sau mạo từ 'the'."
+      },
+      {
+        "id": "d45_q3",
+        "kind": "listen",
+        "audioText": "This is only a temporary fix, and the full update will be ready tomorrow.",
+        "audio": "audio/d45_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Bản sửa lỗi hiện tại chỉ là tạm thời, bản đầy đủ sẽ có vào ngày mai.",
+          "Hệ thống đã được sửa hoàn toàn từ hôm qua.",
+          "Nhóm không thể tìm ra cách sửa tạm thời.",
+          "Bản cập nhật đầy đủ bị hủy sang tuần sau."
+        ],
+        "answer": 0,
+        "explain": "'temporary fix' nghĩa là bản sửa tạm thời, và 'ready tomorrow' là sẵn sàng vào ngày mai."
+      },
+      {
+        "id": "d45_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Chúng tôi đã gặp một sự cố bất ngờ sáng nay.'",
+        "words": [
+          "We",
+          "ran",
+          "into",
+          "an",
+          "unexpected",
+          "issue",
+          "this",
+          "morning."
+        ],
+        "answerText": "We ran into an unexpected issue this morning.",
+        "explain": "Cụm động từ 'run into an issue' chia quá khứ là 'ran into', kèm tính từ 'unexpected' đứng trước danh từ 'issue'."
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "phase": 2,
+    "week": 7,
+    "type": "daily",
+    "title": "Đề xuất phương án với câu điều kiện (If...)",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d46_v1",
+        "word": "option",
+        "ipa": "/ˈɑːpʃn/",
+        "pos": "n",
+        "meaning": "phương án, lựa chọn",
+        "collocation": "a practical option",
+        "example": "We have two practical options to finish this on time.",
+        "exampleVi": "Chúng tôi có hai phương án thực tế để hoàn thành việc này đúng hạn.",
+        "audioWord": "audio/d46_v1_w.mp3",
+        "audioExample": "audio/d46_v1_e.mp3"
+      },
+      {
+        "id": "d46_v2",
+        "word": "workaround",
+        "ipa": "/ˈwɜːrkəraʊnd/",
+        "pos": "n",
+        "meaning": "giải pháp tình thế, cách xử lý tạm thời",
+        "collocation": "suggest a quick workaround",
+        "example": "While we fix the login page, here is a quick workaround.",
+        "exampleVi": "Trong lúc chúng tôi sửa trang đăng nhập, đây là một cách xử lý tạm thời nhanh gọn.",
+        "audioWord": "audio/d46_v2_w.mp3",
+        "audioExample": "audio/d46_v2_e.mp3"
+      },
+      {
+        "id": "d46_v3",
+        "word": "adjust",
+        "ipa": "/əˈdʒʌst/",
+        "pos": "v",
+        "meaning": "điều chỉnh",
+        "collocation": "adjust the timeline",
+        "example": "If we adjust the timeline by two days, quality will be much higher.",
+        "exampleVi": "Nếu chúng ta điều chỉnh tiến độ thêm hai ngày, chất lượng sẽ cao hơn nhiều.",
+        "audioWord": "audio/d46_v3_w.mp3",
+        "audioExample": "audio/d46_v3_e.mp3"
+      },
+      {
+        "id": "d46_v4",
+        "word": "prevent",
+        "ipa": "/prɪˈvent/",
+        "pos": "v",
+        "meaning": "ngăn ngừa, phòng tránh",
+        "collocation": "prevent future delays",
+        "example": "Adding an extra review step will prevent future mistakes.",
+        "exampleVi": "Thêm một bước rà soát sẽ giúp ngăn ngừa các sai sót về sau.",
+        "audioWord": "audio/d46_v4_w.mp3",
+        "audioExample": "audio/d46_v4_e.mp3"
+      },
+      {
+        "id": "d46_v5",
+        "word": "propose",
+        "ipa": "/prəˈpoʊz/",
+        "pos": "v",
+        "meaning": "đề xuất (giải pháp, kế hoạch)",
+        "collocation": "propose a practical solution",
+        "example": "I propose starting with the simplest option first.",
+        "exampleVi": "Tôi đề xuất bắt đầu với phương án đơn giản nhất trước.",
+        "audioWord": "audio/d46_v5_w.mp3",
+        "audioExample": "audio/d46_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "If we [hành động - hiện tại đơn], we will / can [kết quả thực tế].",
+      "usage": "Câu điều kiện loại 1 dùng cực nhiều trong công việc để đề xuất giải pháp và nêu rõ lợi ích khi áp dụng.",
+      "examples": [
+        {
+          "en": "If we split the release into two phases, we will launch on Friday without risk.",
+          "vi": "Nếu chúng ta chia đợt phát hành làm hai giai đoạn, chúng ta sẽ ra mắt vào thứ Sáu mà không gặp rủi ro.",
+          "audio": "audio/d46_p1.mp3"
+        },
+        {
+          "en": "If you use this workaround today, your team can keep working smoothly.",
+          "vi": "Nếu bạn dùng cách xử lý tạm thời này hôm nay, nhóm của bạn vẫn có thể làm việc trôi chảy.",
+          "audio": "audio/d46_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d46_q1",
+        "kind": "fill",
+        "prompt": "If we ___ the schedule slightly, we will have enough time for testing.",
+        "options": [
+          "will adjust",
+          "adjusted",
+          "adjust",
+          "adjusting"
+        ],
+        "answer": 2,
+        "explain": "Trong câu điều kiện loại 1, mệnh đề 'If' chia ở thì hiện tại đơn ('adjust'), mệnh đề chính dùng 'will + V'."
+      },
+      {
+        "id": "d46_q2",
+        "kind": "fill",
+        "prompt": "This checklist will help ___ the same error from happening again.",
+        "options": [
+          "propose",
+          "prevent",
+          "option",
+          "workaround"
+        ],
+        "answer": 1,
+        "explain": "Cấu trúc 'prevent something from V-ing' nghĩa là ngăn ngừa việc gì đó xảy ra."
+      },
+      {
+        "id": "d46_q3",
+        "kind": "listen",
+        "audioText": "I propose option B because it saves both time and cost.",
+        "audio": "audio/d46_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói phản đối phương án B vì quá tốn kém.",
+          "Người nói chưa xem xét phương án B.",
+          "Người nói khuyên nên chọn phương án A để nhanh hơn.",
+          "Người nói đề xuất phương án B vì tiết kiệm thời gian và chi phí."
+        ],
+        "answer": 3,
+        "explain": "'propose option B' là đề xuất phương án B; 'saves both time and cost' là tiết kiệm cả thời gian lẫn chi phí."
+      },
+      {
+        "id": "d46_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Nếu chúng ta thử phương án này, chúng ta sẽ tiết kiệm được hai giờ.'",
+        "words": [
+          "If",
+          "we",
+          "try",
+          "this",
+          "option,",
+          "we",
+          "will",
+          "save",
+          "two",
+          "hours."
+        ],
+        "answerText": "If we try this option, we will save two hours.",
+        "explain": "Câu điều kiện loại 1: If + S + V(hiện tại đơn), S + will + V."
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "phase": 2,
+    "week": 7,
+    "type": "daily",
+    "title": "Tiếp nhận yêu cầu & hỏi làm rõ nhu cầu khách hàng",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d47_v1",
+        "word": "requirement",
+        "ipa": "/rɪˈkwaɪərmənt/",
+        "pos": "n",
+        "meaning": "yêu cầu cụ thể",
+        "collocation": "gather client requirements",
+        "example": "Let's review all client requirements before starting the design.",
+        "exampleVi": "Hãy rà soát toàn bộ yêu cầu của khách hàng trước khi bắt đầu thiết kế.",
+        "audioWord": "audio/d47_v1_w.mp3",
+        "audioExample": "audio/d47_v1_e.mp3"
+      },
+      {
+        "id": "d47_v2",
+        "word": "elaborate",
+        "ipa": "/ɪˈlæbəreɪt/",
+        "pos": "v",
+        "meaning": "giải thích chi tiết thêm",
+        "collocation": "elaborate on a few details",
+        "example": "Could you elaborate on what format you need for the final report?",
+        "exampleVi": "Bạn có thể nói chi tiết thêm về định dạng bạn cần cho báo cáo cuối cùng không?",
+        "audioWord": "audio/d47_v2_w.mp3",
+        "audioExample": "audio/d47_v2_e.mp3"
+      },
+      {
+        "id": "d47_v3",
+        "word": "priority",
+        "ipa": "/praɪˈɔːrəti/",
+        "pos": "n",
+        "meaning": "mức độ ưu tiên",
+        "collocation": "top priority",
+        "example": "Which feature is your top priority for this month?",
+        "exampleVi": "Tính năng nào là ưu tiên hàng đầu của bạn trong tháng này?",
+        "audioWord": "audio/d47_v3_w.mp3",
+        "audioExample": "audio/d47_v3_e.mp3"
+      },
+      {
+        "id": "d47_v4",
+        "word": "expectation",
+        "ipa": "/ˌekspekˈteɪʃn/",
+        "pos": "n",
+        "meaning": "kỳ vọng, mong đợi",
+        "collocation": "meet client expectations",
+        "example": "Clear communication helps us meet client expectations.",
+        "exampleVi": "Giao tiếp rõ ràng giúp chúng tôi đáp ứng đúng kỳ vọng của khách hàng.",
+        "audioWord": "audio/d47_v4_w.mp3",
+        "audioExample": "audio/d47_v4_e.mp3"
+      },
+      {
+        "id": "d47_v5",
+        "word": "specific",
+        "ipa": "/spəˈsɪfɪk/",
+        "pos": "adj",
+        "meaning": "cụ thể, chi tiết",
+        "collocation": "specific feedback",
+        "example": "Do you have any specific color or style in mind?",
+        "exampleVi": "Bạn có nghĩ sẵn màu sắc hay phong cách cụ thể nào chưa?",
+        "audioWord": "audio/d47_v5_w.mp3",
+        "audioExample": "audio/d47_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Just to clarify, would you like us to [lựa chọn A] or [lựa chọn B]?",
+      "usage": "Dùng để hỏi lại khách hàng một cách chuyên nghiệp khi yêu cầu còn mơ hồ, tránh hiểu nhầm và làm sai công sức.",
+      "examples": [
+        {
+          "en": "Just to clarify, would you like us to send weekly updates or daily summaries?",
+          "vi": "Để làm rõ thêm, anh/chị muốn chúng tôi gửi cập nhật hằng tuần hay tóm tắt hằng ngày?",
+          "audio": "audio/d47_p1.mp3"
+        },
+        {
+          "en": "Just to clarify, would you like us to focus on mobile speed or new filters first?",
+          "vi": "Để xác nhận lại, anh/chị muốn chúng tôi ưu tiên tốc độ di động hay bộ lọc mới trước?",
+          "audio": "audio/d47_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d47_q1",
+        "kind": "fill",
+        "prompt": "Could you ___ on a few details about the target audience?",
+        "options": [
+          "elaborate",
+          "priority",
+          "specific",
+          "expectation"
+        ],
+        "answer": 0,
+        "explain": "Cụm động từ 'elaborate on + danh từ' nghĩa là giải thích chi tiết thêm về điều gì."
+      },
+      {
+        "id": "d47_q2",
+        "kind": "fill",
+        "prompt": "Fixing the checkout bug is our top ___ this week.",
+        "options": [
+          "clarify",
+          "specific",
+          "priority",
+          "require"
+        ],
+        "answer": 2,
+        "explain": "Cụm từ cố định 'top priority' nghĩa là ưu tiên hàng đầu."
+      },
+      {
+        "id": "d47_q3",
+        "kind": "listen",
+        "audioText": "Before we quote a price, we need to gather all your specific requirements.",
+        "audio": "audio/d47_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đã gửi báo giá cuối cùng cho khách hàng.",
+          "Trước khi báo giá, họ cần tổng hợp mọi yêu cầu cụ thể của khách.",
+          "Khách hàng từ chối cung cấp yêu cầu chi tiết.",
+          "Giá dịch vụ đã tăng so với tháng trước."
+        ],
+        "answer": 1,
+        "explain": "'Before we quote a price' (trước khi báo giá) và 'gather all your specific requirements' (tổng hợp toàn bộ yêu cầu cụ thể)."
+      },
+      {
+        "id": "d47_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Để làm rõ hơn, mục tiêu chính của bạn là gì?'",
+        "words": [
+          "Just",
+          "to",
+          "clarify,",
+          "what",
+          "is",
+          "your",
+          "main",
+          "goal?"
+        ],
+        "answerText": "Just to clarify, what is your main goal?",
+        "explain": "Cụm mở đầu lịch sự 'Just to clarify,' theo sau là câu hỏi Wh- 'what is your main goal?'."
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "phase": 2,
+    "week": 7,
+    "type": "daily",
+    "title": "Thương lượng nhẹ nhàng & thống nhất phạm vi",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d48_v1",
+        "word": "scope",
+        "ipa": "/skoʊp/",
+        "pos": "n",
+        "meaning": "phạm vi công việc",
+        "collocation": "out of scope",
+        "example": "That extra dashboard is out of scope for phase one.",
+        "exampleVi": "Bảng điều khiển bổ sung đó nằm ngoài phạm vi của giai đoạn một.",
+        "audioWord": "audio/d48_v1_w.mp3",
+        "audioExample": "audio/d48_v1_e.mp3"
+      },
+      {
+        "id": "d48_v2",
+        "word": "middle ground",
+        "ipa": "/ˌmɪdl ˈɡraʊnd/",
+        "pos": "n",
+        "meaning": "giải pháp trung dung, điểm chung",
+        "collocation": "find a middle ground",
+        "example": "Both sides were happy to find a middle ground on the schedule.",
+        "exampleVi": "Cả hai bên đều hài lòng khi tìm được điểm chung về lịch trình.",
+        "audioWord": "audio/d48_v2_w.mp3",
+        "audioExample": "audio/d48_v2_e.mp3"
+      },
+      {
+        "id": "d48_v3",
+        "word": "estimate",
+        "ipa": "/ˈestɪmət/",
+        "pos": "n",
+        "meaning": "bảng ước tính (chi phí/thời gian)",
+        "collocation": "a rough cost estimate",
+        "example": "Let me send you a revised cost estimate for the extra feature.",
+        "exampleVi": "Để tôi gửi cho bạn bảng ước tính chi phí điều chỉnh cho tính năng bổ sung.",
+        "audioWord": "audio/d48_v3_w.mp3",
+        "audioExample": "audio/d48_v3_e.mp3"
+      },
+      {
+        "id": "d48_v4",
+        "word": "flexible",
+        "ipa": "/ˈfleksəbl/",
+        "pos": "adj",
+        "meaning": "linh hoạt",
+        "collocation": "be flexible with the schedule",
+        "example": "Are you flexible with the delivery date if we add this feature?",
+        "exampleVi": "Bạn có thể linh hoạt ngày bàn giao nếu chúng tôi thêm tính năng này không?",
+        "audioWord": "audio/d48_v4_w.mp3",
+        "audioExample": "audio/d48_v4_e.mp3"
+      },
+      {
+        "id": "d48_v5",
+        "word": "agree on",
+        "ipa": "/əˈɡriː ɑːn/",
+        "pos": "phr",
+        "meaning": "thống nhất về điều gì",
+        "collocation": "agree on the final terms",
+        "example": "Let's agree on the exact deliverables before Friday.",
+        "exampleVi": "Hãy thống nhất chính xác các hạng mục bàn giao trước thứ Sáu.",
+        "audioWord": "audio/d48_v5_w.mp3",
+        "audioExample": "audio/d48_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "How about we [phương án dung hòa] so we can [lợi ích chung]?",
+      "usage": "Dùng để thương lượng mềm mỏng khi khách yêu cầu thêm việc mà thời gian/ngân sách có hạn.",
+      "examples": [
+        {
+          "en": "How about we keep the core features now so we can stay within budget?",
+          "vi": "Hay là chúng ta giữ các tính năng cốt lõi trước để đảm bảo nằm trong ngân sách nhé?",
+          "audio": "audio/d48_p1.mp3"
+        },
+        {
+          "en": "How about we move that custom report to phase two so we can launch on time?",
+          "vi": "Hay là chúng ta chuyển báo cáo tùy chỉnh đó sang giai đoạn hai để kịp ra mắt đúng hạn nhé?",
+          "audio": "audio/d48_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d48_q1",
+        "kind": "fill",
+        "prompt": "Adding a mobile app right now is ___ for our current contract.",
+        "options": [
+          "flexible",
+          "cost estimate",
+          "middle ground",
+          "out of scope"
+        ],
+        "answer": 3,
+        "explain": "'out of scope' nghĩa là nằm ngoài phạm vi công việc đã thỏa thuận."
+      },
+      {
+        "id": "d48_q2",
+        "kind": "fill",
+        "prompt": "After a short call, we finally ___ the revised scope and cost estimate.",
+        "options": [
+          "agreed on",
+          "agreed to",
+          "agreed with",
+          "agreed for"
+        ],
+        "answer": 0,
+        "explain": "'agree on + danh từ (điều khoản/phạm vi/ước tính)' nghĩa là hai bên cùng thống nhất về điều gì."
+      },
+      {
+        "id": "d48_q3",
+        "kind": "listen",
+        "audioText": "We are flexible with the timeline, so please send us a rough cost estimate first.",
+        "audio": "audio/d48_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ không thể thay đổi lịch trình trong mọi trường hợp.",
+          "Họ đã nhận được bảng báo giá chính thức từ hôm qua.",
+          "Họ linh hoạt về thời gian và muốn nhận bảng ước tính chi phí sơ bộ trước.",
+          "Dự án đã vượt chi phí gấp đôi."
+        ],
+        "answer": 2,
+        "explain": "'flexible with the timeline' (linh hoạt thời gian) và 'rough cost estimate' (ước tính chi phí sơ bộ)."
+      },
+      {
+        "id": "d48_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi tin rằng chúng ta có thể tìm được điểm chung.'",
+        "words": [
+          "I",
+          "believe",
+          "we",
+          "can",
+          "find",
+          "a",
+          "middle",
+          "ground."
+        ],
+        "answerText": "I believe we can find a middle ground.",
+        "explain": "Cụm collocation tự nhiên là 'find a middle ground' (tìm được giải pháp dung hòa / điểm chung)."
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "phase": 2,
+    "week": 7,
+    "type": "daily",
+    "title": "Xử lý phàn nàn & giữ bình tĩnh chuyên nghiệp",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d49_v1",
+        "word": "inconvenience",
+        "ipa": "/ˌɪnkənˈviːniəns/",
+        "pos": "n",
+        "meaning": "sự bất tiện",
+        "collocation": "apologize for the inconvenience",
+        "example": "We sincerely apologize for the inconvenience this delay caused.",
+        "exampleVi": "Chúng tôi chân thành xin lỗi về sự bất tiện mà sự chậm trễ này đã gây ra.",
+        "audioWord": "audio/d49_v1_w.mp3",
+        "audioExample": "audio/d49_v1_e.mp3"
+      },
+      {
+        "id": "d49_v2",
+        "word": "frustrated",
+        "ipa": "/ˈfrʌstreɪtɪd/",
+        "pos": "adj",
+        "meaning": "bực bội, thất vọng",
+        "collocation": "understand why you're frustrated",
+        "example": "I completely understand why you feel frustrated about this error.",
+        "exampleVi": "Tôi hoàn toàn hiểu tại sao bạn cảm thấy bực bội về lỗi này.",
+        "audioWord": "audio/d49_v2_w.mp3",
+        "audioExample": "audio/d49_v2_e.mp3"
+      },
+      {
+        "id": "d49_v3",
+        "word": "take responsibility",
+        "ipa": "/teɪk rɪˌspɑːnsəˈbɪləti/",
+        "pos": "phr",
+        "meaning": "nhận trách nhiệm",
+        "collocation": "take full responsibility",
+        "example": "We take full responsibility for the wrong invoice.",
+        "exampleVi": "Chúng tôi nhận hoàn toàn trách nhiệm về hóa đơn bị sai.",
+        "audioWord": "audio/d49_v3_w.mp3",
+        "audioExample": "audio/d49_v3_e.mp3"
+      },
+      {
+        "id": "d49_v4",
+        "word": "address",
+        "ipa": "/əˈdres/",
+        "pos": "v",
+        "meaning": "xử lý, giải quyết vấn đề",
+        "collocation": "address the complaint promptly",
+        "example": "Our support team will address this complaint before noon.",
+        "exampleVi": "Đội hỗ trợ của chúng tôi sẽ xử lý khiếu nại này trước buổi trưa.",
+        "audioWord": "audio/d49_v4_w.mp3",
+        "audioExample": "audio/d49_v4_e.mp3"
+      },
+      {
+        "id": "d49_v5",
+        "word": "keep someone updated",
+        "ipa": "/kiːp ˈsʌmwʌn ˈʌpdeɪtɪd/",
+        "pos": "phr",
+        "meaning": "cập nhật thông tin liên tục cho ai",
+        "collocation": "keep you updated every hour",
+        "example": "I will personally keep you updated until everything is back to normal.",
+        "exampleVi": "Đích thân tôi sẽ cập nhật liên tục cho bạn cho tới khi mọi thứ trở lại bình thường.",
+        "audioWord": "audio/d49_v5_w.mp3",
+        "audioExample": "audio/d49_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I completely understand your concern, and we are working to [hành động khắc phục] right away.",
+      "usage": "Công thức vàng hạ nhiệt khi khách hàng bức xúc: công nhận cảm xúc trước, sau đó cam kết hành động ngay lập tức.",
+      "examples": [
+        {
+          "en": "I completely understand your concern, and we are working to address the billing error right away.",
+          "vi": "Tôi hoàn toàn hiểu mối lo ngại của anh/chị, và chúng tôi đang xử lý lỗi thanh toán ngay lập tức.",
+          "audio": "audio/d49_p1.mp3"
+        },
+        {
+          "en": "I completely understand your concern, and we are working to ship a replacement right away.",
+          "vi": "Tôi hoàn toàn hiểu sự lo lắng của anh/chị, và chúng tôi đang gửi hàng thay thế ngay lập tức.",
+          "audio": "audio/d49_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d49_q1",
+        "kind": "fill",
+        "prompt": "Thank you for your patience, and we apologize for the ___.",
+        "options": [
+          "inconvenience",
+          "frustrated",
+          "resolve",
+          "responsibility"
+        ],
+        "answer": 0,
+        "explain": "Mẫu câu chuẩn lịch sự trong giao tiếp khách hàng là 'apologize for the inconvenience' (xin lỗi vì sự bất tiện)."
+      },
+      {
+        "id": "d49_q2",
+        "kind": "fill",
+        "prompt": "Don't worry—I will ___ you updated as soon as the engineer replies.",
+        "options": [
+          "take",
+          "make",
+          "keep",
+          "hold"
+        ],
+        "answer": 2,
+        "explain": "Cụm từ tự nhiên là 'keep someone updated' (cập nhật thông tin thường xuyên cho ai)."
+      },
+      {
+        "id": "d49_q3",
+        "kind": "listen",
+        "audioText": "We take full responsibility for this mistake and will address it by 5 PM.",
+        "audio": "audio/d49_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đổ lỗi cho bên thứ ba về sai sót này.",
+          "Họ nhận hoàn toàn trách nhiệm và sẽ xử lý xong trước 5 giờ chiều.",
+          "Họ yêu cầu khách hàng đợi tới tuần sau.",
+          "Họ khẳng định không có sai sót nào xảy ra."
+        ],
+        "answer": 1,
+        "explain": "'take full responsibility' là nhận hoàn toàn trách nhiệm, 'address it by 5 PM' là xử lý xong trước 5 giờ chiều."
+      },
+      {
+        "id": "d49_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi hiểu tại sao bạn cảm thấy bực bội.'",
+        "words": [
+          "I",
+          "understand",
+          "why",
+          "you",
+          "feel",
+          "frustrated."
+        ],
+        "answerText": "I understand why you feel frustrated.",
+        "explain": "Sau 'understand' dùng mệnh đề trần thuật 'why you feel frustrated' (không đảo trợ động từ)."
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "phase": 2,
+    "week": 7,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 7: Xử lý sự cố cùng khách hàng",
+    "topic": "Giải thích vấn đề & Trao đổi khách hàng",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "dialogue": {
+      "title": "Resolving a Client Dashboard Issue",
+      "context": "Nam gọi điện cập nhật cho khách hàng Rachel về sự cố bảng báo cáo bị chậm và thương lượng phạm vi bổ sung.",
+      "lines": [
+        {
+          "speaker": "Rachel",
+          "voice": "female",
+          "en": "Hi Nam, our sales dashboard froze again. Honestly, my team is really frustrated.",
+          "vi": "Chào Nam, bảng báo cáo doanh số lại bị treo nữa rồi. Thật lòng mà nói nhóm tôi rất bực bội.",
+          "audio": "audio/d50_l1.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "I sincerely apologize for the inconvenience, Rachel. We take full responsibility.",
+          "vi": "Tôi chân thành xin lỗi vì sự bất tiện này, Rachel. Chúng tôi nhận hoàn toàn trách nhiệm.",
+          "audio": "audio/d50_l2.mp3"
+        },
+        {
+          "speaker": "Rachel",
+          "voice": "female",
+          "en": "Do you know the root cause yet?",
+          "vi": "Các bạn đã biết nguyên nhân gốc rễ chưa?",
+          "audio": "audio/d50_l3.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Yes, it happened due to an unexpected data spike. I recommend a quick workaround today.",
+          "vi": "Rồi ạ, sự cố do lượng dữ liệu tăng đột biến ngoài dự kiến. Tôi đề xuất một cách xử lý tạm thời hôm nay.",
+          "audio": "audio/d50_l4.mp3"
+        },
+        {
+          "speaker": "Rachel",
+          "voice": "female",
+          "en": "If that prevents more delays, let's do it. Also, can we add a custom PDF export?",
+          "vi": "Nếu cách đó tránh chậm trễ thêm thì làm luôn nhé. Ngoài ra, ta có thể thêm xuất PDF tùy chỉnh không?",
+          "audio": "audio/d50_l5.mp3"
+        },
+        {
+          "speaker": "Nam",
+          "voice": "male",
+          "en": "Just to clarify, that feature is out of scope for now. How about we include it next month to stay within budget?",
+          "vi": "Để làm rõ thêm, tính năng đó hiện ngoài phạm vi đợt này. Hay là ta đưa vào tháng sau để giữ đúng ngân sách nhé?",
+          "audio": "audio/d50_l6.mp3"
+        },
+        {
+          "speaker": "Rachel",
+          "voice": "female",
+          "en": "That's a fair compromise. Please keep me updated on the fix.",
+          "vi": "Đó là giải pháp dung hòa hợp lý. Nhớ cập nhật cho tôi tiến độ sửa lỗi nhé.",
+          "audio": "audio/d50_l7.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d50_q1",
+        "kind": "fill",
+        "prompt": "The app crashed ___ an unexpected update error.",
+        "options": [
+          "due to",
+          "because",
+          "in order to",
+          "so that"
+        ],
+        "answer": 0,
+        "explain": "Dùng 'due to' trước cụm danh từ 'an unexpected update error'."
+      },
+      {
+        "id": "d50_q2",
+        "kind": "fill",
+        "prompt": "We applied a ___ fix so users can log in immediately.",
+        "options": [
+          "root",
+          "temporary",
+          "frustrated",
+          "specific"
+        ],
+        "answer": 1,
+        "explain": "'temporary fix' nghĩa là bản sửa tạm thời."
+      },
+      {
+        "id": "d50_q3",
+        "kind": "fill",
+        "prompt": "If we ___ the plan now, we will avoid extra costs later.",
+        "options": [
+          "will adjust",
+          "adjusted",
+          "adjust",
+          "adjusting"
+        ],
+        "answer": 2,
+        "explain": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề 'If'."
+      },
+      {
+        "id": "d50_q4",
+        "kind": "fill",
+        "prompt": "Could you ___ on which task is your top priority this week?",
+        "options": [
+          "address",
+          "prevent",
+          "agree",
+          "elaborate"
+        ],
+        "answer": 3,
+        "explain": "'elaborate on' nghĩa là giải thích chi tiết thêm về thông tin còn chưa rõ."
+      },
+      {
+        "id": "d50_q5",
+        "kind": "fill",
+        "prompt": "Both teams worked together to find a ___ on the delivery date.",
+        "options": [
+          "middle ground",
+          "inconvenience",
+          "glitch",
+          "expectation"
+        ],
+        "answer": 0,
+        "explain": "Cụm cố định 'find a middle ground' nghĩa là tìm được điểm chung / giải pháp dung hòa."
+      },
+      {
+        "id": "d50_q6",
+        "kind": "fill",
+        "prompt": "Our engineer is working hard to ___ your complaint today.",
+        "options": [
+          "propose",
+          "address",
+          "declare",
+          "estimate"
+        ],
+        "answer": 1,
+        "explain": "'address a complaint' nghĩa là xử lý khiếu nại."
+      },
+      {
+        "id": "d50_q7",
+        "kind": "listen",
+        "audioText": "Just to clarify, would you like us to focus on speed or new features first?",
+        "audio": "audio/d50_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói hỏi khách muốn ưu tiên tốc độ hay tính năng mới trước.",
+          "Người nói thông báo cả hai hạng mục đều đã hoàn thành.",
+          "Người nói đề nghị dừng dự án để giảm ngân sách.",
+          "Người nói xin lỗi vì không làm được tính năng mới."
+        ],
+        "answer": 0,
+        "explain": "'focus on speed or new features first' hỏi rõ thứ tự ưu tiên giữa tốc độ và tính năng mới."
+      },
+      {
+        "id": "d50_q8",
+        "kind": "listen",
+        "audioText": "We apologize for the inconvenience and will keep you updated every two hours.",
+        "audio": "audio/d50_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ sẽ gửi báo cáo một lần vào cuối tuần.",
+          "Họ xin lỗi vì sự bất tiện và sẽ cập nhật mỗi hai tiếng.",
+          "Họ nhờ khách hàng tự kiểm tra hệ thống sau hai tiếng.",
+          "Sự cố đã được giải quyết xong hai tiếng trước."
+        ],
+        "answer": 1,
+        "explain": "'apologize for the inconvenience' (xin lỗi vì sự bất tiện) và 'keep you updated every two hours' (cập nhật mỗi 2 tiếng)."
+      },
+      {
+        "id": "d50_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tính năng đó nằm ngoài phạm vi của giai đoạn một.'",
+        "words": [
+          "That",
+          "feature",
+          "is",
+          "out",
+          "of",
+          "scope",
+          "for",
+          "phase",
+          "one."
+        ],
+        "answerText": "That feature is out of scope for phase one.",
+        "explain": "Cấu trúc 'be out of scope for + giai đoạn/dự án' dùng để nêu rõ hạng mục nằm ngoài phạm vi."
+      },
+      {
+        "id": "d50_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Nếu chúng ta dùng giải pháp tạm này, chúng ta sẽ ngăn được chậm trễ.'",
+        "words": [
+          "If",
+          "we",
+          "use",
+          "this",
+          "workaround,",
+          "we",
+          "will",
+          "prevent",
+          "delays."
+        ],
+        "answerText": "If we use this workaround, we will prevent delays.",
+        "explain": "Câu điều kiện loại 1 chuẩn: If + hiện tại đơn, S + will + động từ nguyên mẫu."
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "phase": 2,
+    "week": 7,
+    "type": "rest",
+    "title": "Ngày nghỉ & Giữ chuỗi Tuần 7",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Tuyệt vời! Bạn đã hoàn thành Tuần 7 với trọn bộ kỹ năng giải thích sự cố, thương lượng và xử lý phàn nàn chuyên nghiệp. Hôm nay hãy ôn nhanh vài thẻ SRS để giữ streak nhé.",
+    "tip": "Mẹo: Khi nghe lại hội thoại Ngày 50, hãy nhẩm theo giọng điệu bình tĩnh và dứt khoát của nhân vật khi xử lý sự cố với khách hàng.",
+    "weekDays": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  {
+    "day": 52,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Sân bay, thủ tục check-in & hải quan cơ bản",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d52_v1",
+        "word": "boarding pass",
+        "ipa": "/ˈbɔːrdɪŋ pæs/",
+        "pos": "n",
+        "meaning": "thẻ lên máy bay",
+        "collocation": "show your boarding pass",
+        "example": "Please have your passport and boarding pass ready at the gate.",
+        "exampleVi": "Vui lòng chuẩn bị sẵn hộ chiếu và thẻ lên máy bay tại cổng.",
+        "audioWord": "audio/d52_v1_w.mp3",
+        "audioExample": "audio/d52_v1_e.mp3"
+      },
+      {
+        "id": "d52_v2",
+        "word": "carry-on",
+        "ipa": "/ˈkæri ɑːn/",
+        "pos": "n",
+        "meaning": "hành lý xách tay",
+        "collocation": "a carry-on bag",
+        "example": "I'm traveling light with just one carry-on bag.",
+        "exampleVi": "Tôi đi gọn nhẹ chỉ với một túi hành lý xách tay.",
+        "audioWord": "audio/d52_v2_w.mp3",
+        "audioExample": "audio/d52_v2_e.mp3"
+      },
+      {
+        "id": "d52_v3",
+        "word": "departure gate",
+        "ipa": "/dɪˈpɑːrtʃər ɡeɪt/",
+        "pos": "n",
+        "meaning": "cổng khởi hành",
+        "collocation": "head to the departure gate",
+        "example": "Our departure gate was just changed from B4 to C12.",
+        "exampleVi": "Cổng khởi hành của chúng ta vừa đổi từ B4 sang C12.",
+        "audioWord": "audio/d52_v3_w.mp3",
+        "audioExample": "audio/d52_v3_e.mp3"
+      },
+      {
+        "id": "d52_v4",
+        "word": "declare",
+        "ipa": "/dɪˈkler/",
+        "pos": "v",
+        "meaning": "khai báo (hải quan)",
+        "collocation": "nothing to declare",
+        "example": "Do you have any food or electronics to declare at customs?",
+        "exampleVi": "Bạn có thực phẩm hay đồ điện tử nào cần khai báo ở hải quan không?",
+        "audioWord": "audio/d52_v4_w.mp3",
+        "audioExample": "audio/d52_v4_e.mp3"
+      },
+      {
+        "id": "d52_v5",
+        "word": "layover",
+        "ipa": "/ˈleɪoʊvər/",
+        "pos": "n",
+        "meaning": "thời gian quá cảnh giữa hai chặng bay",
+        "collocation": "a two-hour layover",
+        "example": "I have a two-hour layover in Singapore before flying to Tokyo.",
+        "exampleVi": "Tôi có hai tiếng quá cảnh ở Singapore trước khi bay đi Tokyo.",
+        "audioWord": "audio/d52_v5_w.mp3",
+        "audioExample": "audio/d52_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Could I have a/an [loại chỗ ngồi] seat and check in [hành lý], please?",
+      "usage": "Mẫu câu ngắn gọn, lịch sự dùng ngay tại quầy làm thủ tục sân bay để xin chỗ ngồi mong muốn và ký gửi hành lý.",
+      "examples": [
+        {
+          "en": "Could I have an aisle seat and check in this suitcase, please?",
+          "vi": "Cho tôi xin ghế gần lối đi và ký gửi chiếc vali này được không?",
+          "audio": "audio/d52_p1.mp3"
+        },
+        {
+          "en": "Could I have a window seat? I only have a carry-on bag today.",
+          "vi": "Cho tôi xin ghế cạnh cửa sổ nhé? Hôm nay tôi chỉ có hành lý xách tay thôi.",
+          "audio": "audio/d52_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d52_q1",
+        "kind": "fill",
+        "prompt": "You need to scan your ___ before walking onto the plane.",
+        "options": [
+          "layover",
+          "boarding pass",
+          "customs",
+          "declare"
+        ],
+        "answer": 1,
+        "explain": "'boarding pass' là thẻ lên máy bay cần quét tại cửa ra máy bay."
+      },
+      {
+        "id": "d52_q2",
+        "kind": "fill",
+        "prompt": "Since I have nothing to ___, I walked through the green customs lane.",
+        "options": [
+          "board",
+          "carry",
+          "declare",
+          "depart"
+        ],
+        "answer": 2,
+        "explain": "Cụm cố định tại hải quan là 'have nothing to declare' (không có gì cần khai báo)."
+      },
+      {
+        "id": "d52_q3",
+        "kind": "listen",
+        "audioText": "Your flight leaves from departure gate A7, and boarding starts in twenty minutes.",
+        "audio": "audio/d52_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Chuyến bay khởi hành từ cổng A7 và bắt đầu lên máy bay sau 20 phút.",
+          "Chuyến bay bị trễ 20 phút tại cổng B7.",
+          "Hành khách cần đổi sang cổng A7 sau khi hạ cánh.",
+          "Cổng A7 đã đóng cửa từ 20 phút trước."
+        ],
+        "answer": 0,
+        "explain": "'departure gate A7' (cổng khởi hành A7) và 'boarding starts in twenty minutes' (lên máy bay sau 20 phút nữa)."
+      },
+      {
+        "id": "d52_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi có ba tiếng quá cảnh ở Bangkok.'",
+        "words": [
+          "I",
+          "have",
+          "a",
+          "three-hour",
+          "layover",
+          "in",
+          "Bangkok."
+        ],
+        "answerText": "I have a three-hour layover in Bangkok.",
+        "explain": "Cụm tính từ ghép 'three-hour' không thêm 's' khi đứng trước danh từ 'layover'."
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Đặt phòng khách sạn & yêu cầu tiện ích",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d53_v1",
+        "word": "front desk",
+        "ipa": "/ˌfrʌnt ˈdesk/",
+        "pos": "n",
+        "meaning": "quầy lễ tân (khách sạn)",
+        "collocation": "check with the front desk",
+        "example": "Please call the front desk if you need an extra key card.",
+        "exampleVi": "Vui lòng gọi quầy lễ tân nếu bạn cần thêm thẻ phòng.",
+        "audioWord": "audio/d53_v1_w.mp3",
+        "audioExample": "audio/d53_v1_e.mp3"
+      },
+      {
+        "id": "d53_v2",
+        "word": "amenity",
+        "ipa": "/əˈmenəti/",
+        "pos": "n",
+        "meaning": "tiện ích (khách sạn/phòng ở)",
+        "collocation": "basic room amenities",
+        "example": "The hotel offers great amenities, including a gym and workspace.",
+        "exampleVi": "Khách sạn có các tiện ích rất tốt, bao gồm phòng gym và không gian làm việc.",
+        "audioWord": "audio/d53_v2_w.mp3",
+        "audioExample": "audio/d53_v2_e.mp3"
+      },
+      {
+        "id": "d53_v3",
+        "word": "late checkout",
+        "ipa": "/leɪt ˈtʃekaʊt/",
+        "pos": "n",
+        "meaning": "trả phòng muộn",
+        "collocation": "request a late checkout",
+        "example": "My flight is at 8 PM, so I requested a late checkout until 2 PM.",
+        "exampleVi": "Chuyến bay của tôi lúc 8 giờ tối nên tôi đã xin trả phòng muộn đến 2 giờ chiều.",
+        "audioWord": "audio/d53_v3_w.mp3",
+        "audioExample": "audio/d53_v3_e.mp3"
+      },
+      {
+        "id": "d53_v4",
+        "word": "housekeeping",
+        "ipa": "/ˈhaʊskiːpɪŋ/",
+        "pos": "n",
+        "meaning": "bộ phận dọn phòng",
+        "collocation": "call housekeeping",
+        "example": "Could you ask housekeeping to bring two extra towels?",
+        "exampleVi": "Bạn có thể nhờ bộ phận dọn phòng mang thêm hai chiếc khăn tắm được không?",
+        "audioWord": "audio/d53_v4_w.mp3",
+        "audioExample": "audio/d53_v4_e.mp3"
+      },
+      {
+        "id": "d53_v5",
+        "word": "complimentary",
+        "ipa": "/ˌkɑːmplɪˈmentri/",
+        "pos": "adj",
+        "meaning": "miễn phí (tặng kèm dịch vụ)",
+        "collocation": "complimentary breakfast",
+        "example": "Complimentary breakfast is served on the second floor from 6:30 AM.",
+        "exampleVi": "Bữa sáng miễn phí được phục vụ ở tầng hai từ 6 giờ 30 sáng.",
+        "audioWord": "audio/d53_v5_w.mp3",
+        "audioExample": "audio/d53_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Would it be possible to [yêu cầu dịch vụ/đổi phòng] during my stay?",
+      "usage": "Cách đề nghị rất lịch sự và tự nhiên với lễ tân khách sạn, giúp tăng khả năng được hỗ trợ miễn phí.",
+      "examples": [
+        {
+          "en": "Would it be possible to get a quieter room on a higher floor?",
+          "vi": "Có thể đổi cho tôi một phòng yên tĩnh hơn ở tầng cao hơn được không?",
+          "audio": "audio/d53_p1.mp3"
+        },
+        {
+          "en": "Would it be possible to arrange a late checkout tomorrow afternoon?",
+          "vi": "Có thể sắp xếp trả phòng muộn vào chiều mai giúp tôi được không?",
+          "audio": "audio/d53_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d53_q1",
+        "kind": "fill",
+        "prompt": "You can leave your luggage at the ___ after checking out.",
+        "options": [
+          "housekeeping",
+          "amenity",
+          "front desk",
+          "complimentary"
+        ],
+        "answer": 2,
+        "explain": "'front desk' là quầy lễ tân, nơi khách có thể gửi lại hành lý sau khi trả phòng."
+      },
+      {
+        "id": "d53_q2",
+        "kind": "fill",
+        "prompt": "Water and coffee in the room are ___, so you won't be charged.",
+        "options": [
+          "complimentary",
+          "unexpected",
+          "specific",
+          "temporary"
+        ],
+        "answer": 0,
+        "explain": "'complimentary' trong khách sạn/hàng không nghĩa là miễn phí, đã bao gồm trong dịch vụ."
+      },
+      {
+        "id": "d53_q3",
+        "kind": "listen",
+        "audioText": "Please dial zero if you need housekeeping to clean your room or bring extra pillows.",
+        "audio": "audio/d53_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Bấm phím 0 để gọi xe ra sân bay.",
+          "Bấm phím 0 nếu muốn bộ phận dọn phòng vệ sinh hoặc mang thêm gối.",
+          "Bộ phận dọn phòng không làm việc sau 10 giờ sáng.",
+          "Khách cần trả thêm phí nếu mượn gối."
+        ],
+        "answer": 1,
+        "explain": "'dial zero' (bấm phím 0) và 'housekeeping to clean your room or bring extra pillows' (dọn phòng hoặc mang thêm gối)."
+      },
+      {
+        "id": "d53_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Có thể sắp xếp trả phòng muộn được không?'",
+        "words": [
+          "Would",
+          "it",
+          "be",
+          "possible",
+          "to",
+          "get",
+          "a",
+          "late",
+          "checkout?"
+        ],
+        "answerText": "Would it be possible to get a late checkout?",
+        "explain": "Cấu trúc lịch sự 'Would it be possible to + V nguyên mẫu?'."
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Hỏi đường, gọi xe & xử lý khi lạc đường",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d54_v1",
+        "word": "landmark",
+        "ipa": "/ˈlændmɑːrk/",
+        "pos": "n",
+        "meaning": "địa điểm nổi bật, mốc chỉ đường",
+        "collocation": "a well-known landmark",
+        "example": "Is there a landmark near your office so the driver can find it?",
+        "exampleVi": "Có địa điểm dễ nhận biết nào gần văn phòng bạn để tài xế dễ tìm không?",
+        "audioWord": "audio/d54_v1_w.mp3",
+        "audioExample": "audio/d54_v1_e.mp3"
+      },
+      {
+        "id": "d54_v2",
+        "word": "intersection",
+        "ipa": "/ˌɪntərˈsekʃn/",
+        "pos": "n",
+        "meaning": "ngã tư, giao lộ",
+        "collocation": "at the next intersection",
+        "example": "Turn left at the next intersection and walk two blocks.",
+        "exampleVi": "Rẽ trái ở ngã tư tiếp theo rồi đi bộ hai dãy nhà.",
+        "audioWord": "audio/d54_v2_w.mp3",
+        "audioExample": "audio/d54_v2_e.mp3"
+      },
+      {
+        "id": "d54_v3",
+        "word": "drop off",
+        "ipa": "/drɑːp ɔːf/",
+        "pos": "phr",
+        "meaning": "cho xuống xe (tại điểm đến)",
+        "collocation": "drop me off at the entrance",
+        "example": "Could you drop me off right in front of the main entrance?",
+        "exampleVi": "Anh cho tôi xuống ngay trước cổng chính được không?",
+        "audioWord": "audio/d54_v3_w.mp3",
+        "audioExample": "audio/d54_v3_e.mp3"
+      },
+      {
+        "id": "d54_v4",
+        "word": "detour",
+        "ipa": "/ˈdiːtʊr/",
+        "pos": "n",
+        "meaning": "đường vòng (tránh tắc/công trình)",
+        "collocation": "take a detour due to traffic",
+        "example": "The driver took a short detour because the main road was closed.",
+        "exampleVi": "Tài xế đi một đoạn đường vòng ngắn vì đường chính bị đóng.",
+        "audioWord": "audio/d54_v4_w.mp3",
+        "audioExample": "audio/d54_v4_e.mp3"
+      },
+      {
+        "id": "d54_v5",
+        "word": "get lost",
+        "ipa": "/ɡet lɔːst/",
+        "pos": "phr",
+        "meaning": "bị lạc đường",
+        "collocation": "get lost downtown",
+        "example": "I got lost near the train station when my map stopped loading.",
+        "exampleVi": "Tôi bị lạc gần ga tàu khi bản đồ bị đứng không tải được.",
+        "audioWord": "audio/d54_v5_w.mp3",
+        "audioExample": "audio/d54_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "Excuse me, could you tell me how to get to [địa điểm] from here?",
+      "usage": "Câu hỏi đường gián tiếp lịch sự (dùng 'how to get to...' thay vì hỏi cộc lốc), dùng được ở mọi thành phố nói tiếng Anh.",
+      "examples": [
+        {
+          "en": "Excuse me, could you tell me how to get to the nearest subway station from here?",
+          "vi": "Xin lỗi, bạn có thể chỉ tôi cách đi tới ga tàu điện ngầm gần nhất từ đây không?",
+          "audio": "audio/d54_p1.mp3"
+        },
+        {
+          "en": "Excuse me, I think I got lost. Could you tell me how to get to the convention center?",
+          "vi": "Xin lỗi, hình như tôi bị lạc rồi. Bạn có thể chỉ giúp tôi đường tới trung tâm hội nghị không?",
+          "audio": "audio/d54_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d54_q1",
+        "kind": "fill",
+        "prompt": "Go straight and turn right at the second ___.",
+        "options": [
+          "detour",
+          "intersection",
+          "drop off",
+          "layover"
+        ],
+        "answer": 1,
+        "explain": "'at the second intersection' nghĩa là tại ngã tư / giao lộ thứ hai."
+      },
+      {
+        "id": "d54_q2",
+        "kind": "fill",
+        "prompt": "Please ___ me off near the coffee shop on the corner.",
+        "options": [
+          "get",
+          "take",
+          "put",
+          "drop"
+        ],
+        "answer": 3,
+        "explain": "'drop someone off' nghĩa là thả ai đó xuống xe tại một địa điểm."
+      },
+      {
+        "id": "d54_q3",
+        "kind": "listen",
+        "audioText": "We have to take a quick detour because of road construction ahead.",
+        "audio": "audio/d54_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Họ đã đến nơi sớm hơn dự kiến.",
+          "Xe hết xăng nên phải dừng bên đường.",
+          "Họ phải đi đường vòng ngắn vì phía trước đang sửa đường.",
+          "Tài xế đi nhầm đường và bị lạc."
+        ],
+        "answer": 2,
+        "explain": "'take a quick detour' (đi đường vòng ngắn) và 'road construction ahead' (phía trước đang làm đường)."
+      },
+      {
+        "id": "d54_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn có thể chỉ tôi cách đi tới khách sạn không?'",
+        "words": [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "how",
+          "to",
+          "get",
+          "to",
+          "the",
+          "hotel?"
+        ],
+        "answerText": "Could you tell me how to get to the hotel?",
+        "explain": "Mẫu câu hỏi đường lịch sự: Could you tell me how to get to + địa điểm?"
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Sức khỏe nhẹ & mua thuốc khi đi xa",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d55_v1",
+        "word": "symptom",
+        "ipa": "/ˈsɪmptəm/",
+        "pos": "n",
+        "meaning": "triệu chứng",
+        "collocation": "mild cold symptoms",
+        "example": "My main symptoms are a sore throat and a mild headache.",
+        "exampleVi": "Các triệu chứng chính của tôi là đau họng và đau đầu nhẹ.",
+        "audioWord": "audio/d55_v1_w.mp3",
+        "audioExample": "audio/d55_v1_e.mp3"
+      },
+      {
+        "id": "d55_v2",
+        "word": "pharmacy",
+        "ipa": "/ˈfɑːrməsi/",
+        "pos": "n",
+        "meaning": "hiệu thuốc, nhà thuốc",
+        "collocation": "a nearby pharmacy",
+        "example": "Is there a 24-hour pharmacy near this hotel?",
+        "exampleVi": "Có hiệu thuốc mở 24 giờ nào gần khách sạn này không?",
+        "audioWord": "audio/d55_v2_w.mp3",
+        "audioExample": "audio/d55_v2_e.mp3"
+      },
+      {
+        "id": "d55_v3",
+        "word": "prescription",
+        "ipa": "/prɪˈskrɪpʃn/",
+        "pos": "n",
+        "meaning": "đơn thuốc bác sĩ kê",
+        "collocation": "without a prescription",
+        "example": "Do I need a doctor's prescription to buy these eye drops?",
+        "exampleVi": "Tôi có cần đơn bác sĩ để mua thuốc nhỏ mắt này không?",
+        "audioWord": "audio/d55_v3_w.mp3",
+        "audioExample": "audio/d55_v3_e.mp3"
+      },
+      {
+        "id": "d55_v4",
+        "word": "painkiller",
+        "ipa": "/ˈpeɪnkɪlər/",
+        "pos": "n",
+        "meaning": "thuốc giảm đau",
+        "collocation": "take a mild painkiller",
+        "example": "The pharmacist suggested taking a mild painkiller after meals.",
+        "exampleVi": "Dược sĩ khuyên uống một viên giảm đau nhẹ sau bữa ăn.",
+        "audioWord": "audio/d55_v4_w.mp3",
+        "audioExample": "audio/d55_v4_e.mp3"
+      },
+      {
+        "id": "d55_v5",
+        "word": "allergic",
+        "ipa": "/əˈlɜːrdʒɪk/",
+        "pos": "adj",
+        "meaning": "bị dị ứng",
+        "collocation": "be allergic to seafood",
+        "example": "Please note that I am allergic to peanuts and aspirin.",
+        "exampleVi": "Xin lưu ý là tôi bị dị ứng với đậu phộng và thuốc aspirin.",
+        "audioWord": "audio/d55_v5_w.mp3",
+        "audioExample": "audio/d55_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "I have [triệu chứng]; do you have anything over the counter for it?",
+      "usage": "Dùng ở hiệu thuốc nước ngoài để hỏi mua thuốc không kê đơn ('over the counter') cho các triệu chứng nhẹ như cảm cúm, đau đầu, đau bụng.",
+      "examples": [
+        {
+          "en": "I have a runny nose and a cough; do you have anything over the counter for it?",
+          "vi": "Tôi bị sổ mũi và ho; ở đây có thuốc không kê đơn nào trị triệu chứng này không?",
+          "audio": "audio/d55_p1.mp3"
+        },
+        {
+          "en": "I have an upset stomach; do you have anything over the counter that won't make me sleepy?",
+          "vi": "Tôi bị đau bụng nhẹ; ở đây có thuốc không kê đơn nào không gây buồn ngủ không?",
+          "audio": "audio/d55_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d55_q1",
+        "kind": "fill",
+        "prompt": "You can buy basic cold medicine at the ___ without seeing a doctor.",
+        "options": [
+          "pharmacy",
+          "landmark",
+          "symptom",
+          "reservation"
+        ],
+        "answer": 0,
+        "explain": "'pharmacy' là hiệu thuốc, nơi mua các loại thuốc cảm thông thường."
+      },
+      {
+        "id": "d55_q2",
+        "kind": "fill",
+        "prompt": "Before ordering dinner, he told the waiter he was ___ to shellfish.",
+        "options": [
+          "frustrated",
+          "flexible",
+          "allergic",
+          "complimentary"
+        ],
+        "answer": 2,
+        "explain": "Cấu trúc 'be allergic to + danh từ' nghĩa là bị dị ứng với thứ gì."
+      },
+      {
+        "id": "d55_q3",
+        "kind": "listen",
+        "audioText": "You don't need a prescription for this painkiller, just take one tablet after dinner.",
+        "audio": "audio/d55_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Phải có đơn bác sĩ mới mua được thuốc này.",
+          "Nên uống hai viên thuốc này trước bữa sáng.",
+          "Thuốc giảm đau này đã hết hàng ở hiệu thuốc.",
+          "Thuốc giảm đau này không cần đơn, chỉ cần uống 1 viên sau bữa tối."
+        ],
+        "answer": 3,
+        "explain": "'don't need a prescription' (không cần đơn thuốc) và 'one tablet after dinner' (1 viên sau bữa tối)."
+      },
+      {
+        "id": "d55_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Các triệu chứng của tôi chỉ nhẹ thôi.'",
+        "words": [
+          "My",
+          "symptoms",
+          "are",
+          "only",
+          "mild."
+        ],
+        "answerText": "My symptoms are only mild.",
+        "explain": "Danh từ số nhiều 'symptoms' đi với động từ to be 'are' và tính từ 'mild' (nhẹ)."
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Sự cố Wifi/thiết bị & nhờ hỗ trợ kỹ thuật",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d56_v1",
+        "word": "unstable",
+        "ipa": "/ʌnˈsteɪbl/",
+        "pos": "adj",
+        "meaning": "không ổn định, chập chờn",
+        "collocation": "an unstable internet connection",
+        "example": "The hotel Wi-Fi is very unstable during video calls.",
+        "exampleVi": "Wi-Fi khách sạn rất chập chờn trong lúc gọi video.",
+        "audioWord": "audio/d56_v1_w.mp3",
+        "audioExample": "audio/d56_v1_e.mp3"
+      },
+      {
+        "id": "d56_v2",
+        "word": "reboot",
+        "ipa": "/ˌriːˈbuːt/",
+        "pos": "v",
+        "meaning": "khởi động lại (máy tính/modem)",
+        "collocation": "reboot the router",
+        "example": "I tried rebooting the router, but the signal is still weak.",
+        "exampleVi": "Tôi đã thử khởi động lại bộ phát Wi-Fi nhưng tín hiệu vẫn yếu.",
+        "audioWord": "audio/d56_v2_w.mp3",
+        "audioExample": "audio/d56_v2_e.mp3"
+      },
+      {
+        "id": "d56_v3",
+        "word": "adapter",
+        "ipa": "/əˈdæptər/",
+        "pos": "n",
+        "meaning": "đầu chuyển đổi, củ sạc",
+        "collocation": "a power adapter",
+        "example": "Do you have a travel power adapter I can borrow for my laptop?",
+        "exampleVi": "Bạn có đầu chuyển ổ cắm du lịch nào cho tôi mượn để sạc laptop không?",
+        "audioWord": "audio/d56_v3_w.mp3",
+        "audioExample": "audio/d56_v3_e.mp3"
+      },
+      {
+        "id": "d56_v4",
+        "word": "freeze",
+        "ipa": "/friːz/",
+        "pos": "v",
+        "meaning": "bị treo, đơ màn hình",
+        "collocation": "my laptop keeps freezing",
+        "example": "My screen froze right before my online presentation.",
+        "exampleVi": "Màn hình của tôi bị đơ ngay trước buổi thuyết trình trực tuyến.",
+        "audioWord": "audio/d56_v4_w.mp3",
+        "audioExample": "audio/d56_v4_e.mp3"
+      },
+      {
+        "id": "d56_v5",
+        "word": "troubleshoot",
+        "ipa": "/ˈtrʌblʃuːt/",
+        "pos": "v",
+        "meaning": "kiểm tra và khắc phục sự cố kỹ thuật",
+        "collocation": "troubleshoot the network issue",
+        "example": "IT support helped me troubleshoot the VPN connection remotely.",
+        "exampleVi": "Bộ phận IT đã giúp tôi kiểm tra và khắc phục kết nối VPN từ xa.",
+        "audioWord": "audio/d56_v5_w.mp3",
+        "audioExample": "audio/d56_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "My [thiết bị/kết nối] keeps [lỗi V-ing]; could you help me [hành động hỗ trợ]?",
+      "usage": "Cấu trúc 'keep + V-ing' diễn tả lỗi xảy ra lặp đi lặp lại rất tự nhiên khi gọi bộ phận IT hoặc lễ tân hỗ trợ kỹ thuật.",
+      "examples": [
+        {
+          "en": "My Wi-Fi keeps disconnecting; could you help me reset the network?",
+          "vi": "Wi-Fi của tôi cứ bị ngắt kết nối liên tục; bạn giúp tôi đặt lại mạng được không?",
+          "audio": "audio/d56_p1.mp3"
+        },
+        {
+          "en": "My laptop keeps freezing during meetings; could you help me troubleshoot it?",
+          "vi": "Laptop của tôi cứ bị đơ trong lúc họp; bạn giúp tôi kiểm tra sự cố được không?",
+          "audio": "audio/d56_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d56_q1",
+        "kind": "fill",
+        "prompt": "My phone battery is low, and I forgot my travel ___ at home.",
+        "options": [
+          "adapter",
+          "symptom",
+          "detour",
+          "scope"
+        ],
+        "answer": 0,
+        "explain": "'travel adapter' là đầu chuyển ổ cắm/củ sạc mang đi công tác."
+      },
+      {
+        "id": "d56_q2",
+        "kind": "fill",
+        "prompt": "The first step to ___ a slow connection is to reboot the router.",
+        "options": [
+          "freeze",
+          "declare",
+          "troubleshoot",
+          "compromise"
+        ],
+        "answer": 2,
+        "explain": "'troubleshoot' nghĩa là dò lỗi và xử lý sự cố kỹ thuật."
+      },
+      {
+        "id": "d56_q3",
+        "kind": "listen",
+        "audioText": "Sorry, my connection is unstable, so I'm going to turn off my camera.",
+        "audio": "audio/d56_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói rời khỏi cuộc họp vì hết pin.",
+          "Người nói tắt camera vì kết nối mạng không ổn định.",
+          "Người nói muốn mọi người bật camera lên.",
+          "Camera của người nói bị hỏng hoàn toàn."
+        ],
+        "answer": 1,
+        "explain": "'connection is unstable' (mạng không ổn định) nên 'turn off my camera' (tắt camera)."
+      },
+      {
+        "id": "d56_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Bạn đã thử khởi động lại bộ phát mạng chưa?'",
+        "words": [
+          "Have",
+          "you",
+          "tried",
+          "rebooting",
+          "the",
+          "router?"
+        ],
+        "answerText": "Have you tried rebooting the router?",
+        "explain": "Cấu trúc 'try + V-ing' dùng để gợi ý thử một cách khắc phục ('tried rebooting')."
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "phase": 2,
+    "week": 8,
+    "type": "weekly_review",
+    "title": "Ôn Tuần 8: Chuyến công tác thực tế",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 9,
+    "reviewDays": [
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "dialogue": {
+      "title": "Checking In After a Long Business Trip",
+      "context": "Linh đến khách sạn sau chuyến bay quá cảnh dài và trao đổi với nhân viên lễ tân David về phòng, hiệu thuốc và Wi-Fi.",
+      "lines": [
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Good evening! I have a reservation under Linh Pham. I just arrived after a long layover.",
+          "vi": "Chào buổi tối! Tôi có đặt phòng dưới tên Linh Pham. Tôi vừa tới sau chặng quá cảnh dài.",
+          "audio": "audio/d57_l1.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Welcome, Ms. Pham! Here is your key. Complimentary breakfast starts at seven.",
+          "vi": "Chào mừng chị Pham! Đây là chìa khóa phòng ạ. Bữa sáng miễn phí bắt đầu lúc 7 giờ.",
+          "audio": "audio/d57_l2.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Thanks. Would it be possible to get a late checkout on Friday and borrow a power adapter?",
+          "vi": "Cảm ơn anh. Có thể cho tôi trả phòng muộn vào thứ Sáu và mượn đầu chuyển ổ cắm được không?",
+          "audio": "audio/d57_l3.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Certainly! I'll note a 2 PM checkout and send housekeeping up with an adapter.",
+          "vi": "Chắc chắn rồi ạ! Tôi sẽ ghi chú trả phòng lúc 2 giờ chiều và nhờ bộ phận dọn phòng mang đầu chuyển lên.",
+          "audio": "audio/d57_l4.mp3"
+        },
+        {
+          "speaker": "Linh",
+          "voice": "female",
+          "en": "Also, I have a mild headache. Could you tell me how to get to the nearest pharmacy?",
+          "vi": "Ngoài ra tôi hơi đau đầu nhẹ. Anh chỉ giúp tôi đường ra hiệu thuốc gần nhất được không?",
+          "audio": "audio/d57_l5.mp3"
+        },
+        {
+          "speaker": "David",
+          "voice": "male",
+          "en": "Just turn right at the next intersection. And call us anytime if your Wi-Fi feels unstable.",
+          "vi": "Chị cứ rẽ phải ở ngã tư tiếp theo là thấy. Và cứ gọi lễ tân bất cứ lúc nào nếu thấy Wi-Fi chập chờn nhé.",
+          "audio": "audio/d57_l6.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d57_q1",
+        "kind": "fill",
+        "prompt": "I only brought one ___ bag so I didn't have to wait at baggage claim.",
+        "options": [
+          "carry-on",
+          "layover",
+          "detour",
+          "adapter"
+        ],
+        "answer": 0,
+        "explain": "'carry-on bag' là hành lý xách tay, không cần chờ lấy ở băng chuyền."
+      },
+      {
+        "id": "d57_q2",
+        "kind": "fill",
+        "prompt": "Our ___ gate was moved to Terminal 2, so we walked very fast.",
+        "options": [
+          "reservation",
+          "departure",
+          "pharmacy",
+          "housekeeping"
+        ],
+        "answer": 1,
+        "explain": "'departure gate' là cổng khởi hành."
+      },
+      {
+        "id": "d57_q3",
+        "kind": "fill",
+        "prompt": "Does this hotel offer ___ airport shuttle service for guests?",
+        "options": [
+          "allergic",
+          "unstable",
+          "complimentary",
+          "frustrated"
+        ],
+        "answer": 2,
+        "explain": "'complimentary' nghĩa là miễn phí đi kèm dịch vụ khách sạn."
+      },
+      {
+        "id": "d57_q4",
+        "kind": "fill",
+        "prompt": "Please ask the taxi driver to ___ you off at the north entrance.",
+        "options": [
+          "get",
+          "reboot",
+          "declare",
+          "drop"
+        ],
+        "answer": 3,
+        "explain": "'drop someone off' nghĩa là thả khách xuống xe."
+      },
+      {
+        "id": "d57_q5",
+        "kind": "fill",
+        "prompt": "Are you ___ to any medicine before I recommend this painkiller?",
+        "options": [
+          "allergic",
+          "flexible",
+          "temporary",
+          "specific"
+        ],
+        "answer": 0,
+        "explain": "'be allergic to' nghĩa là bị dị ứng với loại thuốc/thức ăn nào đó."
+      },
+      {
+        "id": "d57_q6",
+        "kind": "fill",
+        "prompt": "My laptop screen keeps ___ whenever I open the large presentation.",
+        "options": [
+          "declaring",
+          "freezing",
+          "departing",
+          "agreeing"
+        ],
+        "answer": 1,
+        "explain": "'keeps freezing' diễn tả màn hình máy tính liên tục bị đơ/treo."
+      },
+      {
+        "id": "d57_q7",
+        "kind": "listen",
+        "audioText": "Excuse me, I got lost near the museum. Could you point me toward the main intersection?",
+        "audio": "audio/d57_q7.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đang tìm đường vào bên trong bảo tàng.",
+          "Người nói bị lạc gần bảo tàng và hỏi hướng ra ngã tư chính.",
+          "Người nói muốn tài xế dừng xe tại bảo tàng.",
+          "Người nói khuyên không nên đi qua ngã tư chính."
+        ],
+        "answer": 1,
+        "explain": "'got lost near the museum' (bị lạc gần bảo tàng) và 'toward the main intersection' (hướng về ngã tư chính)."
+      },
+      {
+        "id": "d57_q8",
+        "kind": "listen",
+        "audioText": "We tried rebooting the router, so the IT team is coming to troubleshoot the Wi-Fi now.",
+        "audio": "audio/d57_q8.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Mạng đã ổn định sau khi khởi động lại bộ phát.",
+          "Khách cần tự mua bộ phát Wi-Fi mới.",
+          "Họ đã thử khởi động lại bộ phát nên đội IT đang tới kiểm tra sự cố Wi-Fi.",
+          "Đội IT sẽ tới kiểm tra vào sáng mai."
+        ],
+        "answer": 2,
+        "explain": "'tried rebooting the router' và 'coming to troubleshoot the Wi-Fi now'."
+      },
+      {
+        "id": "d57_q9",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi có đặt phòng trước dưới tên David.'",
+        "words": [
+          "I",
+          "have",
+          "a",
+          "reservation",
+          "under",
+          "the",
+          "name",
+          "David."
+        ],
+        "answerText": "I have a reservation under the name David.",
+        "explain": "Mẫu câu chuẩn khi nhận phòng: 'I have a reservation under the name...'."
+      },
+      {
+        "id": "d57_q10",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Tôi có cần đơn bác sĩ cho thuốc giảm đau này không?'",
+        "words": [
+          "Do",
+          "I",
+          "need",
+          "a",
+          "prescription",
+          "for",
+          "this",
+          "painkiller?"
+        ],
+        "answerText": "Do I need a prescription for this painkiller?",
+        "explain": "Câu hỏi hiện tại đơn: Do + I + need + danh từ + for + loại thuốc?"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "phase": 2,
+    "week": 8,
+    "type": "rest",
+    "title": "Ngày nghỉ & Chuẩn bị kiểm tra Chặng 2",
+    "topic": "Ôn tập nhẹ nhàng",
+    "estimatedMinutes": 3,
+    "message": "Bạn đã đi gần hết Chặng 2 rồi! Nghỉ ngơi nhẹ nhàng hôm nay, ôn SRS các từ vựng công việc và công tác để sẵn sàng bứt phá Ngày 59 và cột mốc Ngày 60.",
+    "tip": "Mẹo: Dành 2 phút xem lại các cấu trúc lịch sự (Could you..., Would it be possible..., If we...) vì chúng xuất hiện rất nhiều trong bài kiểm tra Chặng 2.",
+    "weekDays": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ]
+  },
+  {
+    "day": 59,
+    "phase": 2,
+    "week": 8,
+    "type": "daily",
+    "title": "Tổng hợp câu điều kiện 1–2 & mẫu câu công việc",
+    "topic": "Di chuyển, Công tác & Xử lý tình huống",
+    "estimatedMinutes": 8,
+    "vocab": [
+      {
+        "id": "d59_v1",
+        "word": "scenario",
+        "ipa": "/səˈnerioʊ/",
+        "pos": "n",
+        "meaning": "kịch bản, tình huống giả định",
+        "collocation": "a realistic scenario",
+        "example": "Let's plan for the worst-case scenario before the product launch.",
+        "exampleVi": "Hãy lên kế hoạch cho kịch bản xấu nhất trước ngày ra mắt sản phẩm.",
+        "audioWord": "audio/d59_v1_w.mp3",
+        "audioExample": "audio/d59_v1_e.mp3"
+      },
+      {
+        "id": "d59_v2",
+        "word": "backup plan",
+        "ipa": "/ˈbækʌp plæn/",
+        "pos": "n",
+        "meaning": "phương án dự phòng",
+        "collocation": "prepare a backup plan",
+        "example": "Let's prepare a backup plan in case the flights are delayed.",
+        "exampleVi": "Hãy chuẩn bị một phương án dự phòng phòng khi các chuyến bay bị trễ.",
+        "audioWord": "audio/d59_v2_w.mp3",
+        "audioExample": "audio/d59_v2_e.mp3"
+      },
+      {
+        "id": "d59_v3",
+        "word": "feasible",
+        "ipa": "/ˈfiːzəbl/",
+        "pos": "adj",
+        "meaning": "khả thi, có thể thực hiện được",
+        "collocation": "a feasible plan",
+        "example": "Finishing all ten screens in two days is not feasible.",
+        "exampleVi": "Hoàn thành cả mười màn hình trong hai ngày là không khả thi.",
+        "audioWord": "audio/d59_v3_w.mp3",
+        "audioExample": "audio/d59_v3_e.mp3"
+      },
+      {
+        "id": "d59_v4",
+        "word": "otherwise",
+        "ipa": "/ˈʌðərwaɪz/",
+        "pos": "adv",
+        "meaning": "nếu không thì",
+        "collocation": "act now, otherwise we will miss the launch",
+        "example": "Please confirm by noon; otherwise, we will have to reschedule.",
+        "exampleVi": "Vui lòng xác nhận trước trưa; nếu không, chúng tôi sẽ phải đổi lịch.",
+        "audioWord": "audio/d59_v4_w.mp3",
+        "audioExample": "audio/d59_v4_e.mp3"
+      },
+      {
+        "id": "d59_v5",
+        "word": "in case",
+        "ipa": "/ɪn keɪs/",
+        "pos": "phr",
+        "meaning": "phòng khi, trong trường hợp",
+        "collocation": "bring a backup charger in case",
+        "example": "Save a local copy of the slides in case the Wi-Fi goes down.",
+        "exampleVi": "Hãy lưu một bản sao slide trên máy phòng khi mạng Wi-Fi bị rớt.",
+        "audioWord": "audio/d59_v5_w.mp3",
+        "audioExample": "audio/d59_v5_e.mp3"
+      }
+    ],
+    "pattern": {
+      "formula": "If we [hiện tại đơn], we will [V] (Loại 1: thực tế)  |  If we [quá khứ đơn], we would [V] (Loại 2: giả định/đề xuất mềm)",
+      "usage": "Phân biệt nhanh: dùng Loại 1 cho kế hoạch khả thi thực tế; dùng Loại 2 cho tình huống giả định hiện tại không có thật hoặc khi muốn đề xuất thật nhẹ nhàng, lịch sự.",
+      "examples": [
+        {
+          "en": "If we send the invoice today, the client will pay before Friday.",
+          "vi": "Nếu chúng ta gửi hóa đơn hôm nay, khách hàng sẽ thanh toán trước thứ Sáu. (Khả thi - Loại 1)",
+          "audio": "audio/d59_p1.mp3"
+        },
+        {
+          "en": "If we had a larger budget, we would hire two more designers.",
+          "vi": "Nếu chúng ta có ngân sách lớn hơn, chúng ta sẽ tuyển thêm hai nhà thiết kế. (Giả định - Loại 2)",
+          "audio": "audio/d59_p2.mp3"
+        }
+      ]
+    },
+    "quiz": [
+      {
+        "id": "d59_q1",
+        "kind": "fill",
+        "prompt": "If we ___ more time right now, we would test every single scenario.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "having"
+        ],
+        "answer": 1,
+        "explain": "Mệnh đề chính dùng 'would test' (câu điều kiện loại 2), nên mệnh đề 'If' phải chia quá khứ đơn ('had')."
+      },
+      {
+        "id": "d59_q2",
+        "kind": "fill",
+        "prompt": "Bring a printed boarding pass ___ your phone battery dies.",
+        "options": [
+          "otherwise",
+          "feasible",
+          "in case",
+          "backup plan"
+        ],
+        "answer": 2,
+        "explain": "'in case + mệnh đề' nghĩa là phòng khi điều gì đó xảy ra."
+      },
+      {
+        "id": "d59_q3",
+        "kind": "listen",
+        "audioText": "We need to approve the final design today; otherwise, the launch date won't be feasible.",
+        "audio": "audio/d59_q3.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Ngày ra mắt đã được chốt xong từ hôm qua.",
+          "Cần duyệt thiết kế hôm nay, nếu không ngày ra mắt sẽ không khả thi.",
+          "Thiết kế đã được duyệt và sẵn sàng ra mắt sớm.",
+          "Họ muốn hủy ngày ra mắt để tìm phương án dự phòng."
+        ],
+        "answer": 1,
+        "explain": "'otherwise' (nếu không thì) và 'won't be feasible' (sẽ không khả thi)."
+      },
+      {
+        "id": "d59_q4",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Nếu tôi là bạn, tôi sẽ chuẩn bị một phương án dự phòng.'",
+        "words": [
+          "If",
+          "I",
+          "were",
+          "you,",
+          "I",
+          "would",
+          "prepare",
+          "a",
+          "backup",
+          "plan."
+        ],
+        "answerText": "If I were you, I would prepare a backup plan.",
+        "explain": "Mẫu câu điều kiện loại 2 kinh điển khi góp ý lịch sự: 'If I were you, I would + V'."
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "phase": 2,
+    "week": 8,
+    "type": "milestone",
+    "title": "Tổng kết Chặng 2: Giao tiếp công việc & Xử lý tình huống",
+    "topic": "Kiểm tra cột mốc Tháng 2",
+    "estimatedMinutes": 15,
+    "passScore": 70,
+    "badge": {
+      "id": "badge_p2",
+      "name": "Bản lĩnh công sở",
+      "icon": "💼",
+      "desc": "Hoàn thành 60 ngày và làm chủ giao tiếp công việc & xử lý tình huống."
+    },
+    "readings": [
+      {
+        "id": "m2_r1",
+        "title": "Handling a Last-Minute Client Issue",
+        "text": "On Wednesday morning, Minh received an urgent email from a key client in Melbourne. Their online checkout had stopped working due to an unexpected payment update. Minh replied within ten minutes to apologize for the inconvenience and assure them that his team took full responsibility. During a brief call, he clarified the main priority and proposed a temporary workaround so sales could continue immediately. The client also asked for a brand-new loyalty feature, but Minh politely explained it was out of scope for the current sprint. Instead, they agreed on a fair compromise: his engineers would resolve the checkout bug first and schedule the new feature for next month.",
+        "viSummary": "Minh nhanh chóng tiếp nhận sự cố thanh toán khẩn cấp của khách hàng, xin lỗi chuyên nghiệp, đề xuất cách xử lý tạm thời và thương lượng dời tính năng mới ngoài phạm vi sang tháng sau.",
+        "audio": "audio/d60_r1.mp3",
+        "questions": [
+          {
+            "id": "m2_r1_q1",
+            "prompt": "What caused the client's online checkout issue?",
+            "options": [
+              "A hotel Wi-Fi outage",
+              "An unexpected payment update",
+              "A missing email attachment",
+              "A change in the meeting agenda"
+            ],
+            "answer": 1,
+            "explain": "Đoạn văn nêu rõ: 'stopped working due to an unexpected payment update'."
+          },
+          {
+            "id": "m2_r1_q2",
+            "prompt": "Why did Minh suggest a temporary workaround?",
+            "options": [
+              "To cancel the client's contract",
+              "To increase the monthly fee",
+              "So the client's sales could continue right away",
+              "Because his engineers were on vacation"
+            ],
+            "answer": 2,
+            "explain": "Đoạn văn viết: 'proposed a temporary workaround so sales could continue immediately'."
+          },
+          {
+            "id": "m2_r1_q3",
+            "prompt": "What did Minh and the client agree on regarding the new loyalty feature?",
+            "options": [
+              "To schedule it for next month after fixing the bug",
+              "To finish it before Wednesday afternoon",
+              "To remove it permanently from the project",
+              "To hire another agency to build it"
+            ],
+            "answer": 0,
+            "explain": "Hai bên thống nhất sửa lỗi thanh toán trước và lên lịch tính năng mới cho tháng sau ('schedule the new feature for next month')."
+          }
+        ]
+      },
+      {
+        "id": "m2_r2",
+        "title": "A Smooth Business Trip to Singapore",
+        "text": "Last week, Lan flew to Singapore for a two-day client workshop. Because she packed only a carry-on bag, she walked straight out of the airport after passing customs with nothing to declare. When she checked in at her hotel, she asked if a late checkout was possible on Friday afternoon. The receptionist confirmed it and reminded her about complimentary breakfast on the third floor. That evening, Lan's hotel Wi-Fi became unstable while she was rehearsing her slides, and she noticed she had forgotten her travel adapter. Fortunately, housekeeping delivered an adapter quickly, and IT rebooted the router so her presentation went smoothly the next morning.",
+        "viSummary": "Lan có chuyến công tác suôn sẻ tại Singapore: mang hành lý xách tay gọn nhẹ, xin trả phòng muộn thành công và được khách sạn hỗ trợ nhanh đầu chuyển sạc cùng mạng Wi-Fi trước buổi thuyết trình.",
+        "audio": "audio/d60_r2.mp3",
+        "questions": [
+          {
+            "id": "m2_r2_q1",
+            "prompt": "Why could Lan leave the airport quickly?",
+            "options": [
+              "Her flight arrived two hours early",
+              "She had a private driver at the gate",
+              "She only carried a carry-on bag and had nothing to declare",
+              "She skipped the check-in process"
+            ],
+            "answer": 2,
+            "explain": "Đoạn văn nêu: 'packed only a carry-on bag' và 'passing customs with nothing to declare'."
+          },
+          {
+            "id": "m2_r2_q2",
+            "prompt": "What two problems did Lan face in her hotel room that evening?",
+            "options": [
+              "A lost passport and a sore throat",
+              "Unstable Wi-Fi and a forgotten travel adapter",
+              "A noisy room and a missed breakfast",
+              "A frozen phone and a cancelled taxi"
+            ],
+            "answer": 1,
+            "explain": "Đoạn văn nói Wi-Fi bị chập chờn ('unstable') và Lan quên đầu chuyển sạc ('forgotten her travel adapter')."
+          },
+          {
+            "id": "m2_r2_q3",
+            "prompt": "How was the Wi-Fi issue fixed?",
+            "options": [
+              "Lan moved to a nearby coffee shop",
+              "Lan bought a new router at the pharmacy",
+              "She cancelled the next morning's workshop",
+              "The IT team rebooted the router"
+            ],
+            "answer": 3,
+            "explain": "Câu cuối ghi rõ: 'IT rebooted the router so her presentation went smoothly'."
+          }
+        ]
+      }
+    ],
+    "quiz": [
+      {
+        "id": "d60_q1",
+        "kind": "fill",
+        "prompt": "Please find the updated proposal ___ to this email for your review.",
+        "options": [
+          "attached",
+          "attaching",
+          "attach",
+          "attachment"
+        ],
+        "answer": 0,
+        "explain": "Mẫu câu email công việc chuẩn: 'Please find [tài liệu] attached to this email'."
+      },
+      {
+        "id": "d60_q2",
+        "kind": "fill",
+        "prompt": "I'd love to help this afternoon, ___ I'm fully booked until 5 PM.",
+        "options": [
+          "because",
+          "unfortunately",
+          "therefore",
+          "otherwise"
+        ],
+        "answer": 1,
+        "explain": "Dùng 'unfortunately' để từ chối lịch sự, giảm sự đột ngột khi không thể nhận thêm việc."
+      },
+      {
+        "id": "d60_q3",
+        "kind": "fill",
+        "prompt": "I'm writing to ___ on the design feedback we discussed on Monday.",
+        "options": [
+          "drop off",
+          "get lost",
+          "follow up",
+          "check out"
+        ],
+        "answer": 2,
+        "explain": "'follow up on + sự việc' dùng để nhắc tiến độ hoặc hỏi tiếp thông tin công việc."
+      },
+      {
+        "id": "d60_q4",
+        "kind": "fill",
+        "prompt": "We ___ the user testing phase and are ready to share the results.",
+        "options": [
+          "completed already",
+          "are complete",
+          "have completed",
+          "will completed"
+        ],
+        "answer": 2,
+        "explain": "Thì Hiện tại hoàn thành ('have completed') dùng trong báo cáo để nhấn mạnh đầu việc đã xong và có kết quả ngay lúc này."
+      },
+      {
+        "id": "d60_q5",
+        "kind": "fill",
+        "prompt": "The shipment was delayed ___ an unexpected customs inspection.",
+        "options": [
+          "due to",
+          "in case",
+          "because",
+          "instead"
+        ],
+        "answer": 0,
+        "explain": "'due to' đứng trước cụm danh từ 'an unexpected customs inspection'."
+      },
+      {
+        "id": "d60_q6",
+        "kind": "fill",
+        "prompt": "If we ___ the launch by one week, we will have enough time to fix all bugs.",
+        "options": [
+          "will move",
+          "moved",
+          "move",
+          "moving"
+        ],
+        "answer": 2,
+        "explain": "Câu điều kiện loại 1 (kế hoạch thực tế): If + hiện tại đơn ('move'), S + will + V."
+      },
+      {
+        "id": "d60_q7",
+        "kind": "fill",
+        "prompt": "Could you ___ whether the client prefers option A or option B?",
+        "options": [
+          "declare",
+          "clarify",
+          "reboot",
+          "freeze"
+        ],
+        "answer": 1,
+        "explain": "'clarify whether...' dùng để hỏi làm rõ lựa chọn của khách hàng."
+      },
+      {
+        "id": "d60_q8",
+        "kind": "fill",
+        "prompt": "That extra video animation is ___ for our current budget.",
+        "options": [
+          "out of scope",
+          "on board",
+          "over the counter",
+          "in advance"
+        ],
+        "answer": 0,
+        "explain": "'out of scope' nghĩa là nằm ngoài phạm vi dự án đã thỏa thuận."
+      },
+      {
+        "id": "d60_q9",
+        "kind": "fill",
+        "prompt": "We take full ___ for the billing error and will refund you today.",
+        "options": [
+          "inconvenience",
+          "compromise",
+          "responsibility",
+          "expectation"
+        ],
+        "answer": 2,
+        "explain": "Cụm collocation chuẩn: 'take full responsibility for...' (nhận hoàn toàn trách nhiệm về...)."
+      },
+      {
+        "id": "d60_q10",
+        "kind": "fill",
+        "prompt": "Would it be possible to request a ___ until 2 PM tomorrow?",
+        "options": [
+          "boarding pass",
+          "late checkout",
+          "departure gate",
+          "root cause"
+        ],
+        "answer": 1,
+        "explain": "'request a late checkout' là yêu cầu trả phòng khách sạn muộn."
+      },
+      {
+        "id": "d60_q11",
+        "kind": "fill",
+        "prompt": "I have mild cold ___, so I stopped by a nearby pharmacy.",
+        "options": [
+          "scenarios",
+          "amenities",
+          "alternatives",
+          "symptoms"
+        ],
+        "answer": 3,
+        "explain": "'mild cold symptoms' nghĩa là các triệu chứng cảm nhẹ."
+      },
+      {
+        "id": "d60_q12",
+        "kind": "fill",
+        "prompt": "If we ___ a bigger team right now, we would finish both projects in June.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "are having"
+        ],
+        "answer": 1,
+        "explain": "Câu điều kiện loại 2 (giả định trái hiện tại): If + quá khứ đơn ('had'), S + would + V."
+      },
+      {
+        "id": "d60_q13",
+        "kind": "listen",
+        "audioText": "Just to confirm our action items, Linh will send the revised contract by Thursday afternoon.",
+        "audio": "audio/d60_q13.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Linh đã gửi hợp đồng vào sáng thứ Năm tuần trước.",
+          "Linh sẽ gửi bản hợp đồng chỉnh sửa trước chiều thứ Năm.",
+          "Khách hàng yêu cầu hủy hợp đồng trước thứ Năm.",
+          "Cuộc họp chốt đầu việc bị dời sang chiều thứ Năm."
+        ],
+        "answer": 1,
+        "explain": "'confirm our action items' (chốt đầu việc) và 'send the revised contract by Thursday afternoon' (gửi hợp đồng chỉnh sửa trước chiều thứ Năm)."
+      },
+      {
+        "id": "d60_q14",
+        "kind": "listen",
+        "audioText": "I completely understand why you're frustrated, and we are working to resolve this right away.",
+        "audio": "audio/d60_q14.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói đồng cảm với sự bực bội của khách và đang xử lý ngay lập tức.",
+          "Người nói đề nghị khách chờ thêm vài ngày nữa.",
+          "Người nói khẳng định lỗi không thuộc về đội của mình.",
+          "Người nói thông báo sự cố đã kết thúc từ hôm qua."
+        ],
+        "answer": 0,
+        "explain": "'understand why you're frustrated' (hiểu sự bực bội) và 'working to resolve this right away' (đang giải quyết ngay lập tức)."
+      },
+      {
+        "id": "d60_q15",
+        "kind": "listen",
+        "audioText": "Could you drop me off at the main entrance? I'm running late for my client meeting.",
+        "audio": "audio/d60_q15.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Người nói nhờ tài xế đợi ở cổng sau.",
+          "Người nói muốn đổi lịch họp với khách hàng.",
+          "Người nói nhờ thả xuống cổng chính vì đang sắp trễ buổi họp với khách.",
+          "Người nói bị lạc đường nên muốn quay lại khách sạn."
+        ],
+        "answer": 2,
+        "explain": "'drop me off at the main entrance' (cho xuống ở cổng chính) và 'running late for my client meeting' (sắp trễ họp khách hàng)."
+      },
+      {
+        "id": "d60_q16",
+        "kind": "listen",
+        "audioText": "Save a backup copy of your slides in case the conference Wi-Fi becomes unstable.",
+        "audio": "audio/d60_q16.mp3",
+        "prompt": "Nghe câu audio và chọn ý đúng nhất:",
+        "options": [
+          "Mạng Wi-Fi hội nghị rất mạnh nên không cần lưu bài.",
+          "Hãy lưu bản dự phòng slide phòng khi Wi-Fi hội nghị bị chập chờn.",
+          "Hãy gửi slide qua email cho lễ tân để in ra giấy.",
+          "Hội nghị đã bị hoãn do mất kết nối Wi-Fi."
+        ],
+        "answer": 1,
+        "explain": "'Save a backup copy' (lưu bản dự phòng) và 'in case the conference Wi-Fi becomes unstable' (phòng khi Wi-Fi hội nghị chập chờn)."
+      },
+      {
+        "id": "d60_q17",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Hay là chúng ta thống nhất phạm vi trước nhé?'",
+        "words": [
+          "How",
+          "about",
+          "we",
+          "agree",
+          "on",
+          "the",
+          "scope",
+          "first?"
+        ],
+        "answerText": "How about we agree on the scope first?",
+        "explain": "Cấu trúc thương lượng mềm 'How about we + V...' kết hợp cụm 'agree on the scope'."
+      },
+      {
+        "id": "d60_q18",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Vui lòng xác nhận trước trưa; nếu không, chúng ta sẽ đổi lịch.'",
+        "words": [
+          "Please",
+          "confirm",
+          "by",
+          "noon;",
+          "otherwise,",
+          "we",
+          "will",
+          "reschedule."
+        ],
+        "answerText": "Please confirm by noon; otherwise, we will reschedule.",
+        "explain": "'otherwise,' đặt sau dấu chấm phẩy để nối kết quả nếu điều kiện trước đó không xảy ra."
+      },
+      {
+        "id": "d60_q19",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Laptop của tôi cứ bị đơ trong các cuộc gọi video.'",
+        "words": [
+          "My",
+          "laptop",
+          "keeps",
+          "freezing",
+          "during",
+          "video",
+          "calls."
+        ],
+        "answerText": "My laptop keeps freezing during video calls.",
+        "explain": "Cấu trúc 'keep + V-ing' diễn tả lỗi xảy ra liên tục."
+      },
+      {
+        "id": "d60_q20",
+        "kind": "order",
+        "prompt": "Sắp xếp thành câu hoàn chỉnh: 'Cho tôi xin một ghế gần lối đi được không?'",
+        "words": [
+          "Could",
+          "I",
+          "have",
+          "an",
+          "aisle",
+          "seat,",
+          "please?"
+        ],
+        "answerText": "Could I have an aisle seat, please?",
+        "explain": "Mẫu câu yêu cầu lịch sự tại quầy làm thủ tục sân bay: 'Could I have an aisle seat, please?'."
+      }
+    ]
+  }
+]
