@@ -296,10 +296,11 @@ class English90App {
 
     const renderStageVocab = (body) => {
       const vocab = lesson.vocab || [];
-      const v = vocab[vocabIdx];
       let flipped = false;
 
       const drawCard = () => {
+        const v = vocab[vocabIdx];
+        if (!v) return;
         seenVocab.add(vocabIdx);
         body.innerHTML = `
           <div class="dot-progress">
